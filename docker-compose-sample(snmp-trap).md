@@ -14,7 +14,7 @@ Use Docker image "sig9/snmptrapd"<br>
 
 **Directory structure**
 
-```
+```shell
 /home/user/dkwork/snmp-test
 |--docker-compose.yml
 |--elastalert
@@ -50,7 +50,7 @@ Use Docker image "sig9/snmptrapd"<br>
 
 **Environment**
 
-```
+```shell
 mkdir -p elastalert/config
 mkdir -p elastalert/dockerfiles
 mkdir -p elastalert/rule_templates
@@ -171,7 +171,7 @@ services:
 ```
 elastalert/dockerfiles/Dockerfile
 
-```
+```shell
 FROM praecoapp/elastalert-server:latest
 
 USER root
@@ -226,7 +226,7 @@ xpack.monitoring.ui.container.elasticsearch.enabled: true
 
 fluentd/dockerfiles/Dockerfile
 
-```
+```shell
 FROM fluent/fluentd:v1.9.3-debian-1.0
 
 # Use root account to use apt
@@ -322,7 +322,7 @@ NET-SNMP version 5.7.3
 
 AWS Workspaces
 
-```shell-session
+```shell
 docker-compose up -d
 docker exec -it mariadb bash
 root@b078796c824f:/# mysql -u root -px
@@ -333,7 +333,7 @@ root@b078796c824f:/# exit
 ```
 SNMP Trap receiving server
 
-```sh
+```shell
 # The IP address part is processed with "xx"
 2020-09-16 15:39:57 ec2-xx-xx-xx-xx.ap-northeast-1.compute.amazonaws.com [UDP: [xx.xx.xx.xx]:56622->[172.17.0.2]:162]:
 DISMAN-EVENT-MIB::sysUpTimeInstance = Timeticks: (51438887) 5 days, 22:53:08.87	SNMPv2-MIB::snmpTrapOID.0 = OID: NET-SNMP-MIB::netSnmp.99999	NET-SNMP-MIB::netSnmp.99999.1 = STRING: "Hello, World"
