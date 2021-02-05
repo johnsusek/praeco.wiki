@@ -23,11 +23,6 @@ Use Docker image "sig9/snmptrapd"<br>
 |  |  |--elastalert.yaml
 |  |--dockerfiles
 |  |  |--Dockerfile
-|  |--nginx_config
-|  |  |--default.conf
-|  |  |--nginx.conf
-|  |--public
-|  |  |--praeco.config.json
 |  |--rule_templates
 |  |--rules
 |  |  |--mariadb-error-log-warning.yaml
@@ -58,8 +53,6 @@ Use Docker image "sig9/snmptrapd"<br>
 ```
 mkdir -p elastalert/config
 mkdir -p elastalert/dockerfiles
-mkdir -p elastalert/nginx_config
-mkdir -p elastalert/public
 mkdir -p elastalert/rule_templates
 mkdir -p elastalert/rules
 mkdir -p es/config
