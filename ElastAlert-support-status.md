@@ -93,11 +93,23 @@ aws_region → sns_aws_region<br>
 
 | name | UI | Remark |
 |:-----|:--:|--------|
-||||
-||||
-||||
-||||
-||||
+|slack_webhook_url|✖|BaseRule.config|
+|slack_proxy|✖|BaseRule.config|
+|slack_username_override|〇||
+|slack_channel_override|〇||
+|slack_title_link|〇||
+|slack_emoji_override|〇||
+|slack_icon_url_override|✖|BaseRule.config|
+|slack_msg_color|〇||
+|slack_parse_override|✖|BaseRule.config|
+|slack_text_string|✖|BaseRule.config|
+|slack_alert_fields|✖|BaseRule.config|
+|slack_ignore_ssl_errors|✖|BaseRule.config|
+|slack_timeout|✖|BaseRule.config|
+|slack_ca_certs|✖|BaseRule.config|
+|slack_attach_kibana_discover_url|✖|BaseRule.config|
+|slack_kibana_discover_color|✖|BaseRule.config|
+|slack_kibana_discover_title|✖|BaseRule.config|
 
 ---
 
@@ -105,11 +117,15 @@ aws_region → sns_aws_region<br>
 
 | name | UI | Remark |
 |:-----|:--:|--------|
-||||
-||||
-||||
-||||
-||||
+|mattermost_webhook_url|✖|BaseRule.config|
+|mattermost_proxy|✖|BaseRule.config|
+|mattermost_ignore_ssl_errorsl|✖|BaseRule.config|
+|mattermost_username_override|〇||
+|mattermost_channel_override|〇||
+|mattermost_icon_url_override|✖|BaseRule.config|
+|mattermost_msg_pretext|✖|BaseRule.config|
+|mattermost_msg_color|〇||
+|mattermost_msg_fields|✖|BaseRule.config|
 
 ---
 
