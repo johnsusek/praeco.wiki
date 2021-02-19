@@ -3,8 +3,8 @@
 | name | UI | Remark |
 |:-----|:--:|--------|
 |command|〇||
-|pipe_match_json|✖||
-|pipe_alert_text|✖||
+|pipe_match_json|✖|BaseRule.config|
+|pipe_alert_text|✖|BaseRule.config|
 
 ---
 
