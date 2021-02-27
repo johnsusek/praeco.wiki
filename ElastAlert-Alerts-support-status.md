@@ -120,7 +120,7 @@ aws_region → sns_aws_region<br>
 |:-----|:--:|--------|
 |mattermost_webhook_url|✖|BaseRule.config|
 |mattermost_proxy|✖|BaseRule.config|
-|mattermost_ignore_ssl_errorsl|✖|BaseRule.config|
+|mattermost_ignore_ssl_errors|✖|BaseRule.config|
 |mattermost_username_override|〇||
 |mattermost_channel_override|〇||
 |mattermost_icon_url_override|✖|BaseRule.config|
