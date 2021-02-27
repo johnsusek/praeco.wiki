@@ -21,6 +21,7 @@
 |smtp_cert_file|✖|BaseRule.config|
 |cc|〇||
 |bcc|〇||
+|email_from_field|✖|BaseRule.config|
 |email_add_domain|✖|BaseRule.config|
 |email_format|✖|BaseRule.config|
 |email_reply_to|〇||
