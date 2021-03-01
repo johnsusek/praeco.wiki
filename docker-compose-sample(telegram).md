@@ -38,8 +38,6 @@ telegram_proxy_pass
 
 [Telegramのインストール方法](https://dialog-system-live-competition.github.io/dslc2/%E3%83%A9%E3%82%A4%E3%83%96%E3%82%B3%E3%83%B3%E3%83%9A%E8%AC%9B%E7%BF%92%E4%BC%9A%E8%B3%87%E6%96%99%EF%BC%88Telegram%E6%8E%A5%E7%B6%9A%EF%BC%89.pdf)
 
-[電信ボット - グループチャットIDを取得する方法？](https://www.it-swarm-ja.tech/ja/telegram/%E9%9B%BB%E4%BF%A1%E3%83%9C%E3%83%83%E3%83%88-%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%83%81%E3%83%A3%E3%83%83%E3%83%88id%E3%82%92%E5%8F%96%E5%BE%97%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95%EF%BC%9F/1055556241/)
-
 [telegram bot can't send messages to super group](https://stackoverflow.com/questions/52707226/telegram-bot-cant-send-messages-to-super-group)
 
 **setting and Operation check**
