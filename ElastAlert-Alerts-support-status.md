@@ -108,9 +108,9 @@ aws_region → sns_aws_region<br>
 |slack_ignore_ssl_errors|✖|BaseRule.config|
 |slack_timeout|✖|BaseRule.config|
 |slack_ca_certs|✖|BaseRule.config|
-|slack_attach_kibana_discover_url|✖|BaseRule.config|
-|slack_kibana_discover_color|✖|BaseRule.config|
-|slack_kibana_discover_title|✖|BaseRule.config|
+|slack_attach_kibana_discover_url|〇||
+|slack_kibana_discover_color|〇||
+|slack_kibana_discover_title|〇||
 
 ---
 
