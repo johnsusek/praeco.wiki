@@ -230,6 +230,7 @@ Not Support
 |subcategory|〇||
 |cmdb_ci|〇||
 |caller_id|〇||
+|servicenow_proxy|✖|BaseRule.config|
 
 ---
 
@@ -282,7 +283,11 @@ Not Support
 
 **theHive**
 
-Not Support
+| name | UI | Remark |
+|:-----|:--:|--------|
+|hive_connection|✖|BaseRule.config|
+|hive_alert_config|〇||
+|hive_observable_data_mapping|✖|BaseRule.config|
 
 ---
 
