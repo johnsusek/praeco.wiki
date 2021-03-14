@@ -127,6 +127,7 @@ aws_region → sns_aws_region<br>
 |mattermost_msg_pretext|✖|BaseRule.config|
 |mattermost_msg_color|〇||
 |mattermost_msg_fields|✖|BaseRule.config|
+|mattermost_msg_no_alert_text|✖|BaseRule.config|
 
 ---
 
