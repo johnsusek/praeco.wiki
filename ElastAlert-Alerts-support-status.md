@@ -1,5 +1,7 @@
 **Command**
 
+Support 1.1.0～
+
 | name | UI | Remark |
 |:-----|:--:|--------|
 |command|〇||
@@ -61,6 +63,8 @@ Not Support
 
 **AWS SNS**
 
+Support 1.2.0～
+
 Item name is different from elastalert<br>
 
 aws_profile → sns_aws_profile<br>
@@ -79,6 +83,8 @@ aws_region → sns_aws_region<br>
 ---
 
 **MS Teams**
+
+Support 1.1.0～
 
 | name | UI | Remark |
 |:-----|:--:|--------|
@@ -108,13 +114,15 @@ aws_region → sns_aws_region<br>
 |slack_ignore_ssl_errors|✖|BaseRule.config|
 |slack_timeout|✖|BaseRule.config|
 |slack_ca_certs|✖|BaseRule.config|
-|slack_attach_kibana_discover_url|〇||
-|slack_kibana_discover_color|〇||
-|slack_kibana_discover_title|〇||
+|slack_attach_kibana_discover_url|〇(1.6.0)||
+|slack_kibana_discover_color|〇(1.6.0)||
+|slack_kibana_discover_title|〇(1.6.0)||
 
 ---
 
 **Mattermost**
+
+Support 1.1.0～
 
 | name | UI | Remark |
 |:-----|:--:|--------|
@@ -145,6 +153,8 @@ aws_region → sns_aws_region<br>
 
 **GoogleChat**
 
+Support 1.4.0～
+
 | name | UI | Remark |
 |:-----|:--:|--------|
 |googlechat_webhook_url|〇||
@@ -164,6 +174,8 @@ Not Support
 
 **PagerTree**
 
+Support 1.3.0～
+
 | name | UI | Remark |
 |:-----|:--:|--------|
 |pagertree_integration_url|〇||
@@ -171,6 +183,8 @@ Not Support
 ---
 
 **Exotel**
+
+Support 1.4.0～
 
 | name | UI | Remark |
 |:-----|:--:|--------|
@@ -184,6 +198,8 @@ Not Support
 
 **Twilio**
 
+Support 1.3.0～
+
 | name | UI | Remark |
 |:-----|:--:|--------|
 |twilio_account_sid|〇||
@@ -194,6 +210,8 @@ Not Support
 ---
 
 **VictorOps**
+
+Support 1.5.0～
 
 | name | UI | Remark |
 |:-----|:--:|--------|
@@ -208,6 +226,8 @@ Not Support
 
 **Gitter**
 
+Support 1.1.0～
+
 | name | UI | Remark |
 |:-----|:--:|--------|
 |gitter_webhook_url|✖|BaseRule.config|
@@ -217,6 +237,8 @@ Not Support
 ---
 
 **ServiceNow**
+
+Support 1.5.1～
 
 | name | UI | Remark |
 |:-----|:--:|--------|
@@ -241,6 +263,8 @@ Not Support
 ---
 
 **Stomp**
+
+Support 1.5.0～
 
 | name | UI | Remark |
 |:-----|:--:|--------|
@@ -275,6 +299,8 @@ Not Support
 
 **Line Notify**
 
+Support 1.1.0～
+
 | name | UI | Remark |
 |:-----|:--:|--------|
 |linenotify_access_token|〇||
@@ -282,6 +308,8 @@ Not Support
 ---
 
 **theHive**
+
+Support 1.7.0～
 
 | name | UI | Remark |
 |:-----|:--:|--------|
@@ -292,6 +320,8 @@ Not Support
 ---
 
 **Zabbix**
+
+Support 1.2.0～
 
 | name | UI | Remark |
 |:-----|:--:|--------|
