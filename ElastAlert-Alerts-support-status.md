@@ -179,7 +179,7 @@ Support 1.3.0～
 | name | UI | Remark |
 |:-----|:--:|--------|
 |pagertree_integration_url|〇||
-
+|pagertree_proxy|✖|BaseRule.config|
 ---
 
 **Exotel**
@@ -279,7 +279,31 @@ Support 1.5.0～
 
 **Alerta**
 
-Not Support
+Support 1.8.0～
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|alerta_api_url|〇||
+|alerta_api_key|〇||
+|alerta_timeout|✖|BaseRule.config|
+|alerta_use_match_timestamp|✖|BaseRule.config|
+|alerta_use_qk_as_resource|✖|BaseRule.config|
+|alerta_api_skip_ssl|✖|BaseRule.config|
+|alert_missing_value|✖|BaseRule.config|
+|alerta_severity|〇||
+|alerta_resource|〇||
+|alerta_environment|✖|BaseRule.config|
+|alerta_origin|✖|BaseRule.config|
+|alerta_service|✖|BaseRule.config|
+|alerta_text|〇||
+|alerta_type|✖|BaseRule.config|
+|alerta_event|〇||
+|alerta_correlate|✖|BaseRule.config|
+|alerta_tags|〇||
+|alerta_group|〇||
+|alerta_attributes_keys|✖|BaseRule.config|
+|alerta_attributes_values|✖|BaseRule.config|
+|alerta_value|✖|BaseRule.config|
 
 ---
 
