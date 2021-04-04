@@ -5,8 +5,8 @@ Support 1.1.0～
 | name | UI | Remark |
 |:-----|:--:|--------|
 |command|〇||
-|pipe_match_json|✖|BaseRule.config|
-|pipe_alert_text|✖|BaseRule.config|
+|pipe_match_json|〇(1.8.5)||
+|pipe_alert_text|〇(1.8.5)||
 
 ---
 
@@ -15,16 +15,16 @@ Support 1.1.0～
 | name | UI | Remark |
 |:-----|:--:|--------|
 |email|〇||
-|smtp_host|✖|BaseRule.config|
-|smtp_ssl|✖|BaseRule.config|
+|smtp_host|〇(1.8.5)||
+|smtp_ssl|〇(1.8.5)||
 |from_addr|〇||
-|smtp_auth_file|✖|BaseRule.config|
-|smtp_key_file|✖|BaseRule.config|
-|smtp_cert_file|✖|BaseRule.config|
+|smtp_auth_file|〇(1.8.5)||
+|smtp_key_file|〇(1.8.5)||
+|smtp_cert_file|〇(1.8.5)||
 |cc|〇||
 |bcc|〇||
-|email_from_field|✖|BaseRule.config|
-|email_add_domain|✖|BaseRule.config|
+|email_from_field|〇(1.8.5)||
+|email_add_domain|〇(1.8.5)||
 |email_format|✖|BaseRule.config|
 |email_reply_to|〇||
 
@@ -89,9 +89,9 @@ Support 1.1.0～
 | name | UI | Remark |
 |:-----|:--:|--------|
 |ms_teams_webhook_url|〇||
-|ms_teams_proxy|✖|BaseRule.config|
-|ms_teams_alert_summary|✖|'Alert'(Fixed value)|
-|ms_teams_alert_fixed_width|✖|BaseRule.config|
+|ms_teams_proxy|〇(1.8.5)||
+|ms_teams_alert_summary|〇(1.8.5)||
+|ms_teams_alert_fixed_width|〇(1.8.5)||
 |ms_teams_theme_color|〇||
 
 ---
@@ -101,19 +101,19 @@ Support 1.1.0～
 | name | UI | Remark |
 |:-----|:--:|--------|
 |slack_webhook_url|✖|BaseRule.config|
-|slack_proxy|✖|BaseRule.config|
+|slack_proxy|〇(1.8.5)||
 |slack_username_override|〇||
 |slack_channel_override|〇||
 |slack_title_link|〇||
 |slack_emoji_override|〇||
-|slack_icon_url_override|✖|BaseRule.config|
+|slack_icon_url_override|〇(1.8.5)||
 |slack_msg_color|〇||
-|slack_parse_override|✖|BaseRule.config|
-|slack_text_string|✖|BaseRule.config|
-|slack_alert_fields|✖|BaseRule.config|
-|slack_ignore_ssl_errors|✖|BaseRule.config|
-|slack_timeout|✖|BaseRule.config|
-|slack_ca_certs|✖|BaseRule.config|
+|slack_parse_override|〇(1.8.5)||
+|slack_text_string|〇(1.8.5)||
+|slack_alert_fields|〇(1.8.5)||
+|slack_ignore_ssl_errors|〇(1.8.5)||
+|slack_timeout|〇(1.8.5)||
+|slack_ca_certs|〇(1.8.5)||
 |slack_attach_kibana_discover_url|〇(1.6.0)||
 |slack_kibana_discover_color|〇(1.6.0)||
 |slack_kibana_discover_title|〇(1.6.0)||
@@ -127,12 +127,12 @@ Support 1.1.0～
 | name | UI | Remark |
 |:-----|:--:|--------|
 |mattermost_webhook_url|✖|BaseRule.config|
-|mattermost_proxy|✖|BaseRule.config|
-|mattermost_ignore_ssl_errors|✖|BaseRule.config|
+|mattermost_proxy|〇(1.8.5)||
+|mattermost_ignore_ssl_errors|〇(1.8.5)||
 |mattermost_username_override|〇||
 |mattermost_channel_override|〇||
-|mattermost_icon_url_override|✖|BaseRule.config|
-|mattermost_msg_pretext|✖|BaseRule.config|
+|mattermost_icon_url_override|〇(1.8.5)||
+|mattermost_msg_pretext|〇(1.8.5)||
 |mattermost_msg_color|〇||
 |mattermost_msg_fields|✖|BaseRule.config|
 
@@ -145,9 +145,9 @@ Support 1.1.0～
 |telegram_bot_token|✖|BaseRule.config|
 |telegram_room_id|〇||
 |telegram_api_url|✖|default value 'api.telegram.org'|
-|telegram_proxy|✖|BaseRule.config|
-|telegram_proxy_login|✖|BaseRule.config|
-|telegram_proxy_pass|✖|BaseRule.config|
+|telegram_proxy|〇(1.8.5)||
+|telegram_proxy_login|〇(1.8.5)||
+|telegram_proxy_pass|〇(1.8.5)||
 
 ---
 
@@ -160,9 +160,9 @@ Support 1.4.0～
 |googlechat_webhook_url|〇||
 |googlechat_format|〇||
 |googlechat_header_title|〇||
-|googlechat_header_subtitle|✖|BaseRule.config|
-|googlechat_header_image|✖|BaseRule.config|
-|googlechat_footer_kibanalink|✖|BaseRule.config|
+|googlechat_header_subtitle|〇(1.8.5)||
+|googlechat_header_image|〇(1.8.5)||
+|googlechat_footer_kibanalink|〇(1.8.5)||
 
 ---
 
@@ -179,7 +179,7 @@ Support 1.3.0～
 | name | UI | Remark |
 |:-----|:--:|--------|
 |pagertree_integration_url|〇||
-|pagertree_proxy|✖|BaseRule.config|
+|pagertree_proxy|〇(1.8.5)||
 ---
 
 **Exotel**
@@ -220,7 +220,7 @@ Support 1.5.0～
 |victorops_message_type|〇||
 |victorops_entity_id|〇||
 |victorops_entity_display_name|〇||
-|victorops_proxy|✖|BaseRule.config|
+|victorops_proxy|〇(1.8.5)||
 
 ---
 
@@ -230,9 +230,9 @@ Support 1.1.0～
 
 | name | UI | Remark |
 |:-----|:--:|--------|
-|gitter_webhook_url|✖|BaseRule.config|
+|gitter_webhook_url|〇(1.8.5)||
 |gitter_msg_level|〇||
-|gitter_proxy|✖|BaseRule.config|
+|gitter_proxy|〇(1.8.5)||
 
 ---
 
@@ -252,7 +252,7 @@ Support 1.5.1～
 |subcategory|〇||
 |cmdb_ci|〇||
 |caller_id|〇||
-|servicenow_proxy|✖|BaseRule.config|
+|servicenow_proxy|〇(1.8.5)||
 
 ---
 
@@ -273,7 +273,7 @@ Support 1.5.0～
 |stomp_login|〇|default 'admin'|
 |stomp_password|〇|default 'admin'|
 |stomp_destination|〇|default '/queue/ALERT'|
-|stomp_ssl|✖|default False<br>BaseRule.config|
+|stomp_ssl|〇(1.8.5)||
 
 ---
 
@@ -312,12 +312,12 @@ Support 1.8.0～
 | name | UI | Remark |
 |:-----|:--:|--------|
 |http_post_url|〇||
-|http_post_proxy|✖|BaseRule.config|
+|http_post_proxy|〇(1.8.5)||
 |http_post_payload|✖|BaseRule.config|
 |http_post_static_payload|✖|BaseRule.config|
 |http_post_all_values|✖|BaseRule.config|
 |http_post_headers|✖|BaseRule.config|
-|http_post_timeout|✖|BaseRule.config|
+|http_post_timeout|〇(1.8.5)||
 
 ---
 
@@ -349,7 +349,7 @@ Support 1.2.0～
 
 | name | UI | Remark |
 |:-----|:--:|--------|
-|zbx_sender_host|✖|BaseRule.config|
-|zbx_sender_port|✖|BaseRule.config|
+|zbx_sender_host|〇(1.8.5)||
+|zbx_sender_port|〇(1.8.5)||
 |zbx_host|〇||
 |zbx_key|〇||
