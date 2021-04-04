@@ -292,7 +292,7 @@ Support 1.8.0～
 |alert_missing_value|✖|BaseRule.config|
 |alerta_severity|〇||
 |alerta_resource|〇||
-|alerta_environment|✖|BaseRule.config|
+|alerta_environment|〇(1.8.1)||
 |alerta_origin|✖|BaseRule.config|
 |alerta_service|✖|BaseRule.config|
 |alerta_text|〇||
