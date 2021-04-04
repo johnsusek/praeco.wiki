@@ -30,9 +30,6 @@ https://github.com/johnsusek/praeco/blob/master/UPGRADING.md#v039---v040
 telegram_api_url does not need to be set if there is no problem with the default value "api.telegram.org"
 
 telegram_bot_token<br>
-telegram_proxy<br>
-telegram_proxy_login<br>
-telegram_proxy_pass
 
 **telegram**
 
