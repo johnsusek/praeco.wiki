@@ -65,13 +65,6 @@ Not Support
 
 Support 1.2.0～
 
-Item name is different from elastalert<br>
-
-aws_profile → sns_aws_profile<br>
-aws_access_key_id → sns_aws_access_key_id<br>
-aws_secret_access_key → sns_aws_access_key_id<br>
-aws_region → sns_aws_region<br>
-
 | name | UI | Remark |
 |:-----|:--:|--------|
 |sns_topic_arn|〇||
