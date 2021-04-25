@@ -346,3 +346,11 @@ Support 1.2.0～
 |zbx_sender_port|〇(1.8.5)||
 |zbx_host|〇||
 |zbx_key|〇||
+
+---
+
+Dingtalk Not Support
+
+---
+
+Datadog Not Support
