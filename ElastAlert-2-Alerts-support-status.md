@@ -199,7 +199,8 @@ Support 1.3.0～
 |twilio_auth_token|〇||
 |twilio_to_number|〇||
 |twilio_from_number|〇||
-
+|twilio_message_service_sid|〇(1.8.6)||
+|twilio_use_copilot|〇(1.8.6)||
 ---
 
 **VictorOps**
@@ -357,4 +358,9 @@ Not Support
 
 **Datadog**
 
-Not Support
+Support 1.8.6～
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|datadog_api_key|〇||
+|datadog_app_key|〇||
