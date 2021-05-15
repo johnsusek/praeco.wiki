@@ -7,6 +7,7 @@ Support 1.1.0～
 |command|〇||
 |pipe_match_json|〇(1.8.5)||
 |pipe_alert_text|〇(1.8.5)||
+|fail_on_non_zero_exit|✖|BaseRule.config|
 
 ---
 
@@ -25,7 +26,7 @@ Support 1.1.0～
 |bcc|〇||
 |email_from_field|〇(1.8.5)||
 |email_add_domain|〇(1.8.5)||
-|email_format|✖|BaseRule.config|
+|email_format|✖|Not Support|
 |email_reply_to|〇||
 
 ---
@@ -110,6 +111,14 @@ Support 1.1.0～
 |slack_attach_kibana_discover_url|〇(1.6.0)||
 |slack_kibana_discover_color|〇(1.6.0)||
 |slack_kibana_discover_title|〇(1.6.0)||
+|slack_footer|✖||
+|slack_footer_icon|✖||
+|slack_image_url|✖||
+|slack_thumb_url|✖||
+|slack_author_name|✖||
+|slack_author_link|✖||
+|slack_author_icon|✖||
+|slack_msg_pretext|✖||
 
 ---
 
@@ -128,6 +137,14 @@ Support 1.1.0～
 |mattermost_msg_pretext|〇(1.8.5)||
 |mattermost_msg_color|〇||
 |mattermost_msg_fields|✖|BaseRule.config|
+|mattermost_title_link|✖||
+|mattermost_footer|✖||
+|mattermost_footer_icon|✖||
+|mattermost_image_url|✖||
+|mattermost_thumb_url|✖||
+|mattermost_author_name|✖||
+|mattermost_author_link|✖||
+|mattermost_author_icon|✖||
 
 ---
 
@@ -364,3 +381,9 @@ Support 1.8.6～
 |:-----|:--:|--------|
 |datadog_api_key|〇||
 |datadog_app_key|〇||
+
+---
+
+**AWS SES**
+
+Not Support
