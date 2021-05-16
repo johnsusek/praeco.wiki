@@ -1,293 +1,3 @@
-**Command**
-
-Support 1.1.0～
-
-| name | UI | Remark |
-|:-----|:--:|--------|
-|command|〇||
-|pipe_match_json|〇(1.8.5)||
-|pipe_alert_text|〇(1.8.5)||
-|fail_on_non_zero_exit|✖|BaseRule.config|
-
----
-
-**Email**
-
-| name | UI | Remark |
-|:-----|:--:|--------|
-|email|〇||
-|smtp_host|〇(1.8.5)||
-|smtp_ssl|〇(1.8.5)||
-|from_addr|〇||
-|smtp_auth_file|〇(1.8.5)||
-|smtp_key_file|〇(1.8.5)||
-|smtp_cert_file|〇(1.8.5)||
-|cc|〇||
-|bcc|〇||
-|email_from_field|〇(1.8.5)||
-|email_add_domain|〇(1.8.5)||
-|email_format|✖|Not Support|
-|email_reply_to|〇||
-
----
-
-**Jira**
-
-| name | UI | Remark |
-|:-----|:--:|--------|
-|jira_server|✖|BaseRule.config|
-|jira_account_file|✖|BaseRule.config|
-|jira_project|〇||
-|jira_issuetype|〇||
-|jira_components|〇||
-|jira_label|✖|BaseRule.config|
-|jira_description|✖|BaseRule.config|
-|jira_assignee|✖|BaseRule.config|
-|jira_max_age|✖|BaseRule.config|
-|jira_priority|✖|BaseRule.config|
-|jira_bump_tickets|✖|BaseRule.config|
-|jira_bump_not_in_statuses|✖|BaseRule.config|
-|jira_bump_in_statuses|✖|BaseRule.config|
-|jira_bump_after_inactivity|✖|BaseRule.config|
-|jira_bump_only|✖|BaseRule.config|
-|jira_transition_to|✖|BaseRule.config|
-|jira_watchers|✖|BaseRule.config|
-|custom field|✖|BaseRule.config|
-
----
-
-**OpsGenie**
-
-Not Support
-
----
-
-**AWS SNS**
-
-Support 1.2.0～
-
-| name | UI | Remark |
-|:-----|:--:|--------|
-|sns_topic_arn|〇||
-|sns_aws_profile|〇||
-|sns_aws_access_key_id|〇||
-|sns_aws_secret_access_key|〇||
-|sns_aws_region|〇||
-
----
-
-**MS Teams**
-
-Support 1.1.0～
-
-| name | UI | Remark |
-|:-----|:--:|--------|
-|ms_teams_webhook_url|〇||
-|ms_teams_proxy|〇(1.8.5)||
-|ms_teams_alert_summary|〇(1.8.5)||
-|ms_teams_alert_fixed_width|〇(1.8.5)||
-|ms_teams_theme_color|〇||
-
----
-
-**Slack**
-
-| name | UI | Remark |
-|:-----|:--:|--------|
-|slack_webhook_url|✖|BaseRule.config|
-|slack_proxy|〇(1.8.5)||
-|slack_username_override|〇||
-|slack_channel_override|〇||
-|slack_title_link|〇||
-|slack_emoji_override|〇||
-|slack_icon_url_override|〇(1.8.5)||
-|slack_msg_color|〇||
-|slack_parse_override|〇(1.8.5)||
-|slack_text_string|〇(1.8.5)||
-|slack_alert_fields|〇(1.8.5)||
-|slack_ignore_ssl_errors|〇(1.8.5)||
-|slack_timeout|〇(1.8.5)||
-|slack_ca_certs|〇(1.8.5)||
-|slack_attach_kibana_discover_url|〇(1.6.0)||
-|slack_kibana_discover_color|〇(1.6.0)||
-|slack_kibana_discover_title|〇(1.6.0)||
-|slack_footer|✖||
-|slack_footer_icon|✖||
-|slack_image_url|✖||
-|slack_thumb_url|✖||
-|slack_author_name|✖||
-|slack_author_link|✖||
-|slack_author_icon|✖||
-|slack_msg_pretext|✖||
-
----
-
-**Mattermost**
-
-Support 1.1.0～
-
-| name | UI | Remark |
-|:-----|:--:|--------|
-|mattermost_webhook_url|✖|BaseRule.config|
-|mattermost_proxy|〇(1.8.5)||
-|mattermost_ignore_ssl_errors|〇(1.8.5)||
-|mattermost_username_override|〇||
-|mattermost_channel_override|〇||
-|mattermost_icon_url_override|〇(1.8.5)||
-|mattermost_msg_pretext|〇(1.8.5)||
-|mattermost_msg_color|〇||
-|mattermost_msg_fields|✖|BaseRule.config|
-|mattermost_title_link|✖||
-|mattermost_footer|✖||
-|mattermost_footer_icon|✖||
-|mattermost_image_url|✖||
-|mattermost_thumb_url|✖||
-|mattermost_author_name|✖||
-|mattermost_author_link|✖||
-|mattermost_author_icon|✖||
-
----
-
-**Telegram**
-
-| name | UI | Remark |
-|:-----|:--:|--------|
-|telegram_bot_token|✖|BaseRule.config|
-|telegram_room_id|〇||
-|telegram_api_url|✖|default value 'api.telegram.org'|
-|telegram_proxy|〇(1.8.5)||
-|telegram_proxy_login|〇(1.8.5)||
-|telegram_proxy_pass|〇(1.8.5)||
-
----
-
-**GoogleChat**
-
-Support 1.4.0～
-
-| name | UI | Remark |
-|:-----|:--:|--------|
-|googlechat_webhook_url|〇||
-|googlechat_format|〇||
-|googlechat_header_title|〇||
-|googlechat_header_subtitle|〇(1.8.5)||
-|googlechat_header_image|〇(1.8.5)||
-|googlechat_footer_kibanalink|〇(1.8.5)||
-
----
-
-**PagerDuty**
-
-Not Support
-
----
-
-**PagerTree**
-
-Support 1.3.0～
-
-| name | UI | Remark |
-|:-----|:--:|--------|
-|pagertree_integration_url|〇||
-|pagertree_proxy|〇(1.8.5)||
----
-
-**Exotel**
-
-Support 1.4.0～
-
-| name | UI | Remark |
-|:-----|:--:|--------|
-|exotel_account_sid|〇||
-|exotel_auth_token|〇||
-|exotel_to_number|〇||
-|exotel_from_number|〇||
-|exotel_message_body|〇||
-
----
-
-**Twilio**
-
-Support 1.3.0～
-
-| name | UI | Remark |
-|:-----|:--:|--------|
-|twilio_account_sid|〇||
-|twilio_auth_token|〇||
-|twilio_to_number|〇||
-|twilio_from_number|〇||
-|twilio_message_service_sid|〇(1.8.6)||
-|twilio_use_copilot|〇(1.8.6)||
----
-
-**VictorOps**
-
-Support 1.5.0～
-
-| name | UI | Remark |
-|:-----|:--:|--------|
-|victorops_api_key|〇||
-|victorops_routing_key|〇||
-|victorops_message_type|〇||
-|victorops_entity_id|〇||
-|victorops_entity_display_name|〇||
-|victorops_proxy|〇(1.8.5)||
-
----
-
-**Gitter**
-
-Support 1.1.0～
-
-| name | UI | Remark |
-|:-----|:--:|--------|
-|gitter_webhook_url|〇(1.8.5)||
-|gitter_msg_level|〇||
-|gitter_proxy|〇(1.8.5)||
-
----
-
-**ServiceNow**
-
-Support 1.5.1～
-
-| name | UI | Remark |
-|:-----|:--:|--------|
-|username|〇||
-|password|〇||
-|servicenow_rest_url|〇||
-|short_description|〇||
-|comments|〇||
-|assignment_group|〇||
-|category|〇||
-|subcategory|〇||
-|cmdb_ci|〇||
-|caller_id|〇||
-|servicenow_proxy|〇(1.8.5)||
-
----
-
-**Debug**
-
-Not Support
-
----
-
-**Stomp**
-
-Support 1.5.0～
-
-| name | UI | Remark |
-|:-----|:--:|--------|
-|stomp_hostname|〇|default 'localhost'|
-|stomp_hostport|〇|default '61613'|
-|stomp_login|〇|default 'admin'|
-|stomp_password|〇|default 'admin'|
-|stomp_destination|〇|default '/queue/ALERT'|
-|stomp_ssl|〇(1.8.5)||
-
----
-
 **Alerta**
 
 Support 1.8.0～
@@ -318,58 +28,49 @@ Support 1.8.0～
 
 ---
 
-**HTTP POST**
+**AWS SES**
 
-| name | UI | Remark |
-|:-----|:--:|--------|
-|http_post_url|〇||
-|http_post_proxy|〇(1.8.5)||
-|http_post_payload|✖|BaseRule.config|
-|http_post_static_payload|✖|BaseRule.config|
-|http_post_all_values|✖|BaseRule.config|
-|http_post_headers|✖|BaseRule.config|
-|http_post_timeout|〇(1.8.5)||
+We will consider support after elastalert 2 2.0.5 is released.
 
 ---
 
-**Line Notify**
-
-Support 1.1.0～
-
-| name | UI | Remark |
-|:-----|:--:|--------|
-|linenotify_access_token|〇||
-
----
-
-**theHive**
-
-Support 1.7.0～
-
-| name | UI | Remark |
-|:-----|:--:|--------|
-|hive_connection|✖|BaseRule.config|
-|hive_alert_config|〇||
-|hive_observable_data_mapping|✖|BaseRule.config|
-
----
-
-**Zabbix**
+**AWS SNS**
 
 Support 1.2.0～
 
 | name | UI | Remark |
 |:-----|:--:|--------|
-|zbx_sender_host|〇(1.8.5)||
-|zbx_sender_port|〇(1.8.5)||
-|zbx_host|〇||
-|zbx_key|〇||
+|sns_topic_arn|〇||
+|sns_aws_profile|〇||
+|sns_aws_access_key_id|〇||
+|sns_aws_secret_access_key|〇||
+|sns_aws_region|〇||
 
 ---
 
-**Dingtalk**
+**Chatwork**
 
-Not Support
+Support 1.6.0～
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|chatwork_apikey|〇||
+|chatwork_room_id|〇||
+
+
+
+---
+
+**Command**
+
+Support 1.1.0～
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|command|〇||
+|pipe_match_json|〇(1.8.5)||
+|pipe_alert_text|〇(1.8.5)||
+|fail_on_non_zero_exit|✖|BaseRule.config|
 
 ---
 
@@ -384,6 +85,339 @@ Support 1.8.6～
 
 ---
 
-**AWS SES**
+**Debug**
 
 Not Support
+
+---
+
+**Dingtalk**
+
+Not Support
+
+
+---
+
+**Discord**
+
+Support 1.6.0～
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|discord_webhook_url|〇||
+|discord_emoji_title|〇||
+|discord_proxy|〇||
+|discord_proxy_login|〇||
+|discord_proxy_password|〇||
+|discord_embed_color|✖|BaseRule.config|
+|discord_embed_footer|〇||
+|discord_embed_icon_url|〇||
+
+---
+
+**Email**
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|email|〇||
+|smtp_host|〇(1.8.5)||
+|smtp_ssl|〇(1.8.5)||
+|from_addr|〇||
+|smtp_auth_file|〇(1.8.5)||
+|smtp_key_file|〇(1.8.5)||
+|smtp_cert_file|〇(1.8.5)||
+|cc|〇||
+|bcc|〇||
+|email_from_field|〇(1.8.5)||
+|email_add_domain|〇(1.8.5)||
+|email_format|✖|Not Support|
+|email_reply_to|〇||
+
+---
+
+**Exotel**
+
+Support 1.4.0～
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|exotel_account_sid|〇||
+|exotel_auth_token|〇||
+|exotel_to_number|〇||
+|exotel_from_number|〇||
+|exotel_message_body|〇||
+
+---
+
+**Gitter**
+
+Support 1.1.0～
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|gitter_webhook_url|〇(1.8.5)||
+|gitter_msg_level|〇||
+|gitter_proxy|〇(1.8.5)||
+
+---
+
+**GoogleChat**
+
+Support 1.4.0～
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|googlechat_webhook_url|〇||
+|googlechat_format|〇||
+|googlechat_header_title|〇||
+|googlechat_header_subtitle|〇(1.8.5)||
+|googlechat_header_image|〇(1.8.5)||
+|googlechat_footer_kibanalink|〇(1.8.5)||
+
+---
+
+**HTTP POST**
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|http_post_url|〇||
+|http_post_proxy|〇(1.8.5)||
+|http_post_payload|✖|BaseRule.config|
+|http_post_static_payload|✖|BaseRule.config|
+|http_post_all_values|✖|BaseRule.config|
+|http_post_headers|✖|BaseRule.config|
+|http_post_timeout|〇(1.8.5)||
+
+---
+
+**JIRA**
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|jira_server|✖|BaseRule.config|
+|jira_account_file|✖|BaseRule.config|
+|jira_project|〇||
+|jira_issuetype|〇||
+|jira_components|〇||
+|jira_label|✖|BaseRule.config|
+|jira_description|✖|BaseRule.config|
+|jira_assignee|✖|BaseRule.config|
+|jira_max_age|✖|BaseRule.config|
+|jira_priority|✖|BaseRule.config|
+|jira_bump_tickets|✖|BaseRule.config|
+|jira_bump_not_in_statuses|✖|BaseRule.config|
+|jira_bump_in_statuses|✖|BaseRule.config|
+|jira_bump_after_inactivity|✖|BaseRule.config|
+|jira_bump_only|✖|BaseRule.config|
+|jira_transition_to|✖|BaseRule.config|
+|jira_watchers|✖|BaseRule.config|
+|custom field|✖|BaseRule.config|
+
+---
+
+**Line Notify**
+
+Support 1.1.0～
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|linenotify_access_token|〇||
+
+---
+
+**Mattermost**
+
+Support 1.1.0～
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|mattermost_webhook_url|✖|BaseRule.config|
+|mattermost_proxy|〇(1.8.5)||
+|mattermost_ignore_ssl_errors|〇(1.8.5)||
+|mattermost_username_override|〇||
+|mattermost_channel_override|〇||
+|mattermost_icon_url_override|〇(1.8.5)||
+|mattermost_msg_pretext|〇(1.8.5)||
+|mattermost_msg_color|〇||
+|mattermost_msg_fields|✖|BaseRule.config|
+|mattermost_title_link|✖|We will consider support after elastalert 2 2.0.5 is released.|
+|mattermost_footer|✖|We will consider support after elastalert 2 2.0.5 is released.|
+|mattermost_footer_icon|✖|We will consider support after elastalert 2 2.0.5 is released.|
+|mattermost_image_url|✖|We will consider support after elastalert 2 2.0.5 is released.|
+|mattermost_thumb_url|✖|We will consider support after elastalert 2 2.0.5 is released.|
+|mattermost_author_name|✖|We will consider support after elastalert 2 2.0.5 is released.|
+|mattermost_author_link|✖|We will consider support after elastalert 2 2.0.5 is released.|
+|mattermost_author_icon|✖|We will consider support after elastalert 2 2.0.5 is released.|
+
+---
+
+**Microsoft Teams**
+
+Support 1.1.0～
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|ms_teams_webhook_url|〇||
+|ms_teams_proxy|〇(1.8.5)||
+|ms_teams_alert_summary|〇(1.8.5)||
+|ms_teams_alert_fixed_width|〇(1.8.5)||
+|ms_teams_theme_color|〇||
+
+---
+
+**OpsGenie**
+
+Not Support
+
+---
+
+**PagerDuty**
+
+Not Support
+
+---
+
+**PagerTree**
+
+Support 1.3.0～
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|pagertree_integration_url|〇||
+|pagertree_proxy|〇(1.8.5)||
+
+---
+
+**ServiceNow**
+
+Support 1.5.1～
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|username|〇||
+|password|〇||
+|servicenow_rest_url|〇||
+|short_description|〇||
+|comments|〇||
+|assignment_group|〇||
+|category|〇||
+|subcategory|〇||
+|cmdb_ci|〇||
+|caller_id|〇||
+|servicenow_proxy|〇(1.8.5)||
+
+---
+
+**Slack**
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|slack_webhook_url|✖|BaseRule.config|
+|slack_proxy|〇(1.8.5)||
+|slack_username_override|〇||
+|slack_channel_override|〇||
+|slack_title_link|〇||
+|slack_emoji_override|〇||
+|slack_icon_url_override|〇(1.8.5)||
+|slack_msg_color|〇||
+|slack_parse_override|〇(1.8.5)||
+|slack_text_string|〇(1.8.5)||
+|slack_alert_fields|〇(1.8.5)||
+|slack_ignore_ssl_errors|〇(1.8.5)||
+|slack_timeout|〇(1.8.5)||
+|slack_ca_certs|〇(1.8.5)||
+|slack_attach_kibana_discover_url|〇(1.6.0)||
+|slack_kibana_discover_color|〇(1.6.0)||
+|slack_kibana_discover_title|〇(1.6.0)||
+|slack_footer|✖|We will consider support after elastalert 2 2.0.5 is released.|
+|slack_footer_icon|✖|We will consider support after elastalert 2 2.0.5 is released.|
+|slack_image_url|✖|We will consider support after elastalert 2 2.0.5 is released.|
+|slack_thumb_url|✖|We will consider support after elastalert 2 2.0.5 is released.|
+|slack_author_name|✖|We will consider support after elastalert 2 2.0.5 is released.|
+|slack_author_link|✖|We will consider support after elastalert 2 2.0.5 is released.|
+|slack_author_icon|✖|We will consider support after elastalert 2 2.0.5 is released.|
+|slack_msg_pretext|✖|We will consider support after elastalert 2 2.0.5 is released.|
+
+---
+
+**Splunk On-Call (Formerly VictorOps)**
+
+Support 1.5.0～
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|victorops_api_key|〇||
+|victorops_routing_key|〇||
+|victorops_message_type|〇||
+|victorops_entity_id|〇||
+|victorops_entity_display_name|〇||
+|victorops_proxy|〇(1.8.5)||
+
+---
+
+**Stomp**
+
+Support 1.5.0～
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|stomp_hostname|〇|default 'localhost'|
+|stomp_hostport|〇|default '61613'|
+|stomp_login|〇|default 'admin'|
+|stomp_password|〇|default 'admin'|
+|stomp_destination|〇|default '/queue/ALERT'|
+|stomp_ssl|〇(1.8.5)||
+
+---
+
+**Telegram**
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|telegram_bot_token|✖|BaseRule.config|
+|telegram_room_id|〇||
+|telegram_api_url|✖|default value 'api.telegram.org'|
+|telegram_proxy|〇(1.8.5)||
+|telegram_proxy_login|〇(1.8.5)||
+|telegram_proxy_pass|〇(1.8.5)||
+
+---
+
+**TheHive**
+
+Support 1.7.0～
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|hive_connection|✖|BaseRule.config|
+|hive_alert_config|〇||
+|hive_observable_data_mapping|✖|BaseRule.config|
+
+---
+
+**Twilio**
+
+Support 1.3.0～
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|twilio_account_sid|〇||
+|twilio_auth_token|〇||
+|twilio_to_number|〇||
+|twilio_from_number|〇||
+|twilio_message_service_sid|〇(1.8.6)||
+|twilio_use_copilot|〇(1.8.6)||
+
+---
+
+**Zabbix**
+
+Support 1.2.0～
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|zbx_sender_host|〇(1.8.5)||
+|zbx_sender_port|〇(1.8.5)||
+|zbx_host|〇||
+|zbx_key|〇||
+
