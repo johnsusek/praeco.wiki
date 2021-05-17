@@ -30,7 +30,7 @@ Support 1.8.0～
 
 **AWS SES**
 
-We will consider support after elastalert 2 2.0.5 is released.
+We will consider support after elastalert 2 2.1.0 is released.
 
 ---
 
@@ -240,14 +240,14 @@ Support 1.1.0～
 |mattermost_msg_pretext|〇(1.8.5)||
 |mattermost_msg_color|〇||
 |mattermost_msg_fields|✖|BaseRule.config|
-|mattermost_title_link|✖|We will consider support after elastalert 2 2.0.5 is released.|
-|mattermost_footer|✖|We will consider support after elastalert 2 2.0.5 is released.|
-|mattermost_footer_icon|✖|We will consider support after elastalert 2 2.0.5 is released.|
-|mattermost_image_url|✖|We will consider support after elastalert 2 2.0.5 is released.|
-|mattermost_thumb_url|✖|We will consider support after elastalert 2 2.0.5 is released.|
-|mattermost_author_name|✖|We will consider support after elastalert 2 2.0.5 is released.|
-|mattermost_author_link|✖|We will consider support after elastalert 2 2.0.5 is released.|
-|mattermost_author_icon|✖|We will consider support after elastalert 2 2.0.5 is released.|
+|mattermost_title_link|✖|We will consider support after elastalert 2 2.1.0 is released.|
+|mattermost_footer|✖|We will consider support after elastalert 2 2.1.0 is released.|
+|mattermost_footer_icon|✖|We will consider support after elastalert 2 2.1.0 is released.|
+|mattermost_image_url|✖|We will consider support after elastalert 2 2.1.0 is released.|
+|mattermost_thumb_url|✖|We will consider support after elastalert 2 2.1.0 is released.|
+|mattermost_author_name|✖|We will consider support after elastalert 2 2.1.0 is released.|
+|mattermost_author_link|✖|We will consider support after elastalert 2 2.1.0 is released.|
+|mattermost_author_icon|✖|We will consider support after elastalert 2 2.1.0 is released.|
 
 ---
 
@@ -329,14 +329,14 @@ Support 1.5.1～
 |slack_attach_kibana_discover_url|〇(1.6.0)||
 |slack_kibana_discover_color|〇(1.6.0)||
 |slack_kibana_discover_title|〇(1.6.0)||
-|slack_footer|✖|We will consider support after elastalert 2 2.0.5 is released.|
-|slack_footer_icon|✖|We will consider support after elastalert 2 2.0.5 is released.|
-|slack_image_url|✖|We will consider support after elastalert 2 2.0.5 is released.|
-|slack_thumb_url|✖|We will consider support after elastalert 2 2.0.5 is released.|
-|slack_author_name|✖|We will consider support after elastalert 2 2.0.5 is released.|
-|slack_author_link|✖|We will consider support after elastalert 2 2.0.5 is released.|
-|slack_author_icon|✖|We will consider support after elastalert 2 2.0.5 is released.|
-|slack_msg_pretext|✖|We will consider support after elastalert 2 2.0.5 is released.|
+|slack_footer|✖|We will consider support after elastalert 2 2.1.0 is released.|
+|slack_footer_icon|✖|We will consider support after elastalert 2 2.1.0 is released.|
+|slack_image_url|✖|We will consider support after elastalert 2 2.1.0 is released.|
+|slack_thumb_url|✖|We will consider support after elastalert 2 2.1.0 is released.|
+|slack_author_name|✖|We will consider support after elastalert 2 2.1.0 is released.|
+|slack_author_link|✖|We will consider support after elastalert 2 2.1.0 is released.|
+|slack_author_icon|✖|We will consider support after elastalert 2 2.1.0 is released.|
+|slack_msg_pretext|✖|We will consider support after elastalert 2 2.1.0 is released.|
 
 ---
 
