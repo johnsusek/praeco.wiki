@@ -1,3 +1,5 @@
+[praecoapp/elastalert-server ChangeLog](https://github.com/johnsusek/elastalert-server/blob/master/DockerImageLog.md)
+
 |elastalert-server|praeco<br>1.2.0|praeco<br>1.2.1|praeco<br>1.3.0|praeco<br>1.4.0|praeco<br>1.5.0|praeco<br>1.5.1|praeco<br>1.5.2|praeco<br>1.5.3|praeco<br>1.5.4|praeco<br>1.6.0|praeco<br>1.7.0|praeco<br>1.8.0|praeco<br>1.8.1|praeco<br>1.8.2|praeco<br>1.8.3|praeco<br>1.8.4|praeco<br>1.8.5|praeco<br>1.8.6|
 |-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |20210517|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|○|
