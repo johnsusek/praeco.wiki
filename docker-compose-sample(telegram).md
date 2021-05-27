@@ -3,10 +3,6 @@
 telegram_proxy_login and telegram_proxy_pass are not mentioned in the documentation<br>
 https://elastalert.readthedocs.io/en/latest/ruletypes.html#telegram
 
-**elastalert/alerts.py**
-
-https://github.com/Yelp/elastalert/blob/master/elastalert/alerts.py#L1602<br>
-
 telegram_bot_token and telegram_room_id are required
 
 telegram_bot_token<br>
