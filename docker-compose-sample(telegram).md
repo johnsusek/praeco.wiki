@@ -1,7 +1,7 @@
 **document**
 
 telegram_proxy_login and telegram_proxy_pass are not mentioned in the documentation<br>
-https://elastalert.readthedocs.io/en/latest/ruletypes.html#telegram
+https://elastalert2.readthedocs.io/en/latest/ruletypes.html#telegram
 
 telegram_bot_token and telegram_room_id are required
 
@@ -32,6 +32,8 @@ telegram_bot_token<br>
 [Telegramのインストール方法](https://dialog-system-live-competition.github.io/dslc2/%E3%83%A9%E3%82%A4%E3%83%96%E3%82%B3%E3%83%B3%E3%83%9A%E8%AC%9B%E7%BF%92%E4%BC%9A%E8%B3%87%E6%96%99%EF%BC%88Telegram%E6%8E%A5%E7%B6%9A%EF%BC%89.pdf)
 
 [telegram bot can't send messages to super group](https://stackoverflow.com/questions/52707226/telegram-bot-cant-send-messages-to-super-group)
+
+[Telegram Bot - how to get a group chat id?](https://stackoverflow.com/questions/32423837/telegram-bot-how-to-get-a-group-chat-id)
 
 **setting and Operation check**
 
