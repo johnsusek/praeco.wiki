@@ -240,14 +240,19 @@ Support 1.1.0～
 |mattermost_msg_pretext|〇(1.8.5)||
 |mattermost_msg_color|〇||
 |mattermost_msg_fields|✖|BaseRule.config|
-|mattermost_title_link|✖|We will consider support after elastalert 2 2.1.0 is released.|
-|mattermost_footer|✖|We will consider support after elastalert 2 2.1.0 is released.|
-|mattermost_footer_icon|✖|We will consider support after elastalert 2 2.1.0 is released.|
-|mattermost_image_url|✖|We will consider support after elastalert 2 2.1.0 is released.|
-|mattermost_thumb_url|✖|We will consider support after elastalert 2 2.1.0 is released.|
-|mattermost_author_name|✖|We will consider support after elastalert 2 2.1.0 is released.|
-|mattermost_author_link|✖|We will consider support after elastalert 2 2.1.0 is released.|
-|mattermost_author_icon|✖|We will consider support after elastalert 2 2.1.0 is released.|
+|mattermost_title|〇(1.8.7)||
+|mattermost_title_link|〇(1.8.7)||
+|mattermost_footer|〇(1.8.7)||
+|mattermost_footer_icon|〇(1.8.7)||
+|mattermost_image_url|〇(1.8.7)||
+|mattermost_thumb_url|〇(1.8.7)||
+|mattermost_author_name|〇(1.8.7)||
+|mattermost_author_link|〇(1.8.7)||
+|mattermost_author_icon|〇(1.8.7)||
+|mattermost_attach_kibana_discover_url|〇(1.8.7)||
+|mattermost_kibana_discover_color|〇(1.8.7)||
+|mattermost_kibana_discover_title|〇(1.8.7)||
+
 
 ---
 
@@ -286,6 +291,21 @@ Support 1.3.0～
 |pagertree_integration_url|〇||
 |pagertree_proxy|〇(1.8.5)||
 
+---
+
+**Rocket.Chat**
+
+Support 1.8.7～
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|rocket_chat_webhook_url|✖|BaseRule.config|
+|xxx|〇||
+|xxx|〇||
+|xxx|〇||
+|xxx|〇||
+|xxx|〇||
+|xxx|〇||
 ---
 
 **ServiceNow**
@@ -329,14 +349,14 @@ Support 1.5.1～
 |slack_attach_kibana_discover_url|〇(1.6.0)||
 |slack_kibana_discover_color|〇(1.6.0)||
 |slack_kibana_discover_title|〇(1.6.0)||
-|slack_footer|✖|We will consider support after elastalert 2 2.1.0 is released.|
-|slack_footer_icon|✖|We will consider support after elastalert 2 2.1.0 is released.|
-|slack_image_url|✖|We will consider support after elastalert 2 2.1.0 is released.|
-|slack_thumb_url|✖|We will consider support after elastalert 2 2.1.0 is released.|
-|slack_author_name|✖|We will consider support after elastalert 2 2.1.0 is released.|
-|slack_author_link|✖|We will consider support after elastalert 2 2.1.0 is released.|
-|slack_author_icon|✖|We will consider support after elastalert 2 2.1.0 is released.|
-|slack_msg_pretext|✖|We will consider support after elastalert 2 2.1.0 is released.|
+|slack_footer|〇(1.8.7)||
+|slack_footer_icon|〇(1.8.7)||
+|slack_image_url|〇(1.8.7)||
+|slack_thumb_url|〇(1.8.7)||
+|slack_author_name|〇(1.8.7)||
+|slack_author_link|〇(1.8.7)||
+|slack_author_icon|〇(1.8.7)||
+|slack_msg_pretext|〇(1.8.7)||
 
 ---
 
