@@ -28,13 +28,27 @@ Support 1.8.0～
 
 ---
 
-**AWS SES**
+**Amazon SES**
 
-We will consider support after elastalert 2 2.1.0 is released.
+Support 1.8.7～
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|ses_email|〇||
+|ses_from_addr|〇||
+|ses_aws_access_key|〇||
+|ses_aws_secret_key|〇||
+|ses_aws_region|〇||
+|ses_aws_profile|〇||
+|ses_email_reply_to|〇||
+|ses_cc|〇||
+|ses_bcc|〇||
+|ses_email_from_field|〇||
+|ses_email_add_domain|〇||
 
 ---
 
-**AWS SNS**
+**Amazon SNS**
 
 Support 1.2.0～
 
@@ -300,12 +314,13 @@ Support 1.8.7～
 | name | UI | Remark |
 |:-----|:--:|--------|
 |rocket_chat_webhook_url|✖|BaseRule.config|
-|xxx|〇||
-|xxx|〇||
-|xxx|〇||
-|xxx|〇||
-|xxx|〇||
-|xxx|〇||
+|rocket_chat_username_override|〇||
+|rocket_chat_channel_override|〇||
+|rocket_chat_emoji_override|〇||
+|rocket_chat_msg_color|〇||
+|rocket_chat_text_string|〇||
+|rocket_chat_proxy|〇||
+|rocket_chat_alert_fields|✖|BaseRule.config|
 ---
 
 **ServiceNow**
