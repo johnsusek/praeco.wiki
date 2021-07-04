@@ -13,7 +13,7 @@ Support 1.8.0～
 |alert_missing_value|✖|BaseRule.config|
 |alerta_severity|〇||
 |alerta_resource|〇||
-|alerta_environment|〇(1.8.1)||
+|alerta_environment|〇(1.8.1～)||
 |alerta_origin|✖|BaseRule.config|
 |alerta_service|✖|BaseRule.config|
 |alerta_text|〇||
@@ -82,8 +82,8 @@ Support 1.1.0～
 | name | UI | Remark |
 |:-----|:--:|--------|
 |command|〇||
-|pipe_match_json|〇(1.8.5)||
-|pipe_alert_text|〇(1.8.5)||
+|pipe_match_json|〇(1.8.5～)||
+|pipe_alert_text|〇(1.8.5～)||
 |fail_on_non_zero_exit|✖|BaseRule.config|
 
 ---
@@ -134,16 +134,16 @@ Support 1.6.0～
 | name | UI | Remark |
 |:-----|:--:|--------|
 |email|〇||
-|smtp_host|〇(1.8.5)||
-|smtp_ssl|〇(1.8.5)||
+|smtp_host|〇(1.8.5～)||
+|smtp_ssl|〇(1.8.5～)||
 |from_addr|〇||
-|smtp_auth_file|〇(1.8.5)||
-|smtp_key_file|〇(1.8.5)||
-|smtp_cert_file|〇(1.8.5)||
+|smtp_auth_file|〇(1.8.5～)||
+|smtp_key_file|〇(1.8.5～)||
+|smtp_cert_file|〇(1.8.5～)||
 |cc|〇||
 |bcc|〇||
-|email_from_field|〇(1.8.5)||
-|email_add_domain|〇(1.8.5)||
+|email_from_field|〇(1.8.5～)||
+|email_add_domain|〇(1.8.5～)||
 |email_format|✖|Not Support|
 |email_reply_to|〇||
 
@@ -169,9 +169,9 @@ Support 1.1.0～
 
 | name | UI | Remark |
 |:-----|:--:|--------|
-|gitter_webhook_url|〇(1.8.5)||
+|gitter_webhook_url|〇(1.8.5～)||
 |gitter_msg_level|〇||
-|gitter_proxy|〇(1.8.5)||
+|gitter_proxy|〇(1.8.5～)||
 
 ---
 
@@ -184,9 +184,9 @@ Support 1.4.0～
 |googlechat_webhook_url|〇||
 |googlechat_format|〇||
 |googlechat_header_title|〇||
-|googlechat_header_subtitle|〇(1.8.5)||
-|googlechat_header_image|〇(1.8.5)||
-|googlechat_footer_kibanalink|〇(1.8.5)||
+|googlechat_header_subtitle|〇(1.8.5～)||
+|googlechat_header_image|〇(1.8.5～)||
+|googlechat_footer_kibanalink|〇(1.8.5～)||
 
 ---
 
@@ -195,12 +195,12 @@ Support 1.4.0～
 | name | UI | Remark |
 |:-----|:--:|--------|
 |http_post_url|〇||
-|http_post_proxy|〇(1.8.5)||
+|http_post_proxy|〇(1.8.5～)||
 |http_post_payload|✖|BaseRule.config|
 |http_post_static_payload|✖|BaseRule.config|
 |http_post_all_values|✖|BaseRule.config|
 |http_post_headers|✖|BaseRule.config|
-|http_post_timeout|〇(1.8.5)||
+|http_post_timeout|〇(1.8.5～)||
 
 ---
 
@@ -246,26 +246,26 @@ Support 1.1.0～
 | name | UI | Remark |
 |:-----|:--:|--------|
 |mattermost_webhook_url|✖|BaseRule.config|
-|mattermost_proxy|〇(1.8.5)||
-|mattermost_ignore_ssl_errors|〇(1.8.5)||
+|mattermost_proxy|〇(1.8.5～)||
+|mattermost_ignore_ssl_errors|〇(1.8.5～)||
 |mattermost_username_override|〇||
 |mattermost_channel_override|〇||
-|mattermost_icon_url_override|〇(1.8.5)||
-|mattermost_msg_pretext|〇(1.8.5)||
+|mattermost_icon_url_override|〇(1.8.5～)||
+|mattermost_msg_pretext|〇(1.8.5～)||
 |mattermost_msg_color|〇||
 |mattermost_msg_fields|✖|BaseRule.config|
-|mattermost_title|〇(1.8.7)||
-|mattermost_title_link|〇(1.8.7)||
-|mattermost_footer|〇(1.8.7)||
-|mattermost_footer_icon|〇(1.8.7)||
-|mattermost_image_url|〇(1.8.7)||
-|mattermost_thumb_url|〇(1.8.7)||
-|mattermost_author_name|〇(1.8.7)||
-|mattermost_author_link|〇(1.8.7)||
-|mattermost_author_icon|〇(1.8.7)||
-|mattermost_attach_kibana_discover_url|〇(1.8.7)||
-|mattermost_kibana_discover_color|〇(1.8.7)||
-|mattermost_kibana_discover_title|〇(1.8.7)||
+|mattermost_title|〇(1.8.7～)||
+|mattermost_title_link|〇(1.8.7～)||
+|mattermost_footer|〇(1.8.7～)||
+|mattermost_footer_icon|〇(1.8.7～)||
+|mattermost_image_url|〇(1.8.7～)||
+|mattermost_thumb_url|〇(1.8.7～)||
+|mattermost_author_name|〇(1.8.7～)||
+|mattermost_author_link|〇(1.8.7～)||
+|mattermost_author_icon|〇(1.8.7～)||
+|mattermost_attach_kibana_discover_url|〇(1.8.7～)||
+|mattermost_kibana_discover_color|〇(1.8.7～)||
+|mattermost_kibana_discover_title|〇(1.8.7～)||
 
 
 ---
@@ -277,9 +277,9 @@ Support 1.1.0～
 | name | UI | Remark |
 |:-----|:--:|--------|
 |ms_teams_webhook_url|〇||
-|ms_teams_proxy|〇(1.8.5)||
-|ms_teams_alert_summary|〇(1.8.5)||
-|ms_teams_alert_fixed_width|〇(1.8.5)||
+|ms_teams_proxy|〇(1.8.5～)||
+|ms_teams_alert_summary|〇(1.8.5～)||
+|ms_teams_alert_fixed_width|〇(1.8.5～)||
 |ms_teams_theme_color|〇||
 
 ---
@@ -303,7 +303,7 @@ Support 1.3.0～
 | name | UI | Remark |
 |:-----|:--:|--------|
 |pagertree_integration_url|〇||
-|pagertree_proxy|〇(1.8.5)||
+|pagertree_proxy|〇(1.8.5～)||
 
 ---
 
@@ -321,6 +321,13 @@ Support 1.8.7～
 |rocket_chat_text_string|〇||
 |rocket_chat_proxy|〇||
 |rocket_chat_alert_fields|✖|BaseRule.config|
+|rocket_chat_attach_kibana_discover_url|〇(1.8.8～)||
+|rocket_chat_kibana_discover_color|〇(1.8.8～)||
+|rocket_chat_kibana_discover_title|〇(1.8.8～)||
+|rocket_chat_ca_certs|〇(1.8.8～)||
+|rocket_chat_ignore_ssl_errors|〇(1.8.8～)||
+|rocket_chat_timeout|〇(1.8.8～)||
+
 ---
 
 **ServiceNow**
@@ -339,7 +346,9 @@ Support 1.5.1～
 |subcategory|〇||
 |cmdb_ci|〇||
 |caller_id|〇||
-|servicenow_proxy|〇(1.8.5)||
+|servicenow_proxy|〇(1.8.5～)||
+|servicenow_impact|〇(1.8.8～)||
+|servicenow_urgency|〇(1.8.8～)||
 
 ---
 
@@ -348,30 +357,30 @@ Support 1.5.1～
 | name | UI | Remark |
 |:-----|:--:|--------|
 |slack_webhook_url|✖|BaseRule.config|
-|slack_proxy|〇(1.8.5)||
+|slack_proxy|〇(1.8.5～)||
 |slack_username_override|〇||
 |slack_channel_override|〇||
 |slack_title_link|〇||
 |slack_emoji_override|〇||
-|slack_icon_url_override|〇(1.8.5)||
+|slack_icon_url_override|〇(1.8.5～)||
 |slack_msg_color|〇||
-|slack_parse_override|〇(1.8.5)||
-|slack_text_string|〇(1.8.5)||
-|slack_alert_fields|〇(1.8.5)||
-|slack_ignore_ssl_errors|〇(1.8.5)||
-|slack_timeout|〇(1.8.5)||
-|slack_ca_certs|〇(1.8.5)||
-|slack_attach_kibana_discover_url|〇(1.6.0)||
-|slack_kibana_discover_color|〇(1.6.0)||
-|slack_kibana_discover_title|〇(1.6.0)||
-|slack_footer|〇(1.8.7)||
-|slack_footer_icon|〇(1.8.7)||
-|slack_image_url|〇(1.8.7)||
-|slack_thumb_url|〇(1.8.7)||
-|slack_author_name|〇(1.8.7)||
-|slack_author_link|〇(1.8.7)||
-|slack_author_icon|〇(1.8.7)||
-|slack_msg_pretext|〇(1.8.7)||
+|slack_parse_override|〇(1.8.5～)||
+|slack_text_string|〇(1.8.5～)||
+|slack_alert_fields|〇(1.8.5～)||
+|slack_ignore_ssl_errors|〇(1.8.5～)||
+|slack_timeout|〇(1.8.5～)||
+|slack_ca_certs|〇(1.8.5～)||
+|slack_attach_kibana_discover_url|〇(1.6.0～)||
+|slack_kibana_discover_color|〇(1.6.0～)||
+|slack_kibana_discover_title|〇(1.6.0～)||
+|slack_footer|〇(1.8.7～)||
+|slack_footer_icon|〇(1.8.7～)||
+|slack_image_url|〇(1.8.7～)||
+|slack_thumb_url|〇(1.8.7～)||
+|slack_author_name|〇(1.8.7～)||
+|slack_author_link|〇(1.8.7～)||
+|slack_author_icon|〇(1.8.7～)||
+|slack_msg_pretext|〇(1.8.7～)||
 
 ---
 
@@ -386,7 +395,7 @@ Support 1.5.0～
 |victorops_message_type|〇||
 |victorops_entity_id|〇||
 |victorops_entity_display_name|〇||
-|victorops_proxy|〇(1.8.5)||
+|victorops_proxy|〇(1.8.5～)||
 
 ---
 
@@ -401,7 +410,7 @@ Support 1.5.0～
 |stomp_login|〇|default 'admin'|
 |stomp_password|〇|default 'admin'|
 |stomp_destination|〇|default '/queue/ALERT'|
-|stomp_ssl|〇(1.8.5)||
+|stomp_ssl|〇(1.8.5～)||
 
 ---
 
@@ -412,9 +421,9 @@ Support 1.5.0～
 |telegram_bot_token|✖|BaseRule.config|
 |telegram_room_id|〇||
 |telegram_api_url|✖|default value 'api.telegram.org'|
-|telegram_proxy|〇(1.8.5)||
-|telegram_proxy_login|〇(1.8.5)||
-|telegram_proxy_pass|〇(1.8.5)||
+|telegram_proxy|〇(1.8.5～)||
+|telegram_proxy_login|〇(1.8.5～)||
+|telegram_proxy_pass|〇(1.8.5～)||
 
 ---
 
@@ -440,8 +449,8 @@ Support 1.3.0～
 |twilio_auth_token|〇||
 |twilio_to_number|〇||
 |twilio_from_number|〇||
-|twilio_message_service_sid|〇(1.8.6)||
-|twilio_use_copilot|〇(1.8.6)||
+|twilio_message_service_sid|〇(1.8.6～)||
+|twilio_use_copilot|〇(1.8.6～)||
 
 ---
 
@@ -451,8 +460,8 @@ Support 1.2.0～
 
 | name | UI | Remark |
 |:-----|:--:|--------|
-|zbx_sender_host|〇(1.8.5)||
-|zbx_sender_port|〇(1.8.5)||
+|zbx_sender_host|〇(1.8.5～)||
+|zbx_sender_port|〇(1.8.5～)||
 |zbx_host|〇||
 |zbx_key|〇||
 
