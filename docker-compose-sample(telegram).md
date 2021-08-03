@@ -64,6 +64,9 @@ BaseRule.config
 |  |--config
 |  |  |--api.config.json
 |  |  |--elastalert.yaml
+|  |--nginx_config
+|  |  |--nginx.conf
+|  |  |--default.conf
 |  |--public
 |  |  |--praeco.config.json
 |  |--rule_templates
@@ -363,6 +366,70 @@ alert_time_limit:
 skip_invalid: True
 
 profile: default
+```
+
+**praeco/nginx_config/nginx.conf**
+
+```
+user  www-data;
+worker_processes  1;
+
+error_log  stderr warn;
+pid        /var/run/nginx.pid;
+
+
+events {
+    worker_connections  1024;
+}
+
+http {
+    include       /etc/nginx/mime.types;
+    default_type  application/octet-stream;
+
+    sendfile        off;
+
+    keepalive_timeout  60;
+
+    #gzip  on;
+
+    include /etc/nginx/conf.d/*.conf;
+}
+```
+
+**praeco/nginx_config/default.conf**
+
+```
+# cache github api
+proxy_cache_path /tmp/nginx_cache levels=1:2 keys_zone=github_api_cache:60m max_size=10g 
+                 inactive=60m use_temp_path=off;
+
+server {
+  listen 8080;
+  #rewrite ^/my-path(/.*)$ $1 last;
+
+  location /api {
+      rewrite ^/api/?(.*)$ /$1 break;
+      proxy_pass http://elastalert:3030/;
+  }
+
+  location /api-ws {
+      rewrite ^/api-ws/?(.*)$ /$1 break;
+      proxy_pass http://elastalert:3333/;
+      proxy_http_version 1.1;
+      proxy_set_header Upgrade $http_upgrade;
+      proxy_set_header Connection "Upgrade";
+  }
+
+  location /api-app/releases {
+      proxy_cache github_api_cache;
+      proxy_pass https://api.github.com/repos/ServerCentral/praeco/releases;
+  }
+
+  location / {
+      root /var/www/html;
+      try_files $uri $uri/ /index.html;
+  }
+}
 ```
 
 **praeco/public/praeco.config.json**
