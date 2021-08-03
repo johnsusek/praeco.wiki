@@ -64,9 +64,6 @@ BaseRule.config
 |  |--config
 |  |  |--api.config.json
 |  |  |--elastalert.yaml
-|  |--nginx_config
-|  |  |--default.conf
-|  |  |--nginx.conf
 |  |--public
 |  |  |--praeco.config.json
 |  |--rule_templates
