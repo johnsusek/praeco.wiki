@@ -201,6 +201,8 @@ Support 1.4.0～
 |http_post_all_values|✖|BaseRule.config|
 |http_post_headers|✖|BaseRule.config|
 |http_post_timeout|〇(1.8.5～)||
+|http_post_ca_certs|✖|BaseRule.config|
+|http_post_ignore_ssl_errors|✖|BaseRule.config|
 
 ---
 
