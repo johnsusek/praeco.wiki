@@ -206,7 +206,7 @@ Support 1.4.0～
 
 ---
 
-**JIRA**
+**Jira**
 
 | name | UI | Remark |
 |:-----|:--:|--------|
