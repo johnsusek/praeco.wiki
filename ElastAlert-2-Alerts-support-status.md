@@ -28,7 +28,7 @@ Support 1.8.0～
 
 ---
 
-**Amazon SES**
+**AWS SES (Amazon Simple Email Service)**
 
 Support 1.8.7～
 
@@ -48,7 +48,7 @@ Support 1.8.7～
 
 ---
 
-**Amazon SNS**
+**AWS SNS (Amazon Simple Notification Service)**
 
 Support 1.2.0～
 
@@ -70,8 +70,6 @@ Support 1.6.0～
 |:-----|:--:|--------|
 |chatwork_apikey|〇||
 |chatwork_room_id|〇||
-
-
 
 ---
 
@@ -426,6 +424,12 @@ Support 1.5.0～
 |telegram_proxy|〇(1.8.5～)||
 |telegram_proxy_login|〇(1.8.5～)||
 |telegram_proxy_pass|〇(1.8.5～)||
+
+---
+
+**Tencent SMS**
+
+Not Support
 
 ---
 
