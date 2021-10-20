@@ -292,7 +292,26 @@ Not Support
 
 **PagerDuty**
 
-Not Support
+Support 1.8.10～
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|pagerduty_service_key|〇||
+|pagerduty_client_name|〇||
+|pagerduty_event_type|〇||
+|pagerduty_incident_key|〇||
+|pagerduty_incident_key_args|✖|BaseRule.config|
+|pagerduty_proxy|〇||
+|pagerduty_api_version|〇||
+|pagerduty_v2_payload_class|〇||
+|pagerduty_v2_payload_class_args|✖|BaseRule.config|
+|pagerduty_v2_payload_component|〇||
+|pagerduty_v2_payload_component_args|✖|BaseRule.config|
+|pagerduty_v2_payload_group|〇||
+|pagerduty_v2_payload_group_args|✖|BaseRule.config|
+|pagerduty_v2_payload_severity|〇||
+|pagerduty_v2_payload_source|〇||
+|pagerduty_v2_payload_source_args|✖|BaseRule.config|
 
 ---
 
