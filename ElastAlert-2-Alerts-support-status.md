@@ -313,7 +313,7 @@ Support 1.8.10～
 |pagerduty_v2_payload_source|〇||
 |pagerduty_v2_payload_source_args|✖|BaseRule.config|
 |pagerduty_v2_payload_custom_details|✖|BaseRule.config|
-|pagerduty_v2_payload_include_all_info|✖|BaseRule.config|
+|pagerduty_v2_payload_include_all_info|〇||
 
 ---
 
