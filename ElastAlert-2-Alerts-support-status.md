@@ -28,6 +28,12 @@ Support 1.8.0～
 
 ---
 
+**Alertmanager**
+
+Not Support
+
+---
+
 **AWS SES (Amazon Simple Email Service)**
 
 Support 1.8.7～
