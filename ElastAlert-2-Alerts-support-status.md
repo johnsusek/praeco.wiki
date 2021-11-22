@@ -210,6 +210,12 @@ Support 1.4.0～
 
 ---
 
+**HTTP POST2**
+
+Not Support
+
+---
+
 **Jira**
 
 | name | UI | Remark |
