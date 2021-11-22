@@ -212,7 +212,7 @@ Support 1.4.0～
 
 **HTTP POST2**
 
-Not Support
+Support 1.8.10～
 
 ---
 
@@ -462,7 +462,7 @@ Support 1.5.0～
 
 **Tencent SMS**
 
-Not Support
+Support 1.8.10～
 
 ---
 
