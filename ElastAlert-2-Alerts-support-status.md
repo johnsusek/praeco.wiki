@@ -205,8 +205,8 @@ Support 1.4.0～
 |http_post_all_values|✖|BaseRule.config|
 |http_post_headers|✖|BaseRule.config|
 |http_post_timeout|〇(1.8.5～)||
-|http_post_ca_certs|✖|BaseRule.config|
-|http_post_ignore_ssl_errors|✖|BaseRule.config|
+|http_post_ca_certs|〇(1.8.10～)||
+|http_post_ignore_ssl_errors|〇(1.8.10～)||
 
 ---
 
@@ -312,18 +312,18 @@ Support 1.8.10～
 |pagerduty_client_name|〇||
 |pagerduty_event_type|〇||
 |pagerduty_incident_key|〇||
-|pagerduty_incident_key_args|✖|BaseRule.config|
+|pagerduty_incident_key_args|〇||
 |pagerduty_proxy|〇||
 |pagerduty_api_version|〇||
 |pagerduty_v2_payload_class|〇||
-|pagerduty_v2_payload_class_args|✖|BaseRule.config|
+|pagerduty_v2_payload_class_args|〇||
 |pagerduty_v2_payload_component|〇||
-|pagerduty_v2_payload_component_args|✖|BaseRule.config|
+|pagerduty_v2_payload_component_args|〇||
 |pagerduty_v2_payload_group|〇||
-|pagerduty_v2_payload_group_args|✖|BaseRule.config|
+|pagerduty_v2_payload_group_args|〇||
 |pagerduty_v2_payload_severity|〇||
 |pagerduty_v2_payload_source|〇||
-|pagerduty_v2_payload_source_args|✖|BaseRule.config|
+|pagerduty_v2_payload_source_args|〇||
 |pagerduty_v2_payload_custom_details|✖|BaseRule.config|
 |pagerduty_v2_payload_include_all_info|〇||
 
