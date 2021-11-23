@@ -210,9 +210,21 @@ Support 1.4.0～
 
 ---
 
-**HTTP POST2**
+**HTTP POST 2**
 
 Support 1.8.10～
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|http_post2_url|〇||
+|http_post2_proxy|〇||
+|http_post2_timeout|〇||
+|http_post2_ca_certs|〇||
+|http_post2_ignore_ssl_errors|〇||
+|http_post2_payload|✖|BaseRule.config|
+|http_post2_raw_fields|✖|BaseRule.config|
+|http_post2_headers|✖|BaseRule.config|
+|http_post2_all_values|✖|BaseRule.config|
 
 ---
 
