@@ -76,6 +76,9 @@ Support 1.6.0～
 |:-----|:--:|--------|
 |chatwork_apikey|〇||
 |chatwork_room_id|〇||
+|chatwork_proxy|✖|BaseRule.config|
+|chatwork_proxy_login|✖|BaseRule.config|
+|chatwork_proxy_pass|✖|BaseRule.config|
 
 ---
 
@@ -475,6 +478,17 @@ Support 1.5.0～
 **Tencent SMS**
 
 Support 1.8.10～
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|tencent_sms_secret_id|〇||
+|tencent_sms_secret_key|〇||
+|tencent_sms_sdk_appid|〇||
+|tencent_sms_to_number|〇||
+|tencent_sms_region|〇||
+|tencent_sms_sign_name|〇||
+|tencent_sms_template_id|〇||
+|tencent_sms_template_parm|〇||
 
 ---
 
