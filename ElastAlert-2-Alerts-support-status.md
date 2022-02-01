@@ -203,13 +203,13 @@ Support 1.4.0～
 |:-----|:--:|--------|
 |http_post_url|〇||
 |http_post_proxy|〇(1.8.5～)||
+|http_post_timeout|〇(1.8.5～)||
+|http_post_ca_certs|〇(1.8.10～)||
+|http_post_ignore_ssl_errors|〇(1.8.10～)||
 |http_post_payload|✖|BaseRule.config|
 |http_post_static_payload|✖|BaseRule.config|
 |http_post_all_values|✖|BaseRule.config|
 |http_post_headers|✖|BaseRule.config|
-|http_post_timeout|〇(1.8.5～)||
-|http_post_ca_certs|〇(1.8.10～)||
-|http_post_ignore_ssl_errors|〇(1.8.10～)||
 
 ---
 
@@ -414,7 +414,7 @@ Support 1.5.1～
 |slack_msg_color|〇||
 |slack_parse_override|〇(1.8.5～)||
 |slack_text_string|〇(1.8.5～)||
-|slack_alert_fields|〇(1.8.5～)||
+|slack_alert_fields|✖|BaseRule.config|
 |slack_ignore_ssl_errors|〇(1.8.5～)||
 |slack_timeout|〇(1.8.5～)||
 |slack_ca_certs|〇(1.8.5～)||
