@@ -308,6 +308,9 @@ Support 1.1.0～
 |ms_teams_alert_summary|〇(1.8.5～)||
 |ms_teams_alert_fixed_width|〇(1.8.5～)||
 |ms_teams_theme_color|〇||
+|ms_teams_alert_facts|✖|BaseRule.config|
+|ms_teams_attach_kibana_discover_url|✖|BaseRule.config|
+|ms_teams_kibana_discover_title|✖|BaseRule.config|
 
 ---
 
