@@ -127,9 +127,9 @@ Support 1.6.0～
 |:-----|:--:|--------|
 |discord_webhook_url|〇||
 |discord_emoji_title|〇||
-|discord_proxy|〇||
-|discord_proxy_login|〇||
-|discord_proxy_password|〇||
+|discord_proxy|✖|BaseRule.config|
+|discord_proxy_login|✖|BaseRule.config|
+|discord_proxy_password|✖|BaseRule.config|
 |discord_embed_color|✖|BaseRule.config|
 |discord_embed_footer|〇||
 |discord_embed_icon_url|〇||
