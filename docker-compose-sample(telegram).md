@@ -121,8 +121,9 @@ services:
       - 9200:9200
       - 9300:9300
     environment:
-      - ES_JAVA_OPTS=-Xms256m -Xmx512m
       - discovery.type=single-node
+      - xpack.security.enabled=false
+      - ES_JAVA_OPTS=-Xms1g -Xmx1g
     restart: always
     volumes:
       - ./es/data:/usr/share/elasticsearch/data
@@ -226,16 +227,17 @@ services:
 ```yaml
 cluster.name: "docker-cluster"
 network.host: 0.0.0.0
-discovery.zen.minimum_master_nodes: 1
+#discovery.zen.minimum_master_nodes: 1
 ```
 
 **kibana/config/kibana.yml**
 
 ```yaml
 server.name: kibana
-server.host: "0"
+server.host: "0.0.0.0"
+server.shutdownTimeout: "5s"
 elasticsearch.hosts: http://elasticsearch:9200
-xpack.monitoring.ui.container.elasticsearch.enabled: true
+monitoring.ui.container.elasticsearch.enabled: true
 ```
 
 **praeco/bin/elastalert-start.sh**
