@@ -116,7 +116,7 @@ version: "3.7"
 services:
   elasticsearch:
     container_name: elasticsearch
-    image: docker.elastic.co/elasticsearch/elasticsearch:7.14.0
+    image: docker.elastic.co/elasticsearch/elasticsearch:7.17.1
     ports:
       - 9200:9200
       - 9300:9300
@@ -137,7 +137,7 @@ services:
 
   kibana:
     container_name: kibana
-    image: docker.elastic.co/kibana/kibana:7.14.0
+    image: docker.elastic.co/kibana/kibana:7.17.1
     ports:
       - 5601:5601
     depends_on:
@@ -196,7 +196,7 @@ services:
   fluentd:
     container_name: fluentd
     build: ./fluentd/dockerfiles
-    image: fluentd:1.9.3
+    image: fluentd:1.14.6
     ports:
       - 24224:24224
       - 24224:24224/udp
@@ -455,7 +455,7 @@ telegram_bot_token: 'xxxxxxxxxx:xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx'
 **fluentd/dockerfiles/Dockerfile**
 
 ```shell
-FROM fluent/fluentd:v1.9.3-debian-1.0
+FROM fluent/fluentd:v1.14.6-debian-1.0
 
 # Use root account to use apt
 USER root
@@ -465,8 +465,13 @@ USER root
 RUN buildDeps="sudo make gcc g++ libc-dev" \
  && apt-get update \
  && apt-get install -y --no-install-recommends $buildDeps \
- && sudo gem install fluent-plugin-elasticsearch -v 4.0.6 \
  && sudo gem install fluent-plugin-mysqlslowquery -v 0.0.9 \
+&& sudo gem install 'elasticsearch:7.17.0' \
+                     'elasticsearch-api:7.17.0' \
+                     'elasticsearch-xpack:7.17.0' \
+                     fluent-plugin-elasticsearch \
+                     oj \
+                     fluent-plugin-rewrite-tag-filter \
  && sudo gem sources --clear-all \
  && SUDO_FORCE_REMOVE=yes \
     apt-get purge -y --auto-remove \
