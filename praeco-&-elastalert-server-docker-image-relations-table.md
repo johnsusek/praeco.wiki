@@ -2,6 +2,7 @@
 
 |elastalert-server|praeco<br>1.2.0|praeco<br>1.2.1|praeco<br>1.3.0|praeco<br>1.4.0|praeco<br>1.5.0|praeco<br>1.5.1|praeco<br>1.5.2|praeco<br>1.5.3|praeco<br>1.5.4|praeco<br>1.6.0|praeco<br>1.7.0|praeco<br>1.8.0|praeco<br>1.8.1|praeco<br>1.8.2|praeco<br>1.8.3|praeco<br>1.8.4|praeco<br>1.8.5|praeco<br>1.8.6|praeco<br>1.8.7|praeco<br>1.8.8|praeco<br>1.8.9|praeco<br>1.8.10|
 |-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|20220422<br>(install jertel/elastalert2 2.4.0)|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|○|
 |20220308<br>(install jertel/elastalert2 2.4.0)|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|○|
 |20220109<br>(install jertel/elastalert2 2.3.0)|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|○|
 |20211115<br>(install jertel/elastalert2 2.2.3)|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|○|○|
