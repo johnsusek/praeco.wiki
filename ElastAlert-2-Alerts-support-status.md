@@ -434,6 +434,9 @@ Support 1.5.1～
 |slack_author_link|〇(1.8.7～)||
 |slack_author_icon|〇(1.8.7～)||
 |slack_msg_pretext|〇(1.8.7～)||
+|slack_attach_jira_ticket_url|✖|BaseRule.config|
+|slack_jira_ticket_color|✖|BaseRule.config|
+|slack_jira_ticket_title|✖|BaseRule.config|
 
 ---
 
