@@ -30,7 +30,23 @@ Support 1.8.0～
 
 **Alertmanager**
 
-Not Support
+Support 1.8.11～
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|alertmanager_api_version|✖|BaseRule.config|
+|alertmanager_hosts|✖|BaseRule.config|
+|alertmanager_labels|✖|BaseRule.config|
+|alertmanager_annotations|✖|BaseRule.config|
+|alertmanager_fields|✖|BaseRule.config|
+|alertmanager_alert_subject_labelname|〇||
+|alertmanager_alert_text_labelname|〇||
+|alertmanager_proxy|〇||
+|alertmanager_ca_certs|〇||
+|alertmanager_ignore_ssl_errors|〇||
+|alertmanager_timeout|〇||
+|alertmanager_basic_auth_login|〇||
+|alertmanager_basic_auth_password|〇||
 
 ---
 
@@ -76,9 +92,9 @@ Support 1.6.0～
 |:-----|:--:|--------|
 |chatwork_apikey|〇||
 |chatwork_room_id|〇||
-|chatwork_proxy|✖|BaseRule.config|
-|chatwork_proxy_login|✖|BaseRule.config|
-|chatwork_proxy_pass|✖|BaseRule.config|
+|chatwork_proxy|〇(1.8.11～)||
+|chatwork_proxy_login|〇(1.8.11～)||
+|chatwork_proxy_pass|〇(1.8.11～)||
 
 ---
 
@@ -91,7 +107,7 @@ Support 1.1.0～
 |command|〇||
 |pipe_match_json|〇(1.8.5～)||
 |pipe_alert_text|〇(1.8.5～)||
-|fail_on_non_zero_exit|✖|BaseRule.config|
+|fail_on_non_zero_exit|〇(1.8.11～)||
 
 ---
 
@@ -114,8 +130,19 @@ Not Support
 
 **Dingtalk**
 
-Not Support
+Support 1.8.11～
 
+| name | UI | Remark |
+|:-----|:--:|--------|
+|dingtalk_access_token|〇||
+|dingtalk_msgtype|〇||
+|dingtalk_proxy|〇||
+|dingtalk_proxy_login|〇||
+|dingtalk_proxy_pass|〇||
+|dingtalk_single_title|〇||
+|dingtalk_single_url|〇||
+|dingtalk_btn_orientation|〇||
+|dingtalk_btns|✖|BaseRule.config|
 
 ---
 
@@ -127,9 +154,9 @@ Support 1.6.0～
 |:-----|:--:|--------|
 |discord_webhook_url|〇||
 |discord_emoji_title|〇||
-|discord_proxy|✖|BaseRule.config|
-|discord_proxy_login|✖|BaseRule.config|
-|discord_proxy_password|✖|BaseRule.config|
+|discord_proxy|〇(1.8.11～)||
+|discord_proxy_login|〇(1.8.11～)||
+|discord_proxy_password|〇(1.8.11～)||
 |discord_embed_color|✖|BaseRule.config|
 |discord_embed_footer|〇||
 |discord_embed_icon_url|〇||
@@ -308,11 +335,11 @@ Support 1.1.0～
 |ms_teams_alert_summary|〇(1.8.5～)||
 |ms_teams_alert_fixed_width|〇(1.8.5～)||
 |ms_teams_theme_color|〇||
-|ms_teams_ca_certs|✖|BaseRule.config|
-|ms_teams_ignore_ssl_errors|✖|BaseRule.config|
-|ms_teams_alert_facts|✖|BaseRule.config|
-|ms_teams_attach_kibana_discover_url|✖|BaseRule.config|
-|ms_teams_kibana_discover_title|✖|BaseRule.config|
+|ms_teams_ca_certs|〇(1.8.11～)||
+|ms_teams_ignore_ssl_errors|〇(1.8.11～)||
+|ms_teams_alert_facts|〇(1.8.11～)||
+|ms_teams_attach_kibana_discover_url|〇(1.8.11～)||
+|ms_teams_kibana_discover_title|〇(1.8.11～)||
 
 ---
 
@@ -434,9 +461,9 @@ Support 1.5.1～
 |slack_author_link|〇(1.8.7～)||
 |slack_author_icon|〇(1.8.7～)||
 |slack_msg_pretext|〇(1.8.7～)||
-|slack_attach_jira_ticket_url|✖|BaseRule.config|
-|slack_jira_ticket_color|✖|BaseRule.config|
-|slack_jira_ticket_title|✖|BaseRule.config|
+|slack_attach_jira_ticket_url|〇(1.8.11～)||
+|slack_jira_ticket_color|〇(1.8.11～)||
+|slack_jira_ticket_title|〇(1.8.11～)||
 
 ---
 
@@ -537,5 +564,5 @@ Support 1.2.0～
 |zbx_sender_port|〇(1.8.5～)||
 |zbx_host|〇||
 |zbx_key|〇||
-|zbx_host_from_field|✖|BaseRule.config|
+|zbx_host_from_field|〇(1.8.11～)||
 
