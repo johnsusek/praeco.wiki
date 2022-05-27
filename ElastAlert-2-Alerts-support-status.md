@@ -493,7 +493,6 @@ Support 1.5.0～
 |stomp_login|〇|default 'admin'|
 |stomp_password|〇|default 'admin'|
 |stomp_destination|〇|default '/queue/ALERT'|
-|stomp_ssl|〇(1.8.5～)||
 
 ---
 
