@@ -506,6 +506,7 @@ Support 1.5.0～
 |telegram_proxy|〇(1.8.5～)||
 |telegram_proxy_login|〇(1.8.5～)||
 |telegram_proxy_pass|〇(1.8.5～)||
+|telegram_parse_mode|✖||
 
 ---
 
