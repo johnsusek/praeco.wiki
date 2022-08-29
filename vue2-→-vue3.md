@@ -21,7 +21,7 @@ https://v3-migration.vuejs.org/
 ||||
 ||||
 * [vue-router](https://www.npmjs.com/package/vue-router)<br>
-Change 4.x
+Change 4.x<br>
 **router.js**
 
 ```
@@ -41,7 +41,7 @@ Change 4.x
 ```
 
 * [vuex](https://www.npmjs.com/package/vuex)<br>
-Change 4.x
+Change 4.x<br>
 **store/index.js**
 
 ```
