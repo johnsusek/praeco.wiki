@@ -4,11 +4,82 @@
 Change 3.x<br>
 https://v3-migration.vuejs.org/
 
+| before|after| files |
+|----|----|----| 
+| destroyed|unmounted| components/DateTime.vue<br>components/config/ConfigTest.vue<br>ConfigBuilder.vue|
+|v-slot:reference|#reference||
+|v-slot:option-label|#option-label||
+|v-slot:label|#label||
+|v-slot:embeddedItem|#embeddedItem||
+|v-slot="scope"|#default="scope"||
+|@click.native|@click||
+|@submit.native.prevent|@submit.prevent||
+|:visible.sync|v-model:visible||
+|@paste.native|@paste||
+||||
+||||
+||||
+||||
 * [vue-router](https://www.npmjs.com/package/vue-router)<br>
 Change 4.x
+**router.js**
+
+```
+- import Router from 'vue-router';
++ import { createRouter, createWebHistory } from "vue-router";
+
+- export default new Router({
+-  mode: 'history',
+-  base: process.env.BASE_URL,
++ const router = createRouter({
++   history: createWebHistory(process.env.BASE_URL),
+・
+・
+・
+});
++ export default router;
+```
 
 * [vuex](https://www.npmjs.com/package/vuex)<br>
 Change 4.x
+**store/index.js**
+
+```
+- import VuexPersistence from 'vuex-persist';
+- import Vue from 'vue';
+- import Vuex from 'vuex';
++ import { VuexPersistence } from 'vuex-persist';
++ import { createStore } from 'vuex';
+import configs from './configs';
+import server from './server';
+import metadata from './metadata';
+import appconfig from './appconfig';
+import elastalert from './elastalert';
+import config from './config';
+import ui from './ui';
+
+- Vue.use(Vuex);
+
+const vuexLocal = new VuexPersistence({
+  storage: window.localStorage,
+  reducer: state => ({ ui: state.ui }),
+  key: 'praeco-vuex'
+});
+
+- export default new Vuex.Store({
++ export default createStore({
+  modules: {
+    configs,
+    server,
+    metadata,
+    appconfig,
+    elastalert,
+    config,
+    ui
+  },
+  plugins: [vuexLocal.plugin]
+});
+```
 
 * [vue-template-compiler](https://www.npmjs.com/package/vue-template-compiler)<br>
 Change @vue/compiler-sfc
@@ -57,66 +128,3 @@ https://github.com/karoletrych/vue-cron-editor/tree/feature/vue3-support
 
 * [vue-query-builder](https://www.npmjs.com/package/vue-query-builder)<br>
 Not Vue3 Support
-
-**router.js**
-
-```
-- import Router from 'vue-router';
-+ import { createRouter, createWebHistory } from "vue-router";
-
-- export default new Router({
--  mode: 'history',
--  base: process.env.BASE_URL,
-+ const router = createRouter({
-+   history: createWebHistory(process.env.BASE_URL),
-・
-・
-・
-});
-+ export default router;
-```
-
-**store/index.js**
-
-```
-- import VuexPersistence from 'vuex-persist';
-- import Vue from 'vue';
-- import Vuex from 'vuex';
-+ import { VuexPersistence } from 'vuex-persist';
-+ import { createStore } from 'vuex';
-import configs from './configs';
-import server from './server';
-import metadata from './metadata';
-import appconfig from './appconfig';
-import elastalert from './elastalert';
-import config from './config';
-import ui from './ui';
-
-- Vue.use(Vuex);
-
-const vuexLocal = new VuexPersistence({
-  storage: window.localStorage,
-  reducer: state => ({ ui: state.ui }),
-  key: 'praeco-vuex'
-});
-
-- export default new Vuex.Store({
-+ export default createStore({
-  modules: {
-    configs,
-    server,
-    metadata,
-    appconfig,
-    elastalert,
-    config,
-    ui
-  },
-  plugins: [vuexLocal.plugin]
-});
-```
-
-**destroyed→unmounted**
-
-* components/DateTime.vue
-* components/config/ConfigTest.vue
-* ConfigBuilder.vue
