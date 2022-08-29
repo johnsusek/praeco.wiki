@@ -28,9 +28,8 @@ Change 3.x.x
 
 * [emoji-mart-vue-fast](https://www.npmjs.com/package/emoji-mart-vue-fast)<br>
 ```
-import { Picker, EmojiIndex } from "emoji-mart-vue-fast";
-↓
-import { Picker, EmojiIndex } from "emoji-mart-vue-fast/src";
+- import { Picker, EmojiIndex } from "emoji-mart-vue-fast";
++ import { Picker, EmojiIndex } from "emoji-mart-vue-fast/src";
 ```
 
 * [vue-json-pretty](https://www.npmjs.com/package/vue-json-pretty)<br>
@@ -61,38 +60,30 @@ Not Vue3 Support
 
 **router.js**
 
-before
 ```
-import Router from 'vue-router';
+- import Router from 'vue-router';
++ import { createRouter, createWebHistory } from "vue-router";
 
-export default new Router({
-  mode: 'history',
-  base: process.env.BASE_URL,
+- export default new Router({
+-  mode: 'history',
+-  base: process.env.BASE_URL,
++ const router = createRouter({
++   history: createWebHistory(process.env.BASE_URL),
 ・
 ・
 ・
 });
-```
-after
-```
-import { createRouter, createWebHistory } from "vue-router";
-
-const router = createRouter({
-  history: createWebHistory(process.env.BASE_URL),
-・
-・
-・
-});
-export default router;
++ export default router;
 ```
 
 **store/index.js**
 
-before
 ```
-import VuexPersistence from 'vuex-persist';
-import Vue from 'vue';
-import Vuex from 'vuex';
+- import VuexPersistence from 'vuex-persist';
+- import Vue from 'vue';
+- import Vuex from 'vuex';
++ import { VuexPersistence } from 'vuex-persist';
++ import { createStore } from 'vuex';
 import configs from './configs';
 import server from './server';
 import metadata from './metadata';
@@ -101,7 +92,7 @@ import elastalert from './elastalert';
 import config from './config';
 import ui from './ui';
 
-Vue.use(Vuex);
+- Vue.use(Vuex);
 
 const vuexLocal = new VuexPersistence({
   storage: window.localStorage,
@@ -109,39 +100,8 @@ const vuexLocal = new VuexPersistence({
   key: 'praeco-vuex'
 });
 
-export default new Vuex.Store({
-  modules: {
-    configs,
-    server,
-    metadata,
-    appconfig,
-    elastalert,
-    config,
-    ui
-  },
-  plugins: [vuexLocal.plugin]
-});
-```
-
-after
-```
-import { VuexPersistence } from 'vuex-persist';
-import { createStore } from 'vuex';
-import configs from './configs';
-import server from './server';
-import metadata from './metadata';
-import appconfig from './appconfig';
-import elastalert from './elastalert';
-import config from './config';
-import ui from './ui';
-
-const vuexLocal = new VuexPersistence({
-  storage: window.localStorage,
-  reducer: state => ({ ui: state.ui }),
-  key: 'praeco-vuex'
-});
-
-export default createStore({
+- export default new Vuex.Store({
++ export default createStore({
   modules: {
     configs,
     server,
