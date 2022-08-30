@@ -110,7 +110,7 @@ Change 2.x.x
 Change 2.x.x
 
 * [vue-native-websocket](https://www.npmjs.com/package/vue-native-websocket)<br>
-Change [vue-native-websocket-vue3](https://www.npmjs.com/package/vue-native-websocket-vue3)
+Change to [vue-native-websocket-vue3](https://www.npmjs.com/package/vue-native-websocket-vue3)
 
 * [@riophae/vue-treeselect](https://www.npmjs.com/package/@riophae/vue-treeselect)<br>
 Change to [vue3-treeselect](https://github.com/megafetis/vue3-treeselect)
@@ -120,7 +120,7 @@ Not Vue3 Support<br>
 [vue3-infinite-scroll-good](https://github.com/dingshaohua-cn/vue3-infinite-scroll-good)
 
 * [vue-split-panel](https://www.npmjs.com/package/vue-split-panel)<br>
-Change [vue3-split-panel](https://www.npmjs.com/package/vue3-split-panel)
+Change to [vue3-split-panel](https://www.npmjs.com/package/vue3-split-panel)
 
 * [vue-cron-editor-buefy](https://github.com/karoletrych/vue-cron-editor)<br>
 Not Vue3 Support<br>
