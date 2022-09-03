@@ -87,6 +87,7 @@ Change @vue/compiler-sfc
 * [element-ui](https://www.npmjs.com/package/element-ui)<br>
 Change [Element Plus](https://github.com/element-plus/element-plus)<br>
 https://element-plus.org/en-US/guide/migration.html
+[Element Plus Breaking Changes (English version) #5658](https://github.com/element-plus/element-plus/discussions/5658)
 
 * [eslint-plugin-vue](https://www.npmjs.com/package/eslint-plugin-vue)<br>
 Change 7.0.0 or later
