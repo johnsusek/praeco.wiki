@@ -86,8 +86,86 @@ Change @vue/compiler-sfc
 
 * [element-ui](https://www.npmjs.com/package/element-ui)<br>
 Change [Element Plus](https://github.com/element-plus/element-plus)<br>
-https://element-plus.org/en-US/guide/migration.html
+https://element-plus.org/en-US/guide/migration.html<br>
 [Element Plus Breaking Changes (English version) #5658](https://github.com/element-plus/element-plus/discussions/5658)
+
+```
+- icon="el-icon-arrow-right"
++ :icon="ElIconArrowRight"
+
+- icon="el-icon-arrow-down"
++ :icon="ElIconArrowDown"
+
++ import {
++   ArrowRight as ElIconArrowRight,
++   ArrowDown as ElIconArrowDown,
++ } from '@element-plus/icons-vue';
+
+- icon="el-icon-delete"
++ :icon="ElIconDelete"
+
++ import { Delete as ElIconDelete } from '@element-plus/icons-vue';
+
+- <i v-if="!testPopoverVisible" class="el-icon-caret-bottom el-icon-right" />
++ <el-icon v-if="!testPopoverVisible" class="el-icon-right"><el-icon-caret-bottom /></el-icon>
+
+- <i v-if="testPopoverVisible" class="el-icon-caret-top el-icon-right" />
++ <el-icon v-if="testPopoverVisible" class="el-icon-right"><el-icon-caret-top /></el-icon>
+
+- <i class="el-icon-loading" />
++ <el-icon><el-icon-loading /></el-icon>
+
+- <el-button icon="el-icon-edit" plain type="primary">
++ <el-button :icon="ElIconEdit" plain type="primary">
+
+- <el-button icon="el-icon-plus" plain type="primary">
++ <el-button :icon="ElIconPlus" plain type="primary">
+
++ import {
++   Plus as ElIconPlus,
++   Edit as ElIconEdit,
++   Delete as ElIconDelete,
++ } from '@element-plus/icons-vue';
+
+- <el-button icon="el-icon-delete" plain type="danger" @click="showDeleteConfirm">
++ <el-button :icon="ElIconDelete" plain type="danger" @click="showDeleteConfirm">
+
+- <i v-if="!silencePopoverVisible" class="el-icon-caret-bottom el-icon-right" />
+- <i v-if="silencePopoverVisible" class="el-icon-caret-top el-icon-right" />
++ <el-icon v-if="!silencePopoverVisible" class="el-icon-right">
++   <el-icon-caret-bottom />
++ </el-icon>
++ <el-icon v-if="silencePopoverVisible" class="el-icon-right">
++   <el-icon-caret-top />
++ </el-icon>
+
++ import {
++   CaretBottom as ElIconCaretBottom,
++   CaretTop as ElIconCaretTop,
++   Loading as ElIconLoading,
++ } from '@element-plus/icons-vue';
+
++   components: {
++     ElIconCaretBottom,
++     ElIconCaretTop,
++     ElIconLoading,
++   },
+
+- import { Notification } from 'element-ui';
++ import { ElNotification } from 'element-plus';
+
+- Notification.error({
++ ElNotification.error({
+
+-  :picker-options="{
+-    start: '00:00',
+-    step: '00:15',
+-    end: '23:59'
+-  }"
++  start="00:00"
++  step="00:15"
++  end="23:59"
+```
 
 * [eslint-plugin-vue](https://www.npmjs.com/package/eslint-plugin-vue)<br>
 Change 7.0.0 or later
