@@ -221,6 +221,7 @@ Support 1.4.0～
 |googlechat_header_subtitle|〇(1.8.5～)||
 |googlechat_header_image|〇(1.8.5～)||
 |googlechat_footer_kibanalink|〇(1.8.5～)||
+|googlechat_proxy|✖|BaseRule.config|
 
 ---
 
@@ -345,7 +346,28 @@ Support 1.1.0～
 
 **OpsGenie**
 
-Not Support
+Support 1.8.12～
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|opsgenie_key|〇||
+|opsgenie_account|〇||
+|opsgenie_message|〇||
+|opsgenie_subject|〇||
+|opsgenie_alias|〇||
+|opsgenie_proxy|〇||
+|opsgenie_description|〇||
+|opsgenie_priority|✖|BaseRule.config|
+|opsgenie_default_receipients|✖|BaseRule.config|
+|opsgenie_recipients|✖|BaseRule.config|
+|opsgenie_recipients_args|✖|BaseRule.config|
+|opsgenie_default_teams|✖|BaseRule.config|
+|opsgenie_teams|✖|BaseRule.config|
+|opsgenie_teams_args|✖|BaseRule.config|
+|opsgenie_tags|✖|BaseRule.config|
+|opsgenie_addr|✖|BaseRule.config|
+|opsgenie_subject_args|✖|BaseRule.config|
+|opsgenie_details|✖|BaseRule.config|
 
 ---
 
