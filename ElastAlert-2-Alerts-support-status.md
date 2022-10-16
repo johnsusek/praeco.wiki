@@ -269,6 +269,7 @@ Support 1.8.10～
 |jira_issuetype|〇||
 |jira_components|〇||
 |jira_label|✖|BaseRule.config|
+|jira_labels|✖|BaseRule.config|
 |jira_description|✖|BaseRule.config|
 |jira_assignee|✖|BaseRule.config|
 |jira_max_age|✖|BaseRule.config|
