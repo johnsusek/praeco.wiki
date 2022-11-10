@@ -281,7 +281,7 @@ Support 1.8.10～
 |jira_bump_only|✖(1.8.12～)|BaseRule.config|
 |jira_transition_to|✖(1.8.12～)|BaseRule.config|
 |jira_watchers|✖(1.8.12～)|BaseRule.config|
-|custom field|✖(1.8.12～)|BaseRule.config|
+|custom field|✖|BaseRule.config|
 
 ---
 
