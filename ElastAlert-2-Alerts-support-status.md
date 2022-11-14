@@ -307,7 +307,7 @@ Support 1.1.0～
 |mattermost_username_override|〇||
 |mattermost_channel_override|〇||
 |mattermost_icon_url_override|〇(1.8.5～)||
-|mattermost_emoji_override|〇(1.8.12～)||
+|mattermost_emoji_override|✖(1.8.12～)|BaseRule.config|
 |mattermost_msg_pretext|〇(1.8.5～)||
 |mattermost_msg_color|〇||
 |mattermost_msg_fields|✖|BaseRule.config|
