@@ -6,25 +6,25 @@ Support 1.8.0～
 |:-----|:--:|--------|
 |alerta_api_url|〇||
 |alerta_api_key|〇||
-|alerta_timeout|✖(1.8.12～)|BaseRule.config|
-|alerta_use_match_timestamp|✖(1.8.12～)|BaseRule.config|
-|alerta_use_qk_as_resource|✖(1.8.12～)|BaseRule.config|
-|alerta_api_skip_ssl|✖(1.8.12～)|BaseRule.config|
-|alert_missing_value|✖(1.8.12～)|BaseRule.config|
+|alerta_timeout|○(1.8.12～)||
+|alerta_use_match_timestamp|○(1.8.12～)||
+|alerta_use_qk_as_resource|○(1.8.12～)||
+|alerta_api_skip_ssl|○(1.8.12～)||
+|alert_missing_value|○(1.8.12～)||
 |alerta_severity|〇||
 |alerta_resource|〇||
 |alerta_environment|〇(1.8.1～)||
-|alerta_origin|✖(1.8.12～)|BaseRule.config|
-|alerta_service|✖(1.8.12～)|BaseRule.config|
+|alerta_origin|○(1.8.12～)||
+|alerta_service|○(1.8.12～)||
 |alerta_text|〇||
-|alerta_type|✖(1.8.12～)|BaseRule.config|
+|alerta_type|○(1.8.12～)||
 |alerta_event|〇||
-|alerta_correlate|✖(1.8.12～)|BaseRule.config|
+|alerta_correlate|○(1.8.12～)||
 |alerta_tags|〇||
 |alerta_group|〇||
-|alerta_attributes_keys|✖(1.8.12～)|BaseRule.config|
-|alerta_attributes_values|✖(1.8.12～)|BaseRule.config|
-|alerta_value|✖(1.8.12～)|BaseRule.config|
+|alerta_attributes_keys|○(1.8.12～)||
+|alerta_attributes_values|○(1.8.12～)||
+|alerta_value|○(1.8.12～)||
 
 ---
 
@@ -221,7 +221,7 @@ Support 1.4.0～
 |googlechat_header_subtitle|〇(1.8.5～)||
 |googlechat_header_image|〇(1.8.5～)||
 |googlechat_footer_kibanalink|〇(1.8.5～)||
-|googlechat_proxy|✖(1.8.12～)|BaseRule.config|
+|googlechat_proxy|○(1.8.12～)||
 
 ---
 
@@ -268,19 +268,19 @@ Support 1.8.10～
 |jira_project|〇||
 |jira_issuetype|〇||
 |jira_components|〇||
-|jira_label|✖(1.8.12～)|BaseRule.config|
-|jira_labels|✖(1.8.12～)|BaseRule.config|
-|jira_description|✖(1.8.12～)|BaseRule.config|
-|jira_assignee|✖(1.8.12～)|BaseRule.config|
-|jira_max_age|✖(1.8.12～)|BaseRule.config|
-|jira_priority|✖(1.8.12～)|BaseRule.config|
-|jira_bump_tickets|✖(1.8.12～)|BaseRule.config|
-|jira_bump_not_in_statuses|✖(1.8.12～)|BaseRule.config|
-|jira_bump_in_statuses|✖(1.8.12～)|BaseRule.config|
-|jira_bump_after_inactivity|✖(1.8.12～)|BaseRule.config|
-|jira_bump_only|✖(1.8.12～)|BaseRule.config|
-|jira_transition_to|✖(1.8.12～)|BaseRule.config|
-|jira_watchers|✖(1.8.12～)|BaseRule.config|
+|jira_label|○(1.8.12～)||
+|jira_labels|○(1.8.12～)||
+|jira_description|○(1.8.12～)||
+|jira_assignee|○(1.8.12～)||
+|jira_max_age|○(1.8.12～)||
+|jira_priority|○(1.8.12～)||
+|jira_bump_tickets|○(1.8.12～)||
+|jira_bump_not_in_statuses|○(1.8.12～)||
+|jira_bump_in_statuses|○(1.8.12～)||
+|jira_bump_after_inactivity|○(1.8.12～)||
+|jira_bump_only|○(1.8.12～)||
+|jira_transition_to|○(1.8.12～)||
+|jira_watchers|○(1.8.12～)||
 |custom field|✖|BaseRule.config|
 
 ---
@@ -307,7 +307,7 @@ Support 1.1.0～
 |mattermost_username_override|〇||
 |mattermost_channel_override|〇||
 |mattermost_icon_url_override|〇(1.8.5～)||
-|mattermost_emoji_override|✖(1.8.12～)|BaseRule.config|
+|mattermost_emoji_override|○(1.8.12～)||
 |mattermost_msg_pretext|〇(1.8.5～)||
 |mattermost_msg_color|〇||
 |mattermost_msg_fields|✖|BaseRule.config|
@@ -530,7 +530,7 @@ Support 1.5.0～
 |telegram_proxy|〇(1.8.5～)||
 |telegram_proxy_login|〇(1.8.5～)||
 |telegram_proxy_pass|〇(1.8.5～)||
-|telegram_parse_mode|✖(1.8.12～)|BaseRule.config|
+|telegram_parse_mode|○(1.8.12～)||
 
 ---
 
