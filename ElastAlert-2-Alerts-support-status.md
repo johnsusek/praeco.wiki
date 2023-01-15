@@ -197,6 +197,12 @@ Support 1.4.0～
 
 ---
 
+**Graylog GELF**
+
+Not Support
+
+---
+
 **Gitter**
 
 Support 1.1.0～
