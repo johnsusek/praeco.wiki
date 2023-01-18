@@ -200,6 +200,7 @@ Support 1.4.0～
 **Graylog GELF**
 
 Not Support
+Support 1.8.13～
 
 ---
 
