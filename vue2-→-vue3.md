@@ -1,3 +1,14 @@
+**Not required for vue3 support**
+
+- TypeScript Convert
+- OptionsAPI to CompositionAPI
+- webpack 4 to 5
+  - [sass-loader](https://www.npmjs.com/package/sass-loader)<br>
+    Change 11.0.0 or later(minimum supported webpack version is 5)
+- Vue CLI 4 to 5<br>
+[Migrate from v4](https://cli.vuejs.org/migrations/migrate-from-v4.html)
+- Vue CLI to vite
+
 **npm package**
 
 * [vue](https://www.npmjs.com/package/vue)<br>
@@ -166,12 +177,30 @@ https://element-plus.org/en-US/guide/migration.html<br>
 +  step="00:15"
 +  end="23:59"
 ```
+* [@vue/cli-plugin-babel](https://www.npmjs.com/package/@vue/cli-plugin-babel)<br>
+4.5.0 or later
+
+* [@vue/cli-plugin-eslint](https://www.npmjs.com/package/@vue/cli-plugin-eslint)<br>
+4.5.0 or later
+
+* [@vue/cli-plugin-unit-mocha](https://www.npmjs.com/package/@vue/cli-plugin-unit-mocha)<br>
+4.5.0 or later
+
+* [@vue/cli-service](https://www.npmjs.com/package/@vue/cli-service)<br>
+4.5.0 or later
+
+* [@vue/eslint-config-airbnb](https://www.npmjs.com/package/@vue/eslint-config-airbnb)<br>
+  - v5.1.0 is supporting eslint 7
+  - v6.0.0 is supporting eslint 8
 
 * [eslint-plugin-vue](https://www.npmjs.com/package/eslint-plugin-vue)<br>
 Change 7.0.0 or later
 
 * [vue-at](https://www.npmjs.com/package/vue-at)<br>
-Change 3.x.x
+Change 3.x
+
+* [vue-echarts](https://www.npmjs.com/package/vue-echarts)<br>
+Vue 3 Support
 
 * [vuex-persist](https://www.npmjs.com/package/vuex-persist)<br>
 [Vue 3 Support](https://github.com/championswimmer/vuex-persist/issues/224)
@@ -183,30 +212,43 @@ Change 3.x.x
 ```
 
 * [vue-json-pretty](https://www.npmjs.com/package/vue-json-pretty)<br>
-Change 2.x.x
+Change 2.x
 
 * [vue-prism-component](https://www.npmjs.com/package/vue-prism-component)<br>
-Change 2.x.x
+Change 2.x
+
+* [@fortawesome/vue-fontawesome](https://www.npmjs.com/package/@fortawesome/vue-fontawesome)<br>
+Change 3.x
+
+* [@vue/test-utils](https://www.npmjs.com/package/@vue/test-utils)
+Change 2.x<br>
+[Migrating from Vue Test Utils v1](https://test-utils.vuejs.org/migration/)
+
+* [vue-query-builder](https://www.npmjs.com/package/vue-query-builder)<br>
+**Not Vue3 Support**<br>
+Fork and plan to support vue3<br>
+https://github.com/nsano-rururu/vue-query-builder
 
 * [vue-native-websocket](https://www.npmjs.com/package/vue-native-websocket)<br>
-Not Vue3 Support<br>
+**Not Vue3 Support**<br>
 Change to [vue-native-websocket-vue3](https://www.npmjs.com/package/vue-native-websocket-vue3)
 
-* [@riophae/vue-treeselect](https://www.npmjs.com/package/@riophae/vue-treeselect)<br>
-Not Vue3 Support<br>
-Change [vue3-treeselect](https://github.com/megafetis/vue3-treeselect)
+* [@riophae/vue-treeselect](https://www.npmjs.com/package/@riophae/vue-treeselect)・・・GitHub Repository is Public archive<br>
+**Not Vue3 Support**<br>
+  - Change [vue3-treeselect](https://github.com/megafetis/vue3-treeselect)
+   <br>or<br>
+  - Can use https://element-plus.org/en-US/component/tree-select.html for tree selection
 
 * [vue-infinite-scroll](https://www.npmjs.com/package/vue-infinite-scroll)<br>
-Not Vue3 Support<br>
-Change [vue3-infinite-scroll-good](https://github.com/dingshaohua-cn/vue3-infinite-scroll-good)
+**Not Vue3 Support**<br>
+  - Change [vue3-infinite-scroll-good](https://github.com/dingshaohua-cn/vue3-infinite-scroll-good)
+   <br>or<br>
+  - ElementPlus has an infinite scroller component: https://element-plus.org/en-US/component/infinite-scroll.html
 
 * [vue-split-panel](https://www.npmjs.com/package/vue-split-panel)<br>
-Not Vue3 Support<br>
+**Not Vue3 Support**<br>
 Change [vue3-split-panel](https://www.npmjs.com/package/vue3-split-panel)
 
 * [vue-cron-editor-buefy](https://github.com/karoletrych/vue-cron-editor)<br>
-Not Vue3 Support<br>
+**Not Vue3 Support**<br>
 https://github.com/karoletrych/vue-cron-editor/tree/feature/vue3-support
-
-* [vue-query-builder](https://www.npmjs.com/package/vue-query-builder)<br>
-Not Vue3 Support
