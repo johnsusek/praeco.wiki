@@ -268,4 +268,5 @@ Change [vue3-split-panel](https://www.npmjs.com/package/vue3-split-panel)
 
 * [vue-cron-editor-buefy](https://github.com/karoletrych/vue-cron-editor)<br>
 **Not Vue3 Support**<br>
-https://github.com/karoletrych/vue-cron-editor/tree/feature/vue3-support
+[vue3-support branch](https://github.com/karoletrych/vue-cron-editor/tree/feature/vue3-support)<br>
+Until we find another library, we plan to remove features that use this library when supporting vue3.
