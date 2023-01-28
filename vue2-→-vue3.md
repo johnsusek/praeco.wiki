@@ -1,6 +1,6 @@
 **Not required for vue3 support**
 
-- TypeScript Convert
+- javascript to TypeScript
 - OptionsAPI to CompositionAPI
 - webpack 4 to 5
   - [sass-loader](https://www.npmjs.com/package/sass-loader)<br>
