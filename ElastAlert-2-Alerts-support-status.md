@@ -565,7 +565,20 @@ Support 1.7.0～
 | name | UI | Remark |
 |:-----|:--:|--------|
 |hive_connection|✖|BaseRule.config|
-|hive_alert_config|〇||
+|(hive_alert_config) source |〇||
+|(hive_alert_config) source_args|✖|BaseRule.config|
+|(hive_alert_config) type|〇||
+|(hive_alert_config) type_args|✖|BaseRule.config|
+|(hive_alert_config) title|〇||
+|(hive_alert_config) title_args|✖|BaseRule.config|
+|(hive_alert_config) tags|〇||
+|(hive_alert_config) customFields|✖|BaseRule.config|
+|(hive_alert_config) description|〇||
+|(hive_alert_config) description_args|✖|BaseRule.config|
+|(hive_alert_config) severity|〇||
+|(hive_alert_config) tlp|〇||
+|(hive_alert_config) status|〇||
+|(hive_alert_config) follow|〇||
 |hive_observable_data_mapping|✖|BaseRule.config|
 
 ---
