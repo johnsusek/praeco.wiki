@@ -275,19 +275,19 @@ Support 1.8.10～
 |jira_project|〇||
 |jira_issuetype|〇||
 |jira_components|〇||
-|jira_label|○(1.8.12～)||
-|jira_labels|○(1.8.12～)||
-|jira_description|○(1.8.12～)||
-|jira_assignee|○(1.8.12～)||
-|jira_max_age|○(1.8.12～)||
-|jira_priority|○(1.8.12～)||
-|jira_bump_tickets|○(1.8.12～)||
-|jira_bump_not_in_statuses|○(1.8.12～)||
-|jira_bump_in_statuses|○(1.8.12～)||
-|jira_bump_after_inactivity|○(1.8.12～)||
-|jira_bump_only|○(1.8.12～)||
-|jira_transition_to|○(1.8.12～)||
-|jira_watchers|○(1.8.12～)||
+|jira_label|✖|BaseRule.config|
+|jira_labels|✖|BaseRule.config|
+|jira_description|✖|BaseRule.config|
+|jira_assignee|✖|BaseRule.config|
+|jira_max_age|✖|BaseRule.config|
+|jira_priority|✖|BaseRule.config|
+|jira_bump_tickets|✖|BaseRule.config|
+|jira_bump_not_in_statuses|✖|BaseRule.config|
+|jira_bump_in_statuses|✖|BaseRule.config|
+|jira_bump_after_inactivity|✖|BaseRule.config|
+|jira_bump_only|✖|BaseRule.config|
+|jira_transition_to|✖|BaseRule.config|
+|jira_watchers|✖|BaseRule.config|
 |custom field|✖|BaseRule.config|
 
 ---
