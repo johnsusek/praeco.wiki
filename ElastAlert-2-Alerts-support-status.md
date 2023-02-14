@@ -199,8 +199,20 @@ Support 1.4.0～
 
 **Graylog GELF**
 
-Not Support
 Support 1.8.13～
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|gelf_type|〇||
+|gelf_endpoint|〇||
+|gelf_host|〇||
+|gelf_port|〇||
+|gelf_payload|✖|BaseRule.config|
+|gelf_log_level|〇||
+|gelf_http_headers|✖|BaseRule.config|
+|gelf_ca_cert|〇||
+|gelf_http_ignore_ssl_errors|〇||
+|gelf_timeout|〇||
 
 ---
 
