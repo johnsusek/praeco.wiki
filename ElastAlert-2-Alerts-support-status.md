@@ -450,6 +450,7 @@ Support 1.8.7～
 |rocket_chat_ca_certs|〇(1.8.8～)||
 |rocket_chat_ignore_ssl_errors|〇(1.8.8～)||
 |rocket_chat_timeout|〇(1.8.8～)||
+|rocket_chat_msg_pretext|✖|BaseRule.config|
 
 ---
 
