@@ -20,6 +20,7 @@
 * [vue](https://www.npmjs.com/package/vue)<br>
 Change 3.x<br>
 [Vue 3 Migration Guide](https://v3-migration.vuejs.org/)<br>
+[Vue3にアップグレードしてフロントエンドを改善した話](https://tech.smartcamp.co.jp/entry/vue3-migration-improve-frontend)<br>
 [VUE2からVUE3への移行-FILTERの廃止を修正](https://nipo-plus-doc.sndbox.jp/tech/vuefilter/index.html)<br>
 [Viteに移行した話とVue-demiでVue2と3両対応のコンポーネントを作った話](https://speakerdeck.com/logue/viteniyi-xing-sitahua-tovue-demidevue2to3liang-dui-ying-nokonponentowozuo-tutahua)<br>
 [Vue 2の開発を出来るだけVue 3に近づけるための基本テクニック](https://link-and-motivation.hatenablog.com/entry/2022/01/28/131245)<br>
