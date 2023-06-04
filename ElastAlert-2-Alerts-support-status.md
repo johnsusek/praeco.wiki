@@ -248,7 +248,7 @@ Support 1.4.0～
 
 | name | UI | Remark |
 |:-----|:--:|--------|
-|http_post_url|〇||
+|http_post_url|〇|multiple setting(1.8.14～)|
 |http_post_proxy|〇(1.8.5～)||
 |http_post_timeout|〇(1.8.5～)||
 |http_post_ca_certs|〇(1.8.10～)||
@@ -266,7 +266,7 @@ Support 1.8.10～
 
 | name | UI | Remark |
 |:-----|:--:|--------|
-|http_post2_url|〇||
+|http_post2_url|〇|multiple setting(1.8.14～)|
 |http_post2_proxy|〇||
 |http_post2_timeout|〇||
 |http_post2_ca_certs|〇||
@@ -320,7 +320,7 @@ Support 1.1.0～
 
 | name | UI | Remark |
 |:-----|:--:|--------|
-|mattermost_webhook_url|✖|BaseRule.config|
+|mattermost_webhook_url|〇|multiple setting(1.8.14～)|
 |mattermost_proxy|〇(1.8.5～)||
 |mattermost_ignore_ssl_errors|〇(1.8.5～)||
 |mattermost_username_override|〇||
@@ -352,7 +352,7 @@ Support 1.1.0～
 
 | name | UI | Remark |
 |:-----|:--:|--------|
-|ms_teams_webhook_url|〇||
+|ms_teams_webhook_url|〇|multiple setting(1.8.14～)|
 |ms_teams_proxy|〇(1.8.5～)||
 |ms_teams_alert_summary|〇(1.8.5～)||
 |ms_teams_alert_fixed_width|〇(1.8.5～)||
@@ -436,7 +436,7 @@ Support 1.8.7～
 
 | name | UI | Remark |
 |:-----|:--:|--------|
-|rocket_chat_webhook_url|✖|BaseRule.config|
+|rocket_chat_webhook_url|〇|multiple setting(1.8.14～)|
 |rocket_chat_username_override|〇||
 |rocket_chat_channel_override|〇||
 |rocket_chat_emoji_override|〇||
@@ -479,7 +479,7 @@ Support 1.5.1～
 
 | name | UI | Remark |
 |:-----|:--:|--------|
-|slack_webhook_url|✖|BaseRule.config|
+|slack_webhook_url|〇|multiple setting(1.8.14～)|
 |slack_proxy|〇(1.8.5～)||
 |slack_username_override|〇||
 |slack_channel_override|〇||
