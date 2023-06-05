@@ -15,6 +15,11 @@
 [Vue CLIで作成したプロジェクトをViteに置き換える](https://azukiazusa.dev/blog/vue-cli-vite/)<br>
 [Vue CLI で作成した Vuetify アプリを Vite / Vitest に移行する](https://qiita.com/sg0hsmt/items/018d000dc511d3db4f59)
 
+**Vue Options to Composition API Converter**
+
+[miyaoka/vue-composition-converter](https://github.com/miyaoka/vue-composition-converter)<br>
+[kalimahapps/vue-options-to-compositio](https://github.com/kalimahapps/vue-options-to-composition)
+
 **npm package**
 
 * [vue](https://www.npmjs.com/package/vue)<br>
