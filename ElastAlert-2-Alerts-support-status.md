@@ -378,7 +378,7 @@ Support 1.8.12～
 |opsgenie_alias|〇||
 |opsgenie_proxy|〇||
 |opsgenie_description|〇||
-|opsgenie_priority|✖|BaseRule.config|
+|opsgenie_priority|〇(1.8.14～)||
 |opsgenie_default_receipients|✖|BaseRule.config|
 |opsgenie_recipients|✖|BaseRule.config|
 |opsgenie_recipients_args|✖|BaseRule.config|
