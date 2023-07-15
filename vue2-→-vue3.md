@@ -193,6 +193,8 @@ https://element-plus.org/en-US/guide/migration.html<br>
 - Notification.error({
 + ElNotification.error({
 
+el-time-select
+
 -  :picker-options="{
 -    start: '00:00',
 -    step: '00:15',
