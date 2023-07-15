@@ -274,7 +274,9 @@ Change to [vue-native-websocket-vue3](https://www.npmjs.com/package/vue-native-w
 
 * [vue-split-panel](https://www.npmjs.com/package/vue-split-panel)<br>
 **Not Vue3 Support**<br>
-Change [vue3-split-panel](https://www.npmjs.com/package/vue3-split-panel)
+  - Change [coder-vue3-split-panel](https://github.com/luqizheng/coder-vue3-split-panel)
+   <br>or<br>
+  - Change [splitpanes](https://github.com/antoniandre/splitpanes)
 
 * [vue-cron-editor-buefy](https://github.com/karoletrych/vue-cron-editor)<br>
 **Not Vue3 Support**<br>
