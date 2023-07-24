@@ -230,7 +230,7 @@ Change 3.x
 Vue 3 Support
 
 * [vuex-persist](https://www.npmjs.com/package/vuex-persist)<br>
-[Vue 3 Support](https://github.com/championswimmer/vuex-persist/issues/224)
+Vue 3 Support
 
 * [emoji-mart-vue-fast](https://www.npmjs.com/package/emoji-mart-vue-fast)<br>
 ```
