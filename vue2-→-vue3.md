@@ -169,10 +169,11 @@ https://element-plus.org/en-US/guide/migration.html<br>
 + <el-button :icon="ElIconDelete" plain type="danger" @click="showDeleteConfirm">
 
 - <i v-if="!silencePopoverVisible" class="el-icon-caret-bottom el-icon-right" />
-- <i v-if="silencePopoverVisible" class="el-icon-caret-top el-icon-right" />
 + <el-icon v-if="!silencePopoverVisible" class="el-icon-right">
 +   <el-icon-caret-bottom />
 + </el-icon>
+
+- <i v-if="silencePopoverVisible" class="el-icon-caret-top el-icon-right" />
 + <el-icon v-if="silencePopoverVisible" class="el-icon-right">
 +   <el-icon-caret-top />
 + </el-icon>
