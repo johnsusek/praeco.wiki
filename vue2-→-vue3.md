@@ -137,23 +137,12 @@ https://element-plus.org/en-US/guide/migration.html<br>
 +   ArrowDown as ElIconArrowDown,
 + } from '@element-plus/icons-vue';
 
-+  data() {
-+    return {
-+      ElIconArrowRight,
-+      ElIconArrowDown
-+    };
-+  }
 
 - icon="el-icon-delete"
 + :icon="ElIconDelete"
 
 + import { Delete as ElIconDelete } from '@element-plus/icons-vue';
 
-+  data() {
-+    return {
-+      ElIconDelete
-+    };
-+  }
 
 - <i v-if="!testPopoverVisible" class="el-icon-caret-bottom el-icon-right" />
 + <el-icon v-if="!testPopoverVisible" class="el-icon-right"><el-icon-caret-bottom /></el-icon>
