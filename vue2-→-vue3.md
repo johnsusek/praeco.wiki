@@ -132,9 +132,9 @@ npm install -D unplugin-vue-components unplugin-auto-import
 vue.config.js
 
 ```js
-const AutoImport = require('unplugin-auto-import/webpack');
-const Components = require('unplugin-vue-components/webpack');
-const { ElementPlusResolver } = require('unplugin-vue-components/resolvers');
+const AutoImport = require('unplugin-auto-import/webpack'); // add
+const Components = require('unplugin-vue-components/webpack'); // add
+const { ElementPlusResolver } = require('unplugin-vue-components/resolvers'); // add
 
     plugins: [
       
@@ -290,11 +290,13 @@ https://github.com/nsano-rururu/vue-query-builder
 **Not Vue3 Support**<br>
 Change to [vue-native-websocket-vue3](https://www.npmjs.com/package/vue-native-websocket-vue3)
 
-* [@riophae/vue-treeselect](https://www.npmjs.com/package/@riophae/vue-treeselect)・・・GitHub Repository is Public archive<br>
+* [@riophae/vue-treeselect](https://www.npmjs.com/package/@riophae/vue-treeselect)<br>
 **Not Vue3 Support**<br>
   - Change [vue3-treeselect](https://github.com/megafetis/vue3-treeselect)
    <br>or<br>
   - Can use https://element-plus.org/en-US/component/tree-select.html for tree selection
+   <br>or<br>
+  - [vue3-tree-select](https://github.com/hacfins/vue3-tree-select)
 
 * [vue-cron-editor-buefy](https://github.com/karoletrych/vue-cron-editor)<br>
 **Not Vue3 Support**<br>
