@@ -269,13 +269,8 @@ Change to [vue-native-websocket-vue3](https://www.npmjs.com/package/vue-native-w
    <br>or<br>
   - Can use https://element-plus.org/en-US/component/tree-select.html for tree selection
 
-* [vue-infinite-scroll](https://www.npmjs.com/package/vue-infinite-scroll)<br>
-**Not Vue3 Support**<br>
-  - Change ElementPlus has an infinite scroller component: https://element-plus.org/en-US/component/infinite-scroll.html
-
-* [vue-split-panel](https://www.npmjs.com/package/vue-split-panel)<br>
-**Not Vue3 Support**<br>
-  - Change [splitpanes](https://github.com/antoniandre/splitpanes)
+* [splitpanes](https://github.com/antoniandre/splitpanes)<br>
+**Vue3 Support**<br>
 
 * [vue-cron-editor-buefy](https://github.com/karoletrych/vue-cron-editor)<br>
 **Not Vue3 Support**<br>
