@@ -271,14 +271,10 @@ Change to [vue-native-websocket-vue3](https://www.npmjs.com/package/vue-native-w
 
 * [vue-infinite-scroll](https://www.npmjs.com/package/vue-infinite-scroll)<br>
 **Not Vue3 Support**<br>
-  - Change [vue3-infinite-scroll-good](https://github.com/dingshaohua-cn/vue3-infinite-scroll-good)
-   <br>or<br>
-  - ElementPlus has an infinite scroller component: https://element-plus.org/en-US/component/infinite-scroll.html
+  - Change ElementPlus has an infinite scroller component: https://element-plus.org/en-US/component/infinite-scroll.html
 
 * [vue-split-panel](https://www.npmjs.com/package/vue-split-panel)<br>
 **Not Vue3 Support**<br>
-  - Change [coder-vue3-split-panel](https://github.com/luqizheng/coder-vue3-split-panel)
-   <br>or<br>
   - Change [splitpanes](https://github.com/antoniandre/splitpanes)
 
 * [vue-cron-editor-buefy](https://github.com/karoletrych/vue-cron-editor)<br>
