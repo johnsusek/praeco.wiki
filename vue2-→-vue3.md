@@ -57,7 +57,7 @@ Change 3.x<br>
 ||||
 ||||
 * [vue-router](https://www.npmjs.com/package/vue-router)<br>
-Change 4.x<br>
+Change 4.0.0 or later<br>
 **router.js**
 
 ```
@@ -77,7 +77,7 @@ Change 4.x<br>
 ```
 
 * [vuex](https://www.npmjs.com/package/vuex)<br>
-Change 4.x<br>
+Change 4.0.0 or later<br>
 **store/index.js**
 
 ```
@@ -208,16 +208,16 @@ el-time-select
 +  end="23:59"
 ```
 * [@vue/cli-plugin-babel](https://www.npmjs.com/package/@vue/cli-plugin-babel)<br>
-4.5.0 or later
+Change 4.5.19
 
 * [@vue/cli-plugin-eslint](https://www.npmjs.com/package/@vue/cli-plugin-eslint)<br>
-4.5.0 or later
+Change 4.5.19
 
 * [@vue/cli-plugin-unit-mocha](https://www.npmjs.com/package/@vue/cli-plugin-unit-mocha)<br>
-4.5.0 or later
+Change 4.5.19
 
 * [@vue/cli-service](https://www.npmjs.com/package/@vue/cli-service)<br>
-4.5.0 or later
+Change 4.5.19
 
 * [@vue/eslint-config-airbnb](https://www.npmjs.com/package/@vue/eslint-config-airbnb)<br>
   - v5.1.0 is supporting eslint 7
@@ -227,13 +227,16 @@ el-time-select
 Change 7.0.0 or later
 
 * [vue-at](https://www.npmjs.com/package/vue-at)<br>
-Change 3.x
+Change 3.0.0-alpha.2
 
 * [vue-echarts](https://www.npmjs.com/package/vue-echarts)<br>
 Vue 3 Support
 
 * [vuex-persist](https://www.npmjs.com/package/vuex-persist)<br>
 Vue 3 Support
+
+* [splitpanes](https://github.com/antoniandre/splitpanes)<br>
+Change 3.1.5 or later
 
 * [emoji-mart-vue-fast](https://www.npmjs.com/package/emoji-mart-vue-fast)<br>
 ```
@@ -242,16 +245,16 @@ Vue 3 Support
 ```
 
 * [vue-json-pretty](https://www.npmjs.com/package/vue-json-pretty)<br>
-Change 2.x
+Change 2.0.0 or later
 
 * [vue-prism-component](https://www.npmjs.com/package/vue-prism-component)<br>
-Change 2.x
+Change 2.0.0 or later
 
 * [@fortawesome/vue-fontawesome](https://www.npmjs.com/package/@fortawesome/vue-fontawesome)<br>
-Change 3.x
+Change 3.0.0 or later
 
 * [@vue/test-utils](https://www.npmjs.com/package/@vue/test-utils)
-Change 2.x<br>
+Change 2.0.0 or later<br>
 [Migrating from Vue Test Utils v1](https://test-utils.vuejs.org/migration/)
 
 * [vue-query-builder](https://www.npmjs.com/package/vue-query-builder)<br>
@@ -268,9 +271,6 @@ Change to [vue-native-websocket-vue3](https://www.npmjs.com/package/vue-native-w
   - Change [vue3-treeselect](https://github.com/megafetis/vue3-treeselect)
    <br>or<br>
   - Can use https://element-plus.org/en-US/component/tree-select.html for tree selection
-
-* [splitpanes](https://github.com/antoniandre/splitpanes)<br>
-**Vue3 Support**<br>
 
 * [vue-cron-editor-buefy](https://github.com/karoletrych/vue-cron-editor)<br>
 **Not Vue3 Support**<br>
