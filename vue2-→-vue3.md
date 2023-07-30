@@ -56,14 +56,11 @@ Change 3.x<br>
 |:visible.sync|v-model:visible||
 |@paste.native|@paste||
 ||||
-||||
-||||
-||||
 * [vue-router](https://www.npmjs.com/package/vue-router)<br>
 Change 4.0.0 or later<br>
 **router.js**
 
-```
+```js
 - import Router from 'vue-router';
 + import { createRouter, createWebHistory } from "vue-router";
 
@@ -83,7 +80,7 @@ Change 4.0.0 or later<br>
 Change 4.0.0 or later<br>
 **store/index.js**
 
-```
+```js
 - import VuexPersistence from 'vuex-persist';
 - import Vue from 'vue';
 - import Vuex from 'vuex';
@@ -128,7 +125,31 @@ Change [Element Plus](https://github.com/element-plus/element-plus)<br>
 https://element-plus.org/en-US/guide/migration.html<br>
 [Element Plus Breaking Changes (English version) #5658](https://github.com/element-plus/element-plus/discussions/5658)
 
+```sh
+npm install -D unplugin-vue-components unplugin-auto-import
 ```
+
+vue.config.js
+
+```js
+const AutoImport = require('unplugin-auto-import/webpack');
+const Components = require('unplugin-vue-components/webpack');
+const { ElementPlusResolver } = require('unplugin-vue-components/resolvers');
+
+    plugins: [
+      
+      // add
+      AutoImport({
+        resolvers: [ElementPlusResolver()],
+      }),
+      // add
+      Components({
+        resolvers: [ElementPlusResolver()],
+      }),
+    ],
+```
+
+```vue
 - icon="el-icon-arrow-right"
 + :icon="ElIconArrowRight"
 
@@ -242,7 +263,7 @@ Vue 3 Support
 Change 3.1.5 or later
 
 * [emoji-mart-vue-fast](https://www.npmjs.com/package/emoji-mart-vue-fast)<br>
-```
+```vue
 - import { Picker, EmojiIndex } from "emoji-mart-vue-fast";
 + import { Picker, EmojiIndex } from "emoji-mart-vue-fast/src";
 ```
