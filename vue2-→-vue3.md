@@ -39,6 +39,9 @@ Change 3.x<br>
 [機能開発を止めずに、500コンポーネント規模の Vue 3 移行を完了させた開発プロセス](https://studist.tech/migration-to-vue-3-4b4c4fad0324)<br>
 [Vue 2で書かれた個人プロジェクトをVue 3に書き換えてみた](https://tech.dely.jp/entry/migrate_a_small_project_to_vue3)<br>
 [Vue2からVue3への変化と慣れていくためのTips](https://zenn.dev/kata_n/articles/6e5d57a15e96f5)<br>
+[Vue2のプロジェクトはVue3に上げるべき…？](https://qiita.com/Yu-kiFujiwara/items/49e57cc113483afe67b0)<br>
+[既存のVue.jsプラグインがVue 3で使えない場合の対応](https://qiita.com/laineus/items/2b00aca6aa64a455e556)<br>
+[既存のVue.jsプロジェクトをVue 3へ移行したときに必要だった修正まとめ](https://qiita.com/laineus/items/d1f1f7972f521556a788)<br>
 
 | before|after| files |
 |----|----|----| 
