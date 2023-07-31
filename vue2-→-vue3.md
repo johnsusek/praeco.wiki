@@ -259,9 +259,6 @@ Vue 3 Support
 * [vuex-persist](https://www.npmjs.com/package/vuex-persist)<br>
 Vue 3 Support
 
-* [splitpanes](https://github.com/antoniandre/splitpanes)<br>
-Change 3.1.5 or later
-
 * [emoji-mart-vue-fast](https://www.npmjs.com/package/emoji-mart-vue-fast)<br>
 ```vue
 - import { Picker, EmojiIndex } from "emoji-mart-vue-fast";
@@ -297,6 +294,10 @@ Change to [vue-native-websocket-vue3](https://www.npmjs.com/package/vue-native-w
   - Can use https://element-plus.org/en-US/component/tree-select.html for tree selection
    <br>or<br>
   - [vue3-tree-select](https://github.com/hacfins/vue3-tree-select)
+
+* [vue-split-panel](https://www.npmjs.com/package/vue-split-panel)<br>
+**Not Vue3 Support**<br>
+Change to [coder-vue3-split-panel](https://github.com/luqizheng/coder-vue3-split-panel)
 
 * [vue-cron-editor-buefy](https://github.com/karoletrych/vue-cron-editor)<br>
 **Not Vue3 Support**<br>
