@@ -148,6 +148,25 @@ const { ElementPlusResolver } = require('unplugin-vue-components/resolvers'); //
       }),
     ],
 ```
+```sh
+npm install @element-plus/icons-vue
+npm i -D unplugin-icons
+```
+
+https://github.com/antfu/unplugin-icons
+
+vue.config.js
+```js
+// vue.config.js
+module.exports = {
+  configureWebpack: {
+    plugins: [
+      require('unplugin-icons/webpack')({ /* options */ }),
+    ],
+  },
+}
+```
+
 
 ```vue
 - icon="el-icon-arrow-right"
@@ -155,19 +174,18 @@ const { ElementPlusResolver } = require('unplugin-vue-components/resolvers'); //
 
 - icon="el-icon-arrow-down"
 + :icon="ElIconArrowDown"
-
-+ import {
-+   ArrowRight as ElIconArrowRight,
-+   ArrowDown as ElIconArrowDown,
-+ } from '@element-plus/icons-vue';
-
-
+```
+~~import {~~<br>
+~~ArrowRight as ElIconArrowRight,~~<br>
+~~ArrowDown as ElIconArrowDown,~~<br>
+~~} from '@element-plus/icons-vue';~~<br>
+```
 - icon="el-icon-delete"
 + :icon="ElIconDelete"
+```
+~~+ import { Delete as ElIconDelete } from '@element-plus/icons-vue';~~  
 
-+ import { Delete as ElIconDelete } from '@element-plus/icons-vue';
-
-
+```
 - <i v-if="!testPopoverVisible" class="el-icon-caret-bottom el-icon-right" />
 + <el-icon v-if="!testPopoverVisible" class="el-icon-right"><el-icon-caret-bottom /></el-icon>
 
@@ -182,13 +200,13 @@ const { ElementPlusResolver } = require('unplugin-vue-components/resolvers'); //
 
 - <el-button icon="el-icon-plus" plain type="primary">
 + <el-button :icon="ElIconPlus" plain type="primary">
-
-+ import {
-+   Plus as ElIconPlus,
-+   Edit as ElIconEdit,
-+   Delete as ElIconDelete,
-+ } from '@element-plus/icons-vue';
-
+```
+~~import {~~<br>  
+~~Plus as ElIconPlus,~~<br>  
+~~Edit as ElIconEdit,~~<br>  
+~~Delete as ElIconDelete,~~<br>  
+~~} from '@element-plus/icons-vue';~~<br>  
+```
 - <el-button icon="el-icon-delete" plain type="danger" @click="showDeleteConfirm">
 + <el-button :icon="ElIconDelete" plain type="danger" @click="showDeleteConfirm">
 
@@ -201,19 +219,19 @@ const { ElementPlusResolver } = require('unplugin-vue-components/resolvers'); //
 + <el-icon v-if="silencePopoverVisible" class="el-icon-right">
 +   <el-icon-caret-top />
 + </el-icon>
+```
+~~import {~~<br>  
+~~CaretBottom as ElIconCaretBottom,~~<br>  
+~~CaretTop as ElIconCaretTop,~~<br>  
+~~Loading as ElIconLoading,~~<br>  
+~~} from '@element-plus/icons-vue';~~<br>  
 
-+ import {
-+   CaretBottom as ElIconCaretBottom,
-+   CaretTop as ElIconCaretTop,
-+   Loading as ElIconLoading,
-+ } from '@element-plus/icons-vue';
-
-+   components: {
-+     ElIconCaretBottom,
-+     ElIconCaretTop,
-+     ElIconLoading,
-+   },
-
+~~components: {~~<br>  
+~~ElIconCaretBottom,~~<br>  
+~~ElIconCaretTop,~~<br>  
+~~ElIconLoading,~~<br>  
+~~},~~<br>
+```
 - import { Notification } from 'element-ui';
 + import { ElNotification } from 'element-plus';
 
