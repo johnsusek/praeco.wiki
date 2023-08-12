@@ -249,20 +249,20 @@ el-time-select
 +  step="00:15"
 +  end="23:59"
 ```
+
 * [@vue/cli-plugin-babel](https://www.npmjs.com/package/@vue/cli-plugin-babel)<br>
-Change 4.5.19
+Change 5.0.8
 
 * [@vue/cli-plugin-eslint](https://www.npmjs.com/package/@vue/cli-plugin-eslint)<br>
-Change 4.5.19
+Change 5.0.8
 
 * [@vue/cli-plugin-unit-mocha](https://www.npmjs.com/package/@vue/cli-plugin-unit-mocha)<br>
-Change 4.5.19
+Change 5.0.8
 
 * [@vue/cli-service](https://www.npmjs.com/package/@vue/cli-service)<br>
-Change 4.5.19
+Change 5.0.8
 
 * [@vue/eslint-config-airbnb](https://www.npmjs.com/package/@vue/eslint-config-airbnb)<br>
-  - v5.1.0 is supporting eslint 7
   - v6.0.0 is supporting eslint 8
 
 * [eslint-plugin-vue](https://www.npmjs.com/package/eslint-plugin-vue)<br>
