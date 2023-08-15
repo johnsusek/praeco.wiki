@@ -116,7 +116,7 @@ Change 3.x<br>
 |vue-treeselect|0.4.0|vue3-tree-select|| 
 |vue-split-panel|1.x|coder-vue3-split-panel|| 
 |vue-query-builder|0.6.1|×|Not Vue3 Support| 
-|vue-cron-editor-buefy|0.2.17|?<br>vue-js-cron|| 
+|vue-cron-editor-buefy|0.2.17|vue-js-cron|| 
 
 * [vue-router](https://www.npmjs.com/package/vue-router)<br>
 Change 4.0.0 or later<br>
