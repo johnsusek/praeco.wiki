@@ -99,6 +99,7 @@ Change 3.x<br>
 |@vue/test-utils|1.x|2.0.0 or later|Vue 3 Support| 
 |eslint|8.x|8.x||
 |webpack|5.x|5.x||
+|node-sass|9.x|sass||
 |eslint-plugin-vue|9.x|9.x||
 |element-ui|2.x|element-plus|Vue 3 Support|
 |vue-at|2.5.1|3.0.0-alpha.2|Vue 3 Support|
