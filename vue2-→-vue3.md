@@ -92,6 +92,7 @@ Change 3.x<br>
 |vue-router|3.x|4.x||
 |vuex|3.x|4.x||
 |vue-template-compiler|2.7.14|@vue/compiler-sfc||
+|vue-loader|15.x|16.x or 17.x||
 |@vue/cli-service|5.0.8|5.0.8|4.5.0 or later|
 |@vue/cli-plugin-babel|5.0.8|5.0.8|4.5.0 or later|
 |@vue/cli-plugin-eslint|5.0.8|5.0.8|4.5.0 or later|
