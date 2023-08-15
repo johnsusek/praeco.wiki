@@ -6,7 +6,8 @@
 [vuex to pinia](https://pinia.vuejs.org/cookbook/migration-vuex.html)<br>
 [Vue CLI 4 to 5](https://cli.vuejs.org/migrations/migrate-from-v4.html#migrate-from-v4)<br>
 [webpack 4 to 5](https://webpack.js.org/migrate/5/)<br>
-[web-dev-server 3 to 4](https://github.com/webpack/webpack-dev-server/blob/master/migration-v4.md)
+[web-dev-server 3 to 4](https://github.com/webpack/webpack-dev-server/blob/master/migration-v4.md)<br>
+[Element 2.x to Element Plus](https://element-plus.org/en-US/guide/migration.html)
 
 **Not required for vue3 support**
 
