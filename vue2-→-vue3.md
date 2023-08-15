@@ -62,7 +62,7 @@ Change 4.0.0 or later<br>
 
 ```js
 - import Router from 'vue-router';
-+ import { createRouter, createWebHistory } from "vue-router";
++ import { createRouter, createWebHistory } from 'vue-router';
 
 - export default new Router({
 -  mode: 'history',
