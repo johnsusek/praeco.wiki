@@ -26,6 +26,14 @@
 [Vue CLIで作成したプロジェクトをViteに置き換える](https://azukiazusa.dev/blog/vue-cli-vite/)<br>
 [Vue CLI で作成した Vuetify アプリを Vite / Vitest に移行する](https://qiita.com/sg0hsmt/items/018d000dc511d3db4f59)
 
+**polyfill plugin**
+
+https://www.npmjs.com/package/node-polyfill-webpack-plugin
+
+```sh
+npm i node-polyfill-webpack-plugin
+```
+
 **migration tools**
 
 [gogo code](https://github.com/thx/gogocode)<br>
