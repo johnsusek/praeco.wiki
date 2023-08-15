@@ -82,6 +82,38 @@ Change 3.x<br>
 |:visible.sync|v-model:visible||
 |@paste.native|@paste||
 ||||
+
+**package**
+
+| name|vue2| vue3 |memo|
+|----|----|----|----|
+|vue|2.7.14|3.x||
+|vue-router|3.x|4.x||
+|vuex|3.x|4.x||
+|vue-template-compiler|2.7.14|@vue/compiler-sfc||
+|@vue/cli-service|5.0.8|5.0.8||
+|@vue/cli-plugin-babel|5.0.8|5.0.8||
+|@vue/cli-plugin-eslint|5.0.8|5.0.8||
+|@vue/cli-plugin-unit-mocha|5.0.8|5.0.8||
+|@vue/eslint-config-airbnb|6.x|9.x||
+|@vue/test-utils|1.x|2.0.0 or later|Vue 3 Support| 
+|eslint|8.x|8.x||
+|webpack|5.x|5.x||
+|eslint-plugin-vue|9.x|9.x||
+|element-ui|2.x|element-plus|Vue 3 Support|
+|vue-at|2.5.1|3.0.0-alpha.2|Vue 3 Support|
+|vue-echarts|6.6.1|6.6.1|Vue 3 Support|
+|vuex-persist|3.1.3|3.1.3|Vue 3 Support|
+|emoji-mart-vue-fast|15.0.0|15.0.0|Vue 3 Support|
+|vue-json-pretty|1.x|2.0.0 or later|Vue 3 Support|
+|vue-prism-component|1.x|2.0.0 or later|Vue 3 Support|
+|@fortawesome/vue-fontawesome|2.x|3.0.0 or later|Vue 3 Support| 
+|vue-native-websocket|2.0.15|vue-native-websocket-vue3|| 
+|vue-treeselect|0.4.0|vue3-tree-select|| 
+|vue-split-panel|1.x|coder-vue3-split-panel|| 
+|vue-query-builde|0.6.1|×|Not Vue3 Support| 
+|vue-cron-editor-buefy|0.2.17|×|Not Vue3 Support| 
+
 * [vue-router](https://www.npmjs.com/package/vue-router)<br>
 Change 4.0.0 or later<br>
 **router.js**
@@ -275,18 +307,6 @@ el-time-select
 +  step="00:15"
 +  end="23:59"
 ```
-
-* [@vue/cli-plugin-babel](https://www.npmjs.com/package/@vue/cli-plugin-babel)<br>
-Change 5.0.8
-
-* [@vue/cli-plugin-eslint](https://www.npmjs.com/package/@vue/cli-plugin-eslint)<br>
-Change 5.0.8
-
-* [@vue/cli-plugin-unit-mocha](https://www.npmjs.com/package/@vue/cli-plugin-unit-mocha)<br>
-Change 5.0.8
-
-* [@vue/cli-service](https://www.npmjs.com/package/@vue/cli-service)<br>
-Change 5.0.8
 
 * [@vue/eslint-config-airbnb](https://www.npmjs.com/package/@vue/eslint-config-airbnb)<br>
   - v6.0.0 is supporting eslint 8
