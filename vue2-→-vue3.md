@@ -36,7 +36,7 @@
 [miyaoka/vue-composition-converter](https://github.com/miyaoka/vue-composition-converter)<br>
 [kalimahapps/vue-options-to-compositio](https://github.com/kalimahapps/vue-options-to-composition)
 
-**npm package**
+**memo**
 
 * [vue](https://www.npmjs.com/package/vue)<br>
 Change 3.x<br>
