@@ -25,7 +25,8 @@
 [vue-cliをviteに移行する](https://zenn.dev/kazuwombat/articles/9357f6b1ccca8c)<br>
 [Vue-CliからViteへ移行する](https://note.com/mizutory/n/n4c67855aca95)<br>
 [Vue CLIで作成したプロジェクトをViteに置き換える](https://azukiazusa.dev/blog/vue-cli-vite/)<br>
-[Vue CLI で作成した Vuetify アプリを Vite / Vitest に移行する](https://qiita.com/sg0hsmt/items/018d000dc511d3db4f59)
+[Vue CLI で作成した Vuetify アプリを Vite / Vitest に移行する](https://qiita.com/sg0hsmt/items/018d000dc511d3db4f59)<br>
+[Vue 2 から 3 へ移行しようとしたらいちばん大変なのが Vuetify 2 から 3 への移行だった話](https://tech.spacely.co.jp/entry/2023/06/30/145133)
 
 **polyfill plugin**
 
