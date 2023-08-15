@@ -4,6 +4,7 @@
 [vue-router 3 to 4](https://router.vuejs.org/guide/migration/)<br>
 [vuex 3 to 4](https://vuex.vuejs.org/guide/migrating-to-4-0-from-3-x.html)<br>
 [vuex to pinia](https://pinia.vuejs.org/cookbook/migration-vuex.html)<br>
+[@vue/test-utils 1 to 2](https://test-utils.vuejs.org/migration/)<br>
 [Vue CLI 4 to 5](https://cli.vuejs.org/migrations/migrate-from-v4.html#migrate-from-v4)<br>
 [webpack 4 to 5](https://webpack.js.org/migrate/5/)<br>
 [web-dev-server 3 to 4](https://github.com/webpack/webpack-dev-server/blob/master/migration-v4.md)<br>
@@ -91,16 +92,16 @@ Change 3.x<br>
 |vue-router|3.x|4.x||
 |vuex|3.x|4.x||
 |vue-template-compiler|2.7.14|@vue/compiler-sfc||
-|@vue/cli-service|5.0.8|5.0.8||
-|@vue/cli-plugin-babel|5.0.8|5.0.8||
-|@vue/cli-plugin-eslint|5.0.8|5.0.8||
-|@vue/cli-plugin-unit-mocha|5.0.8|5.0.8||
+|@vue/cli-service|5.0.8|5.0.8|4.5.0 or later|
+|@vue/cli-plugin-babel|5.0.8|5.0.8|4.5.0 or later|
+|@vue/cli-plugin-eslint|5.0.8|5.0.8|4.5.0 or later|
+|@vue/cli-plugin-unit-mocha|5.0.8|5.0.8|4.5.0 or later|
 |@vue/eslint-config-airbnb|6.x|9.x||
 |@vue/test-utils|1.x|2.0.0 or later|Vue 3 Support| 
 |eslint|8.x|8.x||
 |webpack|5.x|5.x||
 |node-sass|9.x|sass||
-|eslint-plugin-vue|9.x|9.x||
+|eslint-plugin-vue|9.x|9.x|7.0.0 or later|
 |element-ui|2.x|element-plus|Vue 3 Support|
 |vue-at|2.5.1|3.0.0-alpha.2|Vue 3 Support|
 |vue-echarts|6.6.1|6.6.1|Vue 3 Support|
