@@ -1,3 +1,13 @@
+**Guide**
+
+[Vue 2 to 3](https://v3-migration.vuejs.org/)<br>
+[vue-router 3 to 4](https://router.vuejs.org/guide/migration/)<br>
+[vuex 3 to 4](https://vuex.vuejs.org/guide/migrating-to-4-0-from-3-x.html)<br>
+[vuex to pinia](https://pinia.vuejs.org/cookbook/migration-vuex.html)<br>
+[Vue CLI 4 to 5](https://cli.vuejs.org/migrations/migrate-from-v4.html#migrate-from-v4)<br>
+[webpack 4 to 5](https://webpack.js.org/migrate/5/)<br>
+[web-dev-server 3 to 4](https://github.com/webpack/webpack-dev-server/blob/master/migration-v4.md)
+
 **Not required for vue3 support**
 
 - javascript to TypeScript
@@ -15,10 +25,11 @@
 [Vue CLIで作成したプロジェクトをViteに置き換える](https://azukiazusa.dev/blog/vue-cli-vite/)<br>
 [Vue CLI で作成した Vuetify アプリを Vite / Vitest に移行する](https://qiita.com/sg0hsmt/items/018d000dc511d3db4f59)
 
-**tools**
+**migration tools**
 
 [gogo code](https://github.com/thx/gogocode)<br>
-[@originjs/vue-codemod](https://github.com/vuejs/vue-codemod)
+[@originjs/vue-codemod](https://github.com/vuejs/vue-codemod)<br>
+[webpack-to-vite](https://github.com/originjs/webpack-to-vite)
 
 **Vue Options to Composition API Converter**
 
