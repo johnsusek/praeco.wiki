@@ -30,6 +30,7 @@
 
 https://www.npmjs.com/package/node-polyfill-webpack-plugin
 
+[Vue 3 - How to add Polyfills to ChainWebpack](https://stackoverflow.com/questions/71495673/vue-3-how-to-add-polyfills-to-chainwebpack)<br>
 ```sh
 npm i node-polyfill-webpack-plugin
 ```
