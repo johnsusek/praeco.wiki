@@ -8,7 +8,8 @@
 [Vue CLI 4 to 5](https://cli.vuejs.org/migrations/migrate-from-v4.html#migrate-from-v4)<br>
 [webpack 4 to 5](https://webpack.js.org/migrate/5/)<br>
 [web-dev-server 3 to 4](https://github.com/webpack/webpack-dev-server/blob/master/migration-v4.md)<br>
-[Element 2.x to Element Plus](https://element-plus.org/en-US/guide/migration.html)
+[Element 2.x to Element Plus](https://element-plus.org/en-US/guide/migration.html)<br>
+[Vuetify upgrade-guide](https://next.vuetifyjs.com/en/getting-started/upgrade-guide/)
 
 **Not required for vue3 support**
 
