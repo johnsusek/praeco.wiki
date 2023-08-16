@@ -91,10 +91,10 @@ Change 3.x<br>
 | name|vue2| vue3 |memo|
 |----|----|----|----|
 |vue|2.7.14|3.x||
-|vue-router|3.x|4.x||
-|vuex|3.x|4.x||
-|vue-template-compiler|2.7.14|@vue/compiler-sfc||
-|vue-loader|15.x|16.x or 17.x||
+|vue-router|3.x|4.x|Vue 3 Support|
+|vuex|3.x|4.x|Vue 3 Support|
+|vue-template-compiler|2.7.14|@vue/compiler-sfc|Vue 3 Support|
+|vue-loader|15.x|16.x or 17.x|Vue 3 Support|
 |@vue/cli-service|5.0.8|5.0.8|4.5.0 or later|
 |@vue/cli-plugin-babel|5.0.8|5.0.8|4.5.0 or later|
 |@vue/cli-plugin-eslint|5.0.8|5.0.8|4.5.0 or later|
