@@ -368,9 +368,5 @@ Change to [vue-native-websocket-vue3](https://www.npmjs.com/package/vue-native-w
 **Not Vue3 Support**<br>
 Change to [coder-vue3-split-panel](https://github.com/luqizheng/coder-vue3-split-panel)
 
-* [vue-cron-editor-buefy](https://github.com/karoletrych/vue-cron-editor)<br>
-**Not Vue3 Support**<br>
-[vue3-support branch](https://github.com/karoletrych/vue-cron-editor/tree/feature/vue3-support)<br>
-Until we find another library, we plan to remove features that use this library when supporting vue3.<br>
-or
-[vue-js-cron](https://github.com/abichinger/vue-js-cron)
+* [vue-js-cron](https://github.com/abichinger/vue-js-cron)<br>
+Change vue-js-cron@latest 
