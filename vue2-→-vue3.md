@@ -84,7 +84,8 @@ Change 3.x<br>
 |@submit.native.prevent|@submit.prevent||
 |:visible.sync|v-model:visible||
 |@paste.native|@paste||
-||||
+|emits: ['input']|emits: ['update:modelValue'],||
+|this.$emit('input', |this.$emit('update:modelValue',||
 
 **package**
 
