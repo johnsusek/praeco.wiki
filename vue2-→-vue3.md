@@ -283,17 +283,34 @@ module.exports = {
 + <el-icon v-if="silencePopoverVisible" class="el-icon-right">
 +   <el-icon-caret-top />
 + </el-icon>
+
+- <i v-if="!silencePopoverVisible" class="el-icon-caret-bottom el-icon-right" />
+- <i v-if="silencePopoverVisible" class="el-icon-caret-top el-icon-right" />
++ <el-icon v-if="!silencePopoverVisible" class="el-icon-right">
++   <el-icon-caret-bottom />
++ </el-icon>
++ <el-icon v-if="silencePopoverVisible" class="el-icon-right">
++   <el-icon-caret-top />
++ </el-icon>
+
+- icon="el-icon-time" />
++ :icon="ElIconClock" />
+
+- icon="el-icon-edit"
++ :icon="ElIconEdit"
 ```
 ~~import {~~<br>  
 ~~CaretBottom as ElIconCaretBottom,~~<br>  
 ~~CaretTop as ElIconCaretTop,~~<br>  
 ~~Loading as ElIconLoading,~~<br>  
+~~Clock as ElIconClock,~~<br>
 ~~} from '@element-plus/icons-vue';~~<br>  
 
 ~~components: {~~<br>  
 ~~ElIconCaretBottom,~~<br>  
 ~~ElIconCaretTop,~~<br>  
-~~ElIconLoading,~~<br>  
+~~ElIconLoading,~~<br>
+~~ElIconClock,~~<br>
 ~~},~~<br>
 ```
 - import { Notification } from 'element-ui';
