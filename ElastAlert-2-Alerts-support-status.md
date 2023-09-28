@@ -360,7 +360,7 @@ Support 1.1.0～
 |ms_teams_theme_color|〇||
 |ms_teams_ca_certs|〇(1.8.11～)||
 |ms_teams_ignore_ssl_errors|〇(1.8.11～)||
-|ms_teams_alert_facts|〇(1.8.11～)||
+|ms_teams_alert_facts|✖|BaseRule.config|
 |ms_teams_attach_kibana_discover_url|〇(1.8.11～)||
 |ms_teams_kibana_discover_title|〇(1.8.11～)||
 
