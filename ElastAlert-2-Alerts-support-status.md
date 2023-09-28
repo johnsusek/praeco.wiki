@@ -271,6 +271,7 @@ Support 1.8.10～
 |http_post2_timeout|〇||
 |http_post2_ca_certs|〇||
 |http_post2_ignore_ssl_errors|〇||
+|jinja_root_name|✖|BaseRule.config|
 |http_post2_payload|✖|BaseRule.config|
 |http_post2_raw_fields|✖|BaseRule.config|
 |http_post2_headers|✖|BaseRule.config|
