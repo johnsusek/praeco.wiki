@@ -47,7 +47,7 @@ Support 1.8.11～
 |alertmanager_timeout|〇||
 |alertmanager_basic_auth_login|〇||
 |alertmanager_basic_auth_password|〇||
-|alertmanager_resolve_timeout|✖|BaseRule.config|
+|alertmanager_resolve_time|✖|BaseRule.config|
 
 ---
 
