@@ -280,6 +280,12 @@ Support 1.8.10～
 
 ---
 
+**IRIS**
+
+Not Support
+
+---
+
 **Jira**
 
 | name | UI | Remark |
@@ -303,6 +309,13 @@ Support 1.8.10～
 |jira_transition_to|✖|BaseRule.config|
 |jira_watchers|✖|BaseRule.config|
 |custom field|✖|BaseRule.config|
+
+
+---
+
+**Lark**
+
+Not Support
 
 ---
 
