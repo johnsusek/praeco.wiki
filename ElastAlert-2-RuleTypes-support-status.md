@@ -114,46 +114,35 @@
 
 ---
 
-**Metric Aggregation**
-
-| name | UI | Remark |
-|:-----|:--:|--------|
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-
----
-
 **Spike Aggregation**
 
 | name | UI | Remark |
 |:-----|:--:|--------|
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
+|spike_aggregation|||
+|spike_height |||
+|metric_agg_key|||
+|metric_agg_type|||
+|spike_height|||
+|timeframe |||
+|spike_type|||
+|buffer_time|||
+|alert_on_new_data|||
+|percentile_range|||
+|query_key|||
+|metric_agg_script|||
+|threshold_ref|||
+|threshold_cur|||
+|min_doc_count|||
+
+---
+
+**Metric Aggregation**
+
+Not Support
 
 ---
 
 **Percentage Match**
 
-| name | UI | Remark |
-|:-----|:--:|--------|
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
+Not Support
 
