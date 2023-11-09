@@ -114,29 +114,30 @@
 
 ---
 
-**Spike Aggregation**
+**Metric Aggregation**
 
 | name | UI | Remark |
 |:-----|:--:|--------|
-|spike_aggregation|||
-|spike_height |||
+|metric_aggregation|||
+|buffer_time|||
+|run_every|||
 |metric_agg_key|||
 |metric_agg_type|||
-|spike_height|||
-|timeframe |||
-|spike_type|||
-|buffer_time|||
-|alert_on_new_data|||
+|max_threshold|||
+|min_threshold|||
 |percentile_range|||
 |query_key|||
 |metric_agg_script|||
-|threshold_ref|||
-|threshold_cur|||
 |min_doc_count|||
+|use_run_every_query_size|||
+|allow_buffer_time_overlap|||
+|bucket_interval|||
+|sync_bucket_interval|||
+|metric_format_string|||
 
 ---
 
-**Metric Aggregation**
+**Spike Aggregation**
 
 Not Support
 
