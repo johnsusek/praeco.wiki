@@ -565,6 +565,7 @@ Support 1.5.0～
 |telegram_proxy_login|〇(1.8.5～)||
 |telegram_proxy_pass|〇(1.8.5～)||
 |telegram_parse_mode|○(1.8.12～)||
+|telegram_thread_id|✖|BaseRule.config|
 
 ---
 
