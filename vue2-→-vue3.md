@@ -47,7 +47,11 @@ npm i node-polyfill-webpack-plugin
 **Vue Options to Composition API Converter**
 
 [miyaoka/vue-composition-converter](https://github.com/miyaoka/vue-composition-converter)<br>
-[kalimahapps/vue-options-to-compositio](https://github.com/kalimahapps/vue-options-to-composition)
+[kalimahapps/vue-options-to-compositio](https://github.com/kalimahapps/vue-options-to-composition)<br>
+
+**Bring <script setup> to Vue 2**
+
+[unplugin-vue2-script-setup](https://github.com/unplugin/unplugin-vue2-script-setup)
 
 **memo**
 
