@@ -209,11 +209,11 @@ const { ElementPlusResolver } = require('unplugin-vue-components/resolvers'); //
     plugins: [
       
       // add
-      AutoImport({
+      AutoImport.default({
         resolvers: [ElementPlusResolver()],
       }),
       // add
-      Components({
+      Components.default({
         resolvers: [ElementPlusResolver()],
       }),
     ],
@@ -231,7 +231,7 @@ vue.config.js
 module.exports = {
   configureWebpack: {
     plugins: [
-      require('unplugin-icons/webpack')({ /* options */ }),
+      require('unplugin-icons/webpack').default({ /* options */ }),
     ],
   },
 }
