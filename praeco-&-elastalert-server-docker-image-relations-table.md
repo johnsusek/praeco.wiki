@@ -1,7 +1,7 @@
 [praecoapp/elastalert-server ChangeLog](https://github.com/johnsusek/elastalert-server/blob/master/DockerImageLog.md)
 
 |elastalert-server|praeco<br>1.2.0|praeco<br>1.2.1|praeco<br>1.3.0|praeco<br>1.4.0|praeco<br>1.5.0|praeco<br>1.5.1|praeco<br>1.5.2|praeco<br>1.5.3|praeco<br>1.5.4|praeco<br>1.6.0|praeco<br>1.7.0|praeco<br>1.8.0|praeco<br>1.8.1|praeco<br>1.8.2|praeco<br>1.8.3|praeco<br>1.8.4|praeco<br>1.8.5|praeco<br>1.8.6|praeco<br>1.8.7|praeco<br>1.8.8|praeco<br>1.8.9|praeco<br>1.8.10|praeco<br>1.8.11|praeco<br>1.8.12|praeco<br>1.8.13|praeco<br>1.8.14|praeco<br>1.8.15|praeco<br>1.8.16|1.8.17|
-|-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |20231126<br>(install jertel/elastalert2 2.15.0)|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|○|○|
 |20231017<br>(install jertel/elastalert2 2.14.0)|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|○|○|
 |20230819<br>(install jertel/elastalert2 2.13.2)|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|○|○|○|
