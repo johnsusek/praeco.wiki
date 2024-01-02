@@ -315,7 +315,12 @@ Not Support
 
 **Lark**
 
-Not Support
+Support 1.8.17～
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|lark_bot_id|〇||
+|lark_msgtype|✖|Since `text` is the only value that can be set, only the value of lark_bot_id is set on the screen.|
 
 ---
 
