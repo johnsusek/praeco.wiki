@@ -282,7 +282,26 @@ Support 1.8.10～
 
 **IRIS**
 
-Not Support
+Support 1.8.18～
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|iris_host|〇||
+|iris_api_token|〇||
+|iris_type|〇||
+|iris_customer_id|〇||
+|iris_ignore_ssl_errors|〇||
+|iris_ca_cert|〇||
+|iris_overwrite_timestamp|〇||
+|iris_case_template_id|〇||
+|iris_description|〇||
+|iris_alert_note|〇||
+|iris_alert_tags|〇||
+|iris_alert_status_id|〇||
+|iris_alert_source_link|〇||
+|iris_alert_severity_id|〇||
+|iris_iocs|✖|BaseRule.config|
+|iris_alert_context|✖|BaseRule.config|
 
 ---
 
