@@ -10,7 +10,6 @@ Support 1.8.0～
 |alerta_use_match_timestamp|○(1.8.12～)||
 |alerta_use_qk_as_resource|○(1.8.12～)||
 |alerta_api_skip_ssl|○(1.8.12～)||
-|alert_missing_value|○(1.8.12～)||
 |alerta_severity|〇||
 |alerta_resource|〇||
 |alerta_environment|〇(1.8.1～)||
