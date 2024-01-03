@@ -290,7 +290,7 @@ Support 1.8.18～
 |iris_type|〇||
 |iris_customer_id|〇||
 |iris_ignore_ssl_errors|〇||
-|iris_ca_cert|〇||
+|iris_ca_cert|✖|BaseRule.config|
 |iris_overwrite_timestamp|〇||
 |iris_case_template_id|〇||
 |iris_description|〇||
