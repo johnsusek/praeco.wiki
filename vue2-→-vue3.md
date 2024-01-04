@@ -60,6 +60,7 @@ npm i node-polyfill-webpack-plugin
 Change 3.x  
 [Vue 3 Migration Guide](https://v3-migration.vuejs.org/)  
 [MedPeerをVue 3にアップデートしました](https://tech.medpeer.co.jp/entry/2023/12/27/165000)  
+[Vue3 に向けて取り組み続けていること](https://tech.medpeer.co.jp/entry/2022/12/23/100000)  
 [Vue3にアップグレードしてフロントエンドを改善した話](https://tech.smartcamp.co.jp/entry/vue3-migration-improve-frontend)  
 [Vue3&TypeScript導入してよかった点悪かった点](https://tech.hashport.io/2526/)  
 [VUE2からVUE3への移行-FILTERの廃止を修正](https://nipo-plus-doc.sndbox.jp/tech/vuefilter/index.html)  
