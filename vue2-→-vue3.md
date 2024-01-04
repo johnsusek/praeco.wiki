@@ -1,54 +1,54 @@
 **Guide**
 
-[Vue 2 to 3](https://v3-migration.vuejs.org/)<br>
-[vue-router 3 to 4](https://router.vuejs.org/guide/migration/)<br>
-[vuex 3 to 4](https://vuex.vuejs.org/guide/migrating-to-4-0-from-3-x.html)<br>
-[vuex to pinia](https://pinia.vuejs.org/cookbook/migration-vuex.html)<br>
-[@vue/test-utils 1 to 2](https://test-utils.vuejs.org/migration/)<br>
-[Vue CLI 4 to 5](https://cli.vuejs.org/migrations/migrate-from-v4.html#migrate-from-v4)<br>
-[webpack 4 to 5](https://webpack.js.org/migrate/5/)<br>
-[web-dev-server 3 to 4](https://github.com/webpack/webpack-dev-server/blob/master/migration-v4.md)<br>
-[Element 2.x to Element Plus](https://element-plus.org/en-US/guide/migration.html)<br>
+[Vue 2 to 3](https://v3-migration.vuejs.org/)  
+[vue-router 3 to 4](https://router.vuejs.org/guide/migration/)  
+[vuex 3 to 4](https://vuex.vuejs.org/guide/migrating-to-4-0-from-3-x.html)  
+[vuex to pinia](https://pinia.vuejs.org/cookbook/migration-vuex.html)  
+[@vue/test-utils 1 to 2](https://test-utils.vuejs.org/migration/)  
+[Vue CLI 4 to 5](https://cli.vuejs.org/migrations/migrate-from-v4.html#migrate-from-v4)  
+[webpack 4 to 5](https://webpack.js.org/migrate/5/)  
+[web-dev-server 3 to 4](https://github.com/webpack/webpack-dev-server/blob/master/migration-v4.md)  
+[Element 2.x to Element Plus](https://element-plus.org/en-US/guide/migration.html)  
 [Vuetify upgrade-guide](https://next.vuetifyjs.com/en/getting-started/upgrade-guide/)
 
 **Not required for vue3 support**
 
 - javascript to TypeScript
-- OptionsAPI to CompositionAPI<br>
+- OptionsAPI to CompositionAPI  
 [Vue Composition APIの使い方を解説！Vue2との違いと書き換え](https://kobatech-blog.com/vue-composition-api/)
 - webpack 4 to 5
-  - [sass-loader](https://www.npmjs.com/package/sass-loader)<br>
+  - [sass-loader](https://www.npmjs.com/package/sass-loader)  
     Change 11.0.0 or later(minimum supported webpack version is 5)
-- Vue CLI 4 to 5<br>
+- Vue CLI 4 to 5  
 [Migrate from v4](https://cli.vuejs.org/migrations/migrate-from-v4.html)
-- Vue CLI to vite<br>
-[Vue CLI から Vite へ移行した時の記録](https://zenn.dev/soumi/articles/d9111b68ef9e64)<br>
-[vue-cliをviteに移行する](https://zenn.dev/kazuwombat/articles/9357f6b1ccca8c)<br>
-[Vue-CliからViteへ移行する](https://note.com/mizutory/n/n4c67855aca95)<br>
-[Vue CLIで作成したプロジェクトをViteに置き換える](https://azukiazusa.dev/blog/vue-cli-vite/)<br>
-[Vue CLI で作成した Vuetify アプリを Vite / Vitest に移行する](https://qiita.com/sg0hsmt/items/018d000dc511d3db4f59)<br>
+- Vue CLI to vite  
+[Vue CLI から Vite へ移行した時の記録](https://zenn.dev/soumi/articles/d9111b68ef9e64)  
+[vue-cliをviteに移行する](https://zenn.dev/kazuwombat/articles/9357f6b1ccca8c)  
+[Vue-CliからViteへ移行する](https://note.com/mizutory/n/n4c67855aca95)  
+[Vue CLIで作成したプロジェクトをViteに置き換える](https://azukiazusa.dev/blog/vue-cli-vite/)  
+[Vue CLI で作成した Vuetify アプリを Vite / Vitest に移行する](https://qiita.com/sg0hsmt/items/018d000dc511d3db4f59)  
 [Vue 2 から 3 へ移行しようとしたらいちばん大変なのが Vuetify 2 から 3 への移行だった話](https://tech.spacely.co.jp/entry/2023/06/30/145133)
 
 **polyfill plugin**
 
 https://www.npmjs.com/package/node-polyfill-webpack-plugin
 
-[Vue 3 - How to add Polyfills to ChainWebpack](https://stackoverflow.com/questions/71495673/vue-3-how-to-add-polyfills-to-chainwebpack)<br>
+[Vue 3 - How to add Polyfills to ChainWebpack](https://stackoverflow.com/questions/71495673/vue-3-how-to-add-polyfills-to-chainwebpack)  
 ```sh
 npm i node-polyfill-webpack-plugin
 ```
 
 **migration tools**
 
-[gogo code](https://github.com/thx/gogocode)<br>
-[@originjs/vue-codemod](https://github.com/vuejs/vue-codemod)<br>
+[gogo code](https://github.com/thx/gogocode)  
+[@originjs/vue-codemod](https://github.com/vuejs/vue-codemod)  
 [webpack-to-vite](https://github.com/originjs/webpack-to-vite)
 
 **Vue Options to Composition API Converter**
 
-[miyaoka/vue-composition-converter](https://github.com/miyaoka/vue-composition-converter)<br>
-[fazulk/vue-composition-converter](https://github.com/fazulk/vue-composition-converter)<br>
-[kalimahapps/vue-options-to-compositio](https://github.com/kalimahapps/vue-options-to-composition)<br>
+[miyaoka/vue-composition-converter](https://github.com/miyaoka/vue-composition-converter)  
+[fazulk/vue-composition-converter](https://github.com/fazulk/vue-composition-converter)  
+[kalimahapps/vue-options-to-compositio](https://github.com/kalimahapps/vue-options-to-composition)  
 
 **Bring <script setup> to Vue 2**
 
@@ -56,31 +56,32 @@ npm i node-polyfill-webpack-plugin
 
 **memo**
 
-* [vue](https://www.npmjs.com/package/vue)<br>
-Change 3.x<br>
-[Vue 3 Migration Guide](https://v3-migration.vuejs.org/)<br>
-[Vue3にアップグレードしてフロントエンドを改善した話](https://tech.smartcamp.co.jp/entry/vue3-migration-improve-frontend)<br>
-[Vue3&TypeScript導入してよかった点悪かった点](https://tech.hashport.io/2526/)<br>
-[VUE2からVUE3への移行-FILTERの廃止を修正](https://nipo-plus-doc.sndbox.jp/tech/vuefilter/index.html)<br>
-[Viteに移行した話とVue-demiでVue2と3両対応のコンポーネントを作った話](https://speakerdeck.com/logue/viteniyi-xing-sitahua-tovue-demidevue2to3liang-dui-ying-nokonponentowozuo-tutahua)<br>
-[Vue 2の開発を出来るだけVue 3に近づけるための基本テクニック](https://link-and-motivation.hatenablog.com/entry/2022/01/28/131245)<br>
-[【Vue 3】Vue 2との違いについて](https://b1san-blog.com/post/vue/vue-3-introduction/)<br>
-[スタートアップCTOがVue3とVue2の違い・Vue3の注目機能を分かりやすくまとめ🙌！Vue3の導入を悩んでいるなら必見です](https://www.ragate.co.jp/blog/articles/8232)<br>
-[Migrating Vue 2 to Vue 3](https://zenn.dev/shippokun/articles/d14ce4989e3c4f)<br>
-[Vue2のプロジェクトをVue3へマイグレーションする](https://zenn.dev/azukiazusa/articles/c8d76eb56f5fd8)<br>
-[Vue2 から Vue3 への移行 & Vite 導入の記録](https://qiita.com/ksh-fthr/items/e840ec2ea25f4267a445)<br>
-[【Vue.js】2系から3系へのステップアップ](https://qiita.com/nagimaruxxx/items/d7ff44fe29a4430f98f6)<br>
-[機能開発を止めずに、500コンポーネント規模の Vue 3 移行を完了させた開発プロセス](https://studist.tech/migration-to-vue-3-4b4c4fad0324)<br>
-[Vue 2で書かれた個人プロジェクトをVue 3に書き換えてみた](https://tech.dely.jp/entry/migrate_a_small_project_to_vue3)<br>
-[Vue2からVue3への変化と慣れていくためのTips](https://zenn.dev/kata_n/articles/6e5d57a15e96f5)<br>
-[Vue2のプロジェクトはVue3に上げるべき…？](https://qiita.com/Yu-kiFujiwara/items/49e57cc113483afe67b0)<br>
-[既存のVue.jsプラグインがVue 3で使えない場合の対応](https://qiita.com/laineus/items/2b00aca6aa64a455e556)<br>
-[既存のVue.jsプロジェクトをVue 3へ移行したときに必要だった修正まとめ](https://qiita.com/laineus/items/d1f1f7972f521556a788)<br>
+* [vue](https://www.npmjs.com/package/vue)  
+Change 3.x  
+[Vue 3 Migration Guide](https://v3-migration.vuejs.org/)  
+[MedPeerをVue 3にアップデートしました](https://tech.medpeer.co.jp/entry/2023/12/27/165000)  
+[Vue3にアップグレードしてフロントエンドを改善した話](https://tech.smartcamp.co.jp/entry/vue3-migration-improve-frontend)  
+[Vue3&TypeScript導入してよかった点悪かった点](https://tech.hashport.io/2526/)  
+[VUE2からVUE3への移行-FILTERの廃止を修正](https://nipo-plus-doc.sndbox.jp/tech/vuefilter/index.html)  
+[Viteに移行した話とVue-demiでVue2と3両対応のコンポーネントを作った話](https://speakerdeck.com/logue/viteniyi-xing-sitahua-tovue-demidevue2to3liang-dui-ying-nokonponentowozuo-tutahua)  
+[Vue 2の開発を出来るだけVue 3に近づけるための基本テクニック](https://link-and-motivation.hatenablog.com/entry/2022/01/28/131245)  
+[【Vue 3】Vue 2との違いについて](https://b1san-blog.com/post/vue/vue-3-introduction/)  
+[スタートアップCTOがVue3とVue2の違い・Vue3の注目機能を分かりやすくまとめ🙌！Vue3の導入を悩んでいるなら必見です](https://www.ragate.co.jp/blog/articles/8232)  
+[Migrating Vue 2 to Vue 3](https://zenn.dev/shippokun/articles/d14ce4989e3c4f)  
+[Vue2のプロジェクトをVue3へマイグレーションする](https://zenn.dev/azukiazusa/articles/c8d76eb56f5fd8)  
+[Vue2 から Vue3 への移行 & Vite 導入の記録](https://qiita.com/ksh-fthr/items/e840ec2ea25f4267a445)  
+[【Vue.js】2系から3系へのステップアップ](https://qiita.com/nagimaruxxx/items/d7ff44fe29a4430f98f6)  
+[機能開発を止めずに、500コンポーネント規模の Vue 3 移行を完了させた開発プロセス](https://studist.tech/migration-to-vue-3-4b4c4fad0324)  
+[Vue 2で書かれた個人プロジェクトをVue 3に書き換えてみた](https://tech.dely.jp/entry/migrate_a_small_project_to_vue3)  
+[Vue2からVue3への変化と慣れていくためのTips](https://zenn.dev/kata_n/articles/6e5d57a15e96f5)  
+[Vue2のプロジェクトはVue3に上げるべき…？](https://qiita.com/Yu-kiFujiwara/items/49e57cc113483afe67b0)  
+[既存のVue.jsプラグインがVue 3で使えない場合の対応](https://qiita.com/laineus/items/2b00aca6aa64a455e556)  
+[既存のVue.jsプロジェクトをVue 3へ移行したときに必要だった修正まとめ](https://qiita.com/laineus/items/d1f1f7972f521556a788)  
 [LINE MUSIC のパフォーマンスを向上させた Vue3 マイグレーション](https://engineering.linecorp.com/ja/blog/vue3-migration-with-improved-line-music-performance)
 
 | before|after| files |
 |----|----|----| 
-| destroyed|unmounted| components/DateTime.vue<br>components/config/ConfigTest.vue<br>ConfigBuilder.vue|
+| destroyed|unmounted| components/DateTime.vue  components/config/ConfigTest.vue  ConfigBuilder.vue|
 |v-slot:reference|#reference||
 |v-slot:option-label|#option-label||
 |v-slot:label|#label||
@@ -121,13 +122,13 @@ Change 3.x<br>
 |vue-prism-component|1.x|2.0.0 or later|Vue 3 Support|
 |@fortawesome/vue-fontawesome|2.x|3.0.0 or later|Vue 3 Support| 
 |vue-native-websocket|2.0.15|vue-native-websocket-vue3|| 
-|vue-treeselect|0.4.0|vue3-tree-select|| 
+|vue-treeselect|0.4.0|@tanbo800/vue3-treeselect|| 
 |vue-split-panel|1.x|coder-vue3-split-panel|| 
-|vue-query-builder|0.6.1|×|Not Vue3 Support<br>https://github.com/nsano-rururu/vue-query-builder/tree/v0.6.1vue3| 
+|vue-query-builder|0.6.1|×|Not Vue3 Support  https://github.com/nsano-rururu/vue-query-builder/tree/v0.6.1vue3| 
 |vue-js-cron|1.0.5|latest|Vue3 Support|
 
-* [vue-router](https://www.npmjs.com/package/vue-router)<br>
-Change 4.0.0 or later<br>
+* [vue-router](https://www.npmjs.com/package/vue-router)  
+Change 4.0.0 or later  
 **router.js**
 
 ```js
@@ -146,8 +147,8 @@ Change 4.0.0 or later<br>
 + export default router;
 ```
 
-* [vuex](https://www.npmjs.com/package/vuex)<br>
-Change 4.0.0 or later<br>
+* [vuex](https://www.npmjs.com/package/vuex)  
+Change 4.0.0 or later  
 **store/index.js**
 
 ```js
@@ -187,12 +188,12 @@ const vuexLocal = new VuexPersistence({
 });
 ```
 
-* [vue-template-compiler](https://www.npmjs.com/package/vue-template-compiler)<br>
+* [vue-template-compiler](https://www.npmjs.com/package/vue-template-compiler)  
 Change @vue/compiler-sfc
 
-* [element-ui](https://www.npmjs.com/package/element-ui)<br>
-Change [Element Plus](https://github.com/element-plus/element-plus)<br>
-https://element-plus.org/en-US/guide/migration.html<br>
+* [element-ui](https://www.npmjs.com/package/element-ui)  
+Change [Element Plus](https://github.com/element-plus/element-plus)  
+https://element-plus.org/en-US/guide/migration.html  
 [Element Plus Breaking Changes (English version) #5658](https://github.com/element-plus/element-plus/discussions/5658)
 
 ```sh
@@ -354,62 +355,60 @@ el-time-select
 +  end="23:59"
 ```
 
-* [@vue/eslint-config-airbnb](https://www.npmjs.com/package/@vue/eslint-config-airbnb)<br>
+* [@vue/eslint-config-airbnb](https://www.npmjs.com/package/@vue/eslint-config-airbnb)  
   - v6.0.0 is supporting eslint 8
 
-* [eslint-plugin-vue](https://www.npmjs.com/package/eslint-plugin-vue)<br>
+* [eslint-plugin-vue](https://www.npmjs.com/package/eslint-plugin-vue)  
 Change 7.0.0 or later
 
-* [vue-at](https://www.npmjs.com/package/vue-at)<br>
+* [vue-at](https://www.npmjs.com/package/vue-at)  
 Change 3.0.0-alpha.2
 
-* [vue-echarts](https://www.npmjs.com/package/vue-echarts)<br>
+* [vue-echarts](https://www.npmjs.com/package/vue-echarts)  
 Vue 3 Support
 
-* [vuex-persist](https://www.npmjs.com/package/vuex-persist)<br>
+* [vuex-persist](https://www.npmjs.com/package/vuex-persist)  
 Vue 3 Support
 
-* [emoji-mart-vue-fast](https://www.npmjs.com/package/emoji-mart-vue-fast)<br>
+* [emoji-mart-vue-fast](https://www.npmjs.com/package/emoji-mart-vue-fast)  
 ```vue
 - import { Picker, EmojiIndex } from 'emoji-mart-vue-fast';
 + import { Picker, EmojiIndex } from 'emoji-mart-vue-fast/src';
 ```
 
-* [vue-json-pretty](https://www.npmjs.com/package/vue-json-pretty)<br>
+* [vue-json-pretty](https://www.npmjs.com/package/vue-json-pretty)  
 Change 2.0.0 or later
 
-* [vue-prism-component](https://www.npmjs.com/package/vue-prism-component)<br>
+* [vue-prism-component](https://www.npmjs.com/package/vue-prism-component)  
 Change 2.0.0 or later
 
-* [@fortawesome/vue-fontawesome](https://www.npmjs.com/package/@fortawesome/vue-fontawesome)<br>
+* [@fortawesome/vue-fontawesome](https://www.npmjs.com/package/@fortawesome/vue-fontawesome)  
 Change 3.0.0 or later
 
 * [@vue/test-utils](https://www.npmjs.com/package/@vue/test-utils)
-Change 2.0.0 or later<br>
+Change 2.0.0 or later  
 [Migrating from Vue Test Utils v1](https://test-utils.vuejs.org/migration/)
 
-* [vue-query-builder](https://www.npmjs.com/package/vue-query-builder)<br>
-**Not Vue3 Support**<br>
-Fork and plan to support vue3<br>
+* [vue-query-builder](https://www.npmjs.com/package/vue-query-builder)  
+**Not Vue3 Support**  
+Fork and plan to support vue3  
 https://github.com/nsano-rururu/vue-query-builder
 
-* [vue-native-websocket](https://www.npmjs.com/package/vue-native-websocket)<br>
-**Not Vue3 Support**<br>
+* [vue-native-websocket](https://www.npmjs.com/package/vue-native-websocket)  
+**Not Vue3 Support**  
 Change to [vue-native-websocket-vue3](https://www.npmjs.com/package/vue-native-websocket-vue3)
 
-* [@riophae/vue-treeselect](https://www.npmjs.com/package/@riophae/vue-treeselect)<br>
-**Not Vue3 Support**<br>
-  - Change [vue3-treeselect](https://github.com/megafetis/vue3-treeselect)
-   <br>or<br>
-  - Can use https://element-plus.org/en-US/component/tree-select.html for tree selection
-   <br>or<br>
-  - [vue3-tree-select](https://github.com/hacfins/vue3-tree-select)
+* [@riophae/vue-treeselect](https://www.npmjs.com/package/@riophae/vue-treeselect)  
+**Not Vue3 Support**  
+  - Change [@tanbo800/vue3-treeselect](https://www.npmjs.com/package/@tanbo800/vue3-treeselect)
+     or  
+  - https://element-plus.org/en-US/component/tree-select.html  
 
-* [vue-split-panel](https://www.npmjs.com/package/vue-split-panel)<br>
-**Not Vue3 Support**<br>
+* [vue-split-panel](https://www.npmjs.com/package/vue-split-panel)  
+**Not Vue3 Support**  
 Change to [coder-vue3-split-panel](https://github.com/luqizheng/coder-vue3-split-panel)
 
-* [vue-js-cron](https://github.com/abichinger/vue-js-cron)<br>
+* [vue-js-cron](https://github.com/abichinger/vue-js-cron)  
 Change vue-js-cron@latest 
 
 
