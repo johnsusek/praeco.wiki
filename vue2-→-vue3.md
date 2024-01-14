@@ -373,8 +373,8 @@ Vue 3 Support
 
 * [emoji-mart-vue-fast](https://www.npmjs.com/package/emoji-mart-vue-fast)  
 ```vue
-- import { Picker, EmojiIndex } from 'emoji-mart-vue-fast';
-+ import { Picker, EmojiIndex } from 'emoji-mart-vue-fast/src';
+- import { Picker, Emoji, EmojiIndex } from 'emoji-mart-vue-fast';
++ import { Picker, Emoji, EmojiIndex } from 'emoji-mart-vue-fast/src';
 ```
 
 * [vue-json-pretty](https://www.npmjs.com/package/vue-json-pretty)  
