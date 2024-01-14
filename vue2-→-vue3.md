@@ -153,10 +153,8 @@ Change 4.0.0 or later
 **store/index.js**
 
 ```js
-- import VuexPersistence from 'vuex-persist';
-- import Vue from 'vue';
+import VuexPersistence from 'vuex-persist';
 - import Vuex from 'vuex';
-+ import { VuexPersistence } from 'vuex-persist';
 + import { createStore } from 'vuex';
 import configs from './configs';
 import server from './server';
