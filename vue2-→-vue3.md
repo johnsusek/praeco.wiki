@@ -326,18 +326,21 @@ ElNotification
 - import { Notification } from 'element-ui';
 + import { ElNotification } from 'element-plus';
 
-- Notification.error({
--   message: err.toString(),
--   title: 'Internal error',
--   duration: 0
-- });
+- Vue.config.errorHandler = function(err, vm, info) {
++ app.config.errorHandler = function(err, vm, info) {
+  logger().error(err);
 
+  console.error(err, vm, info);
+
+- Notification.error({
 + ElNotification({
-+   message: err.toString(),
-+   title: 'Internal error',
+    message: err.toString(),
+    title: 'Internal error',
+-    duration: 0
 +   duration: 0,
-+   type: 'error',
-+ });
++   type: 'error'
+  });
+};
 ```
 
 
