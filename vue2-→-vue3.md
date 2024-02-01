@@ -78,7 +78,12 @@ Change 3.x
 [Vue2のプロジェクトはVue3に上げるべき…？](https://qiita.com/Yu-kiFujiwara/items/49e57cc113483afe67b0)  
 [既存のVue.jsプラグインがVue 3で使えない場合の対応](https://qiita.com/laineus/items/2b00aca6aa64a455e556)  
 [既存のVue.jsプロジェクトをVue 3へ移行したときに必要だった修正まとめ](https://qiita.com/laineus/items/d1f1f7972f521556a788)  
-[LINE MUSIC のパフォーマンスを向上させた Vue3 マイグレーション](https://engineering.linecorp.com/ja/blog/vue3-migration-with-improved-line-music-performance)
+[LINE MUSIC のパフォーマンスを向上させた Vue3 マイグレーション](https://engineering.linecorp.com/ja/blog/vue3-migration-with-improved-line-music-performance)  
+[破壊的変更を乗り越えてVue3移行達成した話](https://tech.stockmark.co.jp/blog/anews_vue3/)  
+[ラボルで実施した、Vue2→Vue3移行手順と注意点を公開します！](https://blog.labol.co.jp/entry/vue3-migration-guide-and-considerations)  
+[いかにして600個以上のコンポーネントがあったVue2を約1ヶ月でVue3に置き換えたか](https://note.com/dev_makuake/n/n0af433e5c153)  
+[Vue2→Vue3に移行した話](https://note.com/okuyama_unilabo/n/neba05251616f#2014f5ea-7ae6-46bc-9a8b-7c279576ea0a)
+
 
 | before|after| files |
 |----|----|----| 
