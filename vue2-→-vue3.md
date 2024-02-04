@@ -28,6 +28,7 @@
 [Vue CLIで作成したプロジェクトをViteに置き換える](https://azukiazusa.dev/blog/vue-cli-vite/)  
 [Vue CLI で作成した Vuetify アプリを Vite / Vitest に移行する](https://qiita.com/sg0hsmt/items/018d000dc511d3db4f59)  
 [Vue 2 から 3 へ移行しようとしたらいちばん大変なのが Vuetify 2 から 3 への移行だった話](https://tech.spacely.co.jp/entry/2023/06/30/145133)
+[Vue2.7→Vue3へ移行](https://qiita.com/hasesiu/items/e3b0d40cd8339d697323)  
 
 **polyfill plugin**
 
@@ -82,8 +83,11 @@ Change 3.x
 [破壊的変更を乗り越えてVue3移行達成した話](https://tech.stockmark.co.jp/blog/anews_vue3/)  
 [ラボルで実施した、Vue2→Vue3移行手順と注意点を公開します！](https://blog.labol.co.jp/entry/vue3-migration-guide-and-considerations)  
 [いかにして600個以上のコンポーネントがあったVue2を約1ヶ月でVue3に置き換えたか](https://note.com/dev_makuake/n/n0af433e5c153)  
-[Vue2→Vue3に移行した話](https://note.com/okuyama_unilabo/n/neba05251616f#2014f5ea-7ae6-46bc-9a8b-7c279576ea0a)
-
+[Vue2→Vue3に移行した話](https://note.com/okuyama_unilabo/n/neba05251616f#2014f5ea-7ae6-46bc-9a8b-7c279576ea0a)  
+[Vue2からVue3への移行](https://qiita.com/curus-m/items/d27e95ffaaaa95b3100e)  
+[Vue2からVue3への移行手順](https://qiita.com/curus-m/items/d27e95ffaaaa95b3100e)  
+[Vue2からVue3への変更例](https://qiita.com/kenji123/items/7f2cef96d653a19754f0)  
+[Vue２系からVue3系へバージョンアップ](https://qiita.com/Maro1027/items/3122a6e374f501e26514)
 
 | before|after| files |
 |----|----|----| 
