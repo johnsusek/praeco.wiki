@@ -454,6 +454,8 @@ Support 1.8.10～
 |pagerduty_v2_payload_source_args|〇||
 |pagerduty_v2_payload_custom_details|✖|BaseRule.config|
 |pagerduty_v2_payload_include_all_info|〇||
+|pagerduty_ca_certs|✖|BaseRule.config|
+|pagerduty_ignore_ssl_errors|✖|BaseRule.config|
 
 ---
 
