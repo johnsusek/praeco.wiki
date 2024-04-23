@@ -663,3 +663,8 @@ Support 1.2.0～
 |zbx_key|〇||
 |zbx_host_from_field|〇(1.8.11～)||
 
+---
+
+**workwechat**
+
+not support
