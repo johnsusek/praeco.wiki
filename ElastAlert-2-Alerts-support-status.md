@@ -665,7 +665,7 @@ Support 1.2.0～
 
 ---
 
-**workwechat**
+**WorkWeChat**
 
 not support
 Support 1.8.20～
