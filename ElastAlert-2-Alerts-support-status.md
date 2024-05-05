@@ -668,3 +668,4 @@ Support 1.2.0～
 **workwechat**
 
 not support
+Support 1.8.20～
