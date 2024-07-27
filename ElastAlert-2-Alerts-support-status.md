@@ -143,6 +143,7 @@ Support 1.8.11～
 |dingtalk_single_url|〇||
 |dingtalk_btn_orientation|〇||
 |dingtalk_btns|✖|BaseRule.config|
+|dingtalk_sign|✖|BaseRule.config|
 
 ---
 
