@@ -143,7 +143,7 @@ Support 1.8.11～
 |dingtalk_single_url|〇||
 |dingtalk_btn_orientation|〇||
 |dingtalk_btns|✖|BaseRule.config|
-|dingtalk_sign|✖|BaseRule.config|
+|dingtalk_sign|✖|BaseRule.config。1.8.20～|
 
 ---
 
@@ -407,7 +407,7 @@ Support 1.1.0～
 **Microsoft Power Automate**
 
 Not Support
-
+Support 1.8.20～
 ---
 
 **OpsGenie**
