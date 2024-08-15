@@ -410,8 +410,9 @@ Support 1.1.0～
 
 **Microsoft Power Automate**
 
-Not Support
+Not Support  
 Support 1.8.20～
+
 ---
 
 **OpsGenie**
