@@ -41,7 +41,7 @@ Support 1.8.11～
 |alertmanager_alert_subject_labelname|〇||
 |alertmanager_alert_text_labelname|〇||
 |alertmanager_proxy|〇||
-|alertmanager_ca_certs|〇||
+|alertmanager_ca_certs|△|Path to CA certificate bundle or directory is not supported|
 |alertmanager_ignore_ssl_errors|〇||
 |alertmanager_timeout|〇||
 |alertmanager_basic_auth_login|〇||
@@ -252,7 +252,7 @@ Support 1.4.0～
 |http_post_url|〇|multiple setting(1.8.14～)|
 |http_post_proxy|〇(1.8.5～)||
 |http_post_timeout|〇(1.8.5～)||
-|http_post_ca_certs|〇(1.8.10～)||
+|http_post_ca_certs|△(1.8.10～)|Path to CA certificate bundle or directory is not supported|
 |http_post_ignore_ssl_errors|〇(1.8.10～)||
 |http_post_payload|✖|BaseRule.config|
 |http_post_static_payload|✖|BaseRule.config|
@@ -270,7 +270,7 @@ Support 1.8.10～
 |http_post2_url|〇|multiple setting(1.8.14～)|
 |http_post2_proxy|〇||
 |http_post2_timeout|〇||
-|http_post2_ca_certs|〇||
+|http_post2_ca_certs|△|Path to CA certificate bundle or directory is not supported|
 |http_post2_ignore_ssl_errors|〇||
 |jinja_root_name|✖|BaseRule.config|
 |http_post2_payload|✖|BaseRule.config|
@@ -404,7 +404,7 @@ Support 1.1.0～
 |ms_teams_alert_summary|〇(1.8.5～)||
 |ms_teams_alert_fixed_width|〇(1.8.5～)||
 |ms_teams_theme_color|〇||
-|ms_teams_ca_certs|〇(1.8.11～)||
+|ms_teams_ca_certs|△(1.8.11～)|Path to CA certificate bundle or directory is not supported|
 |ms_teams_ignore_ssl_errors|〇(1.8.11～)||
 |ms_teams_alert_facts|✖|BaseRule.config|
 |ms_teams_attach_kibana_discover_url|〇(1.8.11～)||
@@ -505,7 +505,7 @@ Support 1.8.7～
 |rocket_chat_attach_kibana_discover_url|〇(1.8.8～)||
 |rocket_chat_kibana_discover_color|〇(1.8.8～)||
 |rocket_chat_kibana_discover_title|〇(1.8.8～)||
-|rocket_chat_ca_certs|〇(1.8.8～)||
+|rocket_chat_ca_certs|△(1.8.8～)|Path to CA certificate bundle or directory is not supported|
 |rocket_chat_ignore_ssl_errors|〇(1.8.8～)||
 |rocket_chat_timeout|〇(1.8.8～)||
 |rocket_chat_attach_opensearch_discover_url|×|Not Support|
@@ -553,7 +553,7 @@ Support 1.5.1～
 |slack_alert_fields|✖|BaseRule.config|
 |slack_ignore_ssl_errors|〇(1.8.5～)||
 |slack_timeout|〇(1.8.5～)||
-|slack_ca_certs|〇(1.8.5～)||
+|slack_ca_certs|△(1.8.5～)|Path to CA certificate bundle or directory is not supported|
 |slack_attach_kibana_discover_url|〇(1.6.0～)||
 |slack_kibana_discover_color|〇(1.6.0～)||
 |slack_kibana_discover_title|〇(1.6.0～)||
