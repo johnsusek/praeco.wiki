@@ -691,5 +691,5 @@ Support 1.2.0～
 
 **WorkWeChat**
 
-not support  
+Not Support
 Support 1.8.20～
