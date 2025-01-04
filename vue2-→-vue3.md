@@ -132,7 +132,7 @@ Change 3.x
 |vue-prism-component|1.x|2.0.0 or later|Vue 3 Support|
 |@fortawesome/vue-fontawesome|2.x|3.0.0 or later|Vue 3 Support| 
 |vue-native-websocket|2.0.15|vue-native-websocket-vue3|| 
-|vue-treeselect|0.4.0|@tanbo800/vue3-treeselect|| 
+|vue-treeselect|0.4.0|@r2rka/vue3-treeselect|| 
 |vue-split-panel|1.x|coder-vue3-split-panel|| 
 |vue-query-builder|0.6.1|×|Not Vue3 Support  https://github.com/nsano-rururu/vue-query-builder/tree/v0.6.1vue3| 
 |vue-js-cron|1.0.5|latest|Vue3 Support|
