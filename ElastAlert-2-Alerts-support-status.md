@@ -381,9 +381,6 @@ Support 1.1.0～
 |mattermost_attach_kibana_discover_url|〇(1.8.7～)||
 |mattermost_kibana_discover_color|〇(1.8.7～)||
 |mattermost_kibana_discover_title|〇(1.8.7～)||
-|mattermost_attach_kibana_discover_url|×|Not Support|
-|mattermost_kibana_discover_color|×|Not Support|
-|mattermost_kibana_discover_title|×|Not Support|
 
 ---
 
