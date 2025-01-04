@@ -413,6 +413,8 @@ Change to [vue-native-websocket-vue3](https://www.npmjs.com/package/vue-native-w
 **Not Vue3 Support**  
   - Change [@tanbo800/vue3-treeselect](https://www.npmjs.com/package/@tanbo800/vue3-treeselect)
      or  
+  - Change [@r2rka/vue3-treeselect](https://www.npmjs.com/package/@r2rka/vue3-treeselect)
+     or
   - https://element-plus.org/en-US/component/tree-select.html  
 
 * [vue-split-panel](https://www.npmjs.com/package/vue-split-panel)  
