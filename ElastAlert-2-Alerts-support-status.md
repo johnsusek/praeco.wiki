@@ -143,7 +143,7 @@ Support 1.8.11～
 |dingtalk_single_url|〇||
 |dingtalk_btn_orientation|〇||
 |dingtalk_btns|✖|BaseRule.config|
-|dingtalk_sign|✖|BaseRule.config。1.8.20～|
+|dingtalk_sign|〇(1.8.20～)||
 
 ---
 
@@ -389,8 +389,19 @@ Support 1.1.0～
 
 **Matrix Hookshot**
 
-Not Support
 Support 1.8.20～
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|matrixhookshot_webhook_url|〇||
+|matrixhookshot_proxy|〇||
+|matrixhookshot_username|〇||
+|matrixhookshot_text|〇||
+|matrixhookshot_html|×|BaseRule.config|
+|matrixhookshot_ignore_ssl_errors|〇||
+|matrixhookshot_timeout|〇||
+|matrixhookshot_ca_certs|△|Path to CA certificate bundle or directory is not supported|
+
 ---
 
 **Microsoft Teams**
@@ -416,8 +427,25 @@ Support 1.1.0～
 
 **Microsoft Power Automate**
 
-Not Support  
 Support 1.8.20～
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|ms_power_automate_webhook_url|〇||
+|ms_power_automate_proxy|〇||
+|ms_power_automate_alert_summary|〇||
+|ms_power_automate_summary_text_size|〇||
+|ms_power_automate_body_text_size|〇||
+|ms_power_automate_ca_certs|△|Path to CA certificate bundle or directory is not supported|
+|ms_power_automate_ignore_ssl_errors|〇||
+|ms_power_automate_alert_facts|×|BaseRule.config|
+|ms_power_automate_kibana_discover_color|〇||
+|ms_power_automate_kibana_discover_attach_url|〇||
+|ms_power_automate_kibana_discover_title|〇||
+|ms_power_automate_opensearch_discover_color|×|Not Support|
+|ms_power_automate_opensearch_discover_attach_url|×|Not Support|
+|ms_power_automate_opensearch_discover_title|×|Not Support|
+|ms_power_automate_teams_card_width_full|〇||
 
 ---
 
@@ -472,8 +500,8 @@ Support 1.8.10～
 |pagerduty_v2_payload_source_args|〇||
 |pagerduty_v2_payload_custom_details|✖|BaseRule.config|
 |pagerduty_v2_payload_include_all_info|〇||
-|pagerduty_ca_certs|✖(1.8.20～)|BaseRule.config|
-|pagerduty_ignore_ssl_errors|✖(1.8.20～)|BaseRule.config|
+|pagerduty_ca_certs|△(1.8.20～)|Path to CA certificate bundle or directory is not supported|
+|pagerduty_ignore_ssl_errors|〇(1.8.20～)||
 
 ---
 
@@ -691,5 +719,9 @@ Support 1.2.0～
 
 **WorkWeChat**
 
-Not Support
 Support 1.8.20～
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|work_wechat_bot_id|〇||
+|work_wechat_msgtype|〇||
