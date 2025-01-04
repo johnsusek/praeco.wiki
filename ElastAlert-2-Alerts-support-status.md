@@ -397,7 +397,7 @@ Support 1.8.20～
 |matrixhookshot_proxy|〇||
 |matrixhookshot_username|〇||
 |matrixhookshot_text|〇||
-|matrixhookshot_html|×|BaseRule.config|
+|matrixhookshot_html|✖|BaseRule.config|
 |matrixhookshot_ignore_ssl_errors|〇||
 |matrixhookshot_timeout|〇||
 |matrixhookshot_ca_certs|△|Path to CA certificate bundle or directory is not supported|
@@ -442,9 +442,9 @@ Support 1.8.20～
 |ms_power_automate_kibana_discover_color|〇||
 |ms_power_automate_kibana_discover_attach_url|〇||
 |ms_power_automate_kibana_discover_title|〇||
-|ms_power_automate_opensearch_discover_color|×|Not Support|
-|ms_power_automate_opensearch_discover_attach_url|×|Not Support|
-|ms_power_automate_opensearch_discover_title|×|Not Support|
+|ms_power_automate_opensearch_discover_color|✖|Not Support|
+|ms_power_automate_opensearch_discover_attach_url|✖|Not Support|
+|ms_power_automate_opensearch_discover_title|✖|Not Support|
 |ms_power_automate_teams_card_width_full|〇||
 
 ---
