@@ -253,16 +253,6 @@ module.exports = {
 
 - icon="el-icon-arrow-down"
 + :icon="ElIconArrowDown"
-
-+ import {
-+   ArrowRight as ElIconArrowRight,
-+   ArrowDown as ElIconArrowDown,
-+ } from '@element-plus/icons-vue';
-
-- icon="el-icon-delete"
-+ :icon="ElIconDelete"
-
-+ import { Delete as ElIconDelete } from '@element-plus/icons-vue';
 ```
 
 ```vue
@@ -279,26 +269,10 @@ module.exports = {
 + <el-button :icon="ElIconEdit" plain type="primary">
 
 - <el-button icon="el-icon-plus" plain type="primary">
-+ <el-button :icon="ElIconPlus" plain type="primary">
-
-+ import {
-+   Plus as ElIconPlus,  
-+   Edit as ElIconEdit,
-+   Delete as ElIconDelete,
-+ } from '@element-plus/icons-vue';  
++ <el-button :icon="ElIconPlus" plain type="primary"> 
 
 - <el-button icon="el-icon-delete" plain type="danger" @click="showDeleteConfirm">
 + <el-button :icon="ElIconDelete" plain type="danger" @click="showDeleteConfirm">
-
-- <i v-if="!silencePopoverVisible" class="el-icon-caret-bottom el-icon-right" />
-+ <el-icon v-if="!silencePopoverVisible" class="el-icon-right">
-+   <el-icon-caret-bottom />
-+ </el-icon>
-
-- <i v-if="silencePopoverVisible" class="el-icon-caret-top el-icon-right" />
-+ <el-icon v-if="silencePopoverVisible" class="el-icon-right">
-+   <el-icon-caret-top />
-+ </el-icon>
 
 - <i v-if="!silencePopoverVisible" class="el-icon-caret-bottom el-icon-right" />
 - <i v-if="silencePopoverVisible" class="el-icon-caret-top el-icon-right" />
@@ -314,19 +288,6 @@ module.exports = {
 
 - icon="el-icon-edit"
 + :icon="ElIconEdit"
-
-+ import {
-+   CaretBottom as ElIconCaretBottom,
-+   CaretTop as ElIconCaretTop,  
-+   Loading as ElIconLoading,  
-+   Clock as ElIconClock,
-+ } from '@element-plus/icons-vue';  
-
-+ components: {  
-+   ElIconCaretBottom,
-+   ElIconCaretTop,
-+   ElIconLoading,
-+ },
 ```
 
 ElNotification
