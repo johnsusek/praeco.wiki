@@ -88,6 +88,7 @@ Change 3.x
 [Vue2からVue3への移行手順](https://qiita.com/curus-m/items/d27e95ffaaaa95b3100e)  
 [Vue2からVue3への変更例](https://qiita.com/kenji123/items/7f2cef96d653a19754f0)  
 [Vue２系からVue3系へバージョンアップ](https://qiita.com/Maro1027/items/3122a6e374f501e26514)
+[【エンジニアブログ】次世代EC管理画面をVue3/Vuetify3へ移行しました／フロントエンド](https://www.wantedly.com/companies/makeshop/post_articles/904560)
 
 | before|after| files |
 |----|----|----| 
