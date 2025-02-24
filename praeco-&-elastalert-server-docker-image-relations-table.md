@@ -2,6 +2,7 @@
 
 |elastalert-server|praeco<br>1.2.0|praeco<br>1.2.1|praeco<br>1.3.0|praeco<br>1.4.0|praeco<br>1.5.0|praeco<br>1.5.1|praeco<br>1.5.2|praeco<br>1.5.3|praeco<br>1.5.4|praeco<br>1.6.0|praeco<br>1.7.0|praeco<br>1.8.0|praeco<br>1.8.1|praeco<br>1.8.2|praeco<br>1.8.3|praeco<br>1.8.4|praeco<br>1.8.5|praeco<br>1.8.6|praeco<br>1.8.7|praeco<br>1.8.8|praeco<br>1.8.9|praeco<br>1.8.10|praeco<br>1.8.11|praeco<br>1.8.12|praeco<br>1.8.13|praeco<br>1.8.14|praeco<br>1.8.15|praeco<br>1.8.16|praeco<br>1.8.17|praeco<br>1.8.18|praeco<br>1.8.19|praeco<br>1.8.20|
 |-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|20250224<br>(install jertel/elastalert2 2.23.0。Elasticsearch 9.0.0-beta1 support)|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|○|○|
 |20250220<br>(install jertel/elastalert2 2.23.0)|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|○|○|
 |20241227<br>(install jertel/elastalert2 2.22.0)|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|○|○|
 |20241008<br>(install jertel/elastalert2 2.20.0)|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|○|○|
