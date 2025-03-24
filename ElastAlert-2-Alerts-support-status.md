@@ -381,9 +381,9 @@ Support 1.1.0～
 |mattermost_attach_kibana_discover_url|〇(1.8.7～)||
 |mattermost_kibana_discover_color|〇(1.8.7～)||
 |mattermost_kibana_discover_title|〇(1.8.7～)||
-|mattermost_attach_opensearch_discover_url|✖|Not Support|
-|mattermost_opensearch_discover_color|✖|Not Support|
-|mattermost_opensearch_discover_title|✖|Not Support|
+|mattermost_attach_opensearch_discover_url|✖|BaseRule.config|
+|mattermost_opensearch_discover_color|✖|BaseRule.config|
+|mattermost_opensearch_discover_title|✖|BaseRule.config|
 
 ---
 
@@ -420,8 +420,8 @@ Support 1.1.0～
 |ms_teams_alert_facts|✖|BaseRule.config|
 |ms_teams_attach_kibana_discover_url|〇(1.8.11～)||
 |ms_teams_kibana_discover_title|〇(1.8.11～)||
-|ms_teams_attach_opensearch_discover_url|✖||
-|ms_teams_opensearch_discover_title|✖||
+|ms_teams_attach_opensearch_discover_url|✖|BaseRule.config|
+|ms_teams_opensearch_discover_title|✖|BaseRule.config|
 
 ---
 
@@ -442,10 +442,11 @@ Support 1.8.20～
 |ms_power_automate_kibana_discover_color|〇||
 |ms_power_automate_kibana_discover_attach_url|〇||
 |ms_power_automate_kibana_discover_title|〇||
-|ms_power_automate_opensearch_discover_color|✖|Not Support|
-|ms_power_automate_opensearch_discover_attach_url|✖|Not Support|
-|ms_power_automate_opensearch_discover_title|✖|Not Support|
+|ms_power_automate_opensearch_discover_color|✖|BaseRule.config|
+|ms_power_automate_opensearch_discover_attach_url|✖|BaseRule.config|
+|ms_power_automate_opensearch_discover_title|✖|BaseRule.config|
 |ms_power_automate_teams_card_width_full|〇||
+|ms_power_automate_webhook_url_from_field|✖|BaseRule.config|
 
 ---
 
@@ -536,9 +537,9 @@ Support 1.8.7～
 |rocket_chat_ca_certs|△(1.8.8～)|Path to CA certificate bundle or directory is not supported|
 |rocket_chat_ignore_ssl_errors|〇(1.8.8～)||
 |rocket_chat_timeout|〇(1.8.8～)||
-|rocket_chat_attach_opensearch_discover_url|✖|Not Support|
-|rocket_chat_opensearch_discover_color|✖|Not Support|
-|rocket_chat_opensearch_discover_title|✖|Not Support|
+|rocket_chat_attach_opensearch_discover_url|✖|BaseRule.config|
+|rocket_chat_opensearch_discover_color|✖|BaseRule.config|
+|rocket_chat_opensearch_discover_title|✖|BaseRule.config|
 
 ---
 
@@ -596,9 +597,9 @@ Support 1.5.1～
 |slack_attach_jira_ticket_url|〇(1.8.11～)||
 |slack_jira_ticket_color|〇(1.8.11～)||
 |slack_jira_ticket_title|〇(1.8.11～)||
-|slack_attach_opensearch_discover_url|✖|Not Support|
-|slack_opensearch_discover_color|✖|Not Support|
-|slack_opensearch_discover_title|✖|Not Support|
+|slack_attach_opensearch_discover_url|✖|BaseRule.config|
+|slack_opensearch_discover_color|✖|BaseRule.config|
+|slack_opensearch_discover_title|✖|BaseRule.config|
 
 ---
 
@@ -725,3 +726,15 @@ Support 1.8.20～
 |:-----|:--:|--------|
 |work_wechat_bot_id|〇||
 |work_wechat_msgtype|〇||
+
+---
+
+**webex_webhook**
+
+Not Support
+
+---
+
+**YJZ**
+
+Not Support
