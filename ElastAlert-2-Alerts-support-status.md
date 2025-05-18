@@ -198,6 +198,13 @@ Support 1.4.0～
 
 ---
 
+**Flashduty**
+
+Not Support  
+Support 1.8.22～
+
+---
+
 **Graylog GELF**
 
 Support 1.8.13～
@@ -731,12 +738,12 @@ Support 1.8.20～
 
 **webex_webhook**
 
-Not Support
+Not Support  
 Support 1.8.22～
 
 ---
 
 **YJZ**
 
-Not Support
+Not Support   
 Support 1.8.22～
