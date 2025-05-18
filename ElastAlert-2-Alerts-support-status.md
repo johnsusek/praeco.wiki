@@ -446,7 +446,7 @@ Support 1.8.20～
 |ms_power_automate_opensearch_discover_attach_url|✖|BaseRule.config|
 |ms_power_automate_opensearch_discover_title|✖|BaseRule.config|
 |ms_power_automate_teams_card_width_full|〇||
-|ms_power_automate_webhook_url_from_field|✖|BaseRule.config|
+|ms_power_automate_webhook_url_from_field|✖|BaseRule.config。1.8.22～|
 
 ---
 
