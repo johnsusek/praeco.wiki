@@ -203,6 +203,22 @@ Support 1.4.0～
 Not Support  
 Support 1.8.22～
 
+| name | UI | Remark |
+|:-----|:--:|--------|
+|flashduty_integration_key|〇||
+|flashduty_title|〇||
+|flashduty_alert_key|〇||
+|flashduty_description|〇||
+|flashduty_event_status|〇||
+|flashduty_check|〇||
+|flashduty_resource|〇||
+|flashduty_service|〇||
+|flashduty_metric|〇||
+|flashduty_group|〇||
+|flashduty_cluster|〇||
+|flashduty_app|〇||
+|flashduty_env|〇||
+
 ---
 
 **Graylog GELF**
@@ -350,13 +366,15 @@ Support 1.8.17～
 
 ---
 
-**Line Notify**
+**LINE Message API**
 
-Support 1.1.0～
+Not Support   
+Support 1.8.22～
 
 | name | UI | Remark |
 |:-----|:--:|--------|
-|linenotify_access_token|〇||
+|line_channel_access_token|〇||
+|line_to|〇||
 
 ---
 
@@ -741,9 +759,21 @@ Support 1.8.20～
 Not Support  
 Support 1.8.22～
 
+| name | UI | Remark |
+|:-----|:--:|--------|
+|webex_webhook_id|〇||
+|webex_webhook_msgtype|〇||
+
 ---
 
 **YJZ**
 
 Not Support   
 Support 1.8.22～
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|yzj_token|〇||
+|yzj_type|〇||
+|yzj_proxy|〇||
+|yzj_custom_loc|〇||
