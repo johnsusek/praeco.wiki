@@ -199,8 +199,7 @@ Support 1.4.0～
 ---
 
 **Flashduty**
-
-Not Support  
+  
 Support 1.8.22～
 
 | name | UI | Remark |
@@ -367,8 +366,7 @@ Support 1.8.17～
 ---
 
 **LINE Message API**
-
-Not Support   
+ 
 Support 1.8.22～
 
 | name | UI | Remark |
@@ -471,7 +469,7 @@ Support 1.8.20～
 |ms_power_automate_opensearch_discover_attach_url|✖|BaseRule.config|
 |ms_power_automate_opensearch_discover_title|✖|BaseRule.config|
 |ms_power_automate_teams_card_width_full|〇||
-|ms_power_automate_webhook_url_from_field|✖|BaseRule.config。1.8.22～|
+|ms_power_automate_webhook_url_from_field|✖(1.8.22～)||
 
 ---
 
@@ -755,8 +753,7 @@ Support 1.8.20～
 ---
 
 **webex_webhook**
-
-Not Support  
+ 
 Support 1.8.22～
 
 | name | UI | Remark |
@@ -768,12 +765,11 @@ Support 1.8.22～
 
 **YJZ**
 
-Not Support   
 Support 1.8.22～
 
 | name | UI | Remark |
 |:-----|:--:|--------|
 |yzj_token|〇||
-|yzj_type|〇||
+|yzj_type|✖||
 |yzj_proxy|〇||
 |yzj_custom_loc|〇||
