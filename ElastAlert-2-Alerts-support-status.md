@@ -560,9 +560,7 @@ Support 1.8.7～
 |rocket_chat_ca_certs|△(1.8.8～)|Path to CA certificate bundle or directory is not supported|
 |rocket_chat_ignore_ssl_errors|〇(1.8.8～)||
 |rocket_chat_timeout|〇(1.8.8～)||
-|rocket_chat_attach_opensearch_discover_url|✖|BaseRule.config|
-|rocket_chat_opensearch_discover_color|✖|BaseRule.config|
-|rocket_chat_opensearch_discover_title|✖|BaseRule.config|
+
 
 ---
 
