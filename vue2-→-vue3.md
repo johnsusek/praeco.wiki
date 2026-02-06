@@ -126,7 +126,6 @@ Change 3.x
 |element-ui|2.x|element-plus|Vue 3 Support|
 |vue-at|2.5.1|3.0.0-alpha.2|Vue 3 Support|
 |vue-echarts|6.6.1|6.6.1|Vue 3 Support|
-|vuex-persist|3.1.3|3.1.3|Vue 3 Support|
 |emoji-mart-vue-fast|15.0.0|15.0.0|Vue 3 Support|
 |vue-json-pretty|1.x|2.0.0 or later|Vue 3 Support|
 |vue-prism-component|1.x|2.0.0 or later|Vue 3 Support|
@@ -335,9 +334,6 @@ Change 7.0.0 or later
 Change 3.0.0-alpha.2
 
 * [vue-echarts](https://www.npmjs.com/package/vue-echarts)  
-Vue 3 Support
-
-* [vuex-persist](https://www.npmjs.com/package/vuex-persist)  
 Vue 3 Support
 
 * [emoji-mart-vue-fast](https://www.npmjs.com/package/emoji-mart-vue-fast)  
