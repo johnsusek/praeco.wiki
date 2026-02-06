@@ -133,7 +133,6 @@ Change 3.x
 |@fortawesome/vue-fontawesome|2.x|3.0.0 or later|Vue 3 Support| 
 |vue-native-websocket|2.0.15|vue-native-websocket-vue3|| 
 |vue-treeselect|0.4.0|@r2rka/vue3-treeselect|| 
-|vue-split-panel|1.x|coder-vue3-split-panel|| 
 |vue-query-builder|0.6.1|×|Not Vue3 Support  https://github.com/nsano-rururu/vue-query-builder/tree/v0.6.1vue3| 
 |vue-js-cron|1.0.5|latest|Vue3 Support|
 
@@ -377,10 +376,6 @@ Change to [vue-native-websocket-vue3](https://www.npmjs.com/package/vue-native-w
   - Change [@r2rka/vue3-treeselect](https://www.npmjs.com/package/@r2rka/vue3-treeselect)
      or
   - https://element-plus.org/en-US/component/tree-select.html  
-
-* [vue-split-panel](https://www.npmjs.com/package/vue-split-panel)  
-**Not Vue3 Support**  
-Change to [coder-vue3-split-panel](https://github.com/luqizheng/coder-vue3-split-panel)
 
 * [vue-js-cron](https://github.com/abichinger/vue-js-cron)  
 Change vue-js-cron@latest 
