@@ -68,7 +68,6 @@ Change 3.x
 [Viteに移行した話とVue-demiでVue2と3両対応のコンポーネントを作った話](https://speakerdeck.com/logue/viteniyi-xing-sitahua-tovue-demidevue2to3liang-dui-ying-nokonponentowozuo-tutahua)  
 [Vue 2の開発を出来るだけVue 3に近づけるための基本テクニック](https://link-and-motivation.hatenablog.com/entry/2022/01/28/131245)  
 [【Vue 3】Vue 2との違いについて](https://b1san-blog.com/post/vue/vue-3-introduction/)  
-[スタートアップCTOがVue3とVue2の違い・Vue3の注目機能を分かりやすくまとめ🙌！Vue3の導入を悩んでいるなら必見です](https://www.ragate.co.jp/blog/articles/8232)  
 [Migrating Vue 2 to Vue 3](https://zenn.dev/shippokun/articles/d14ce4989e3c4f)  
 [Vue2のプロジェクトをVue3へマイグレーションする](https://zenn.dev/azukiazusa/articles/c8d76eb56f5fd8)  
 [Vue2 から Vue3 への移行 & Vite 導入の記録](https://qiita.com/ksh-fthr/items/e840ec2ea25f4267a445)  
