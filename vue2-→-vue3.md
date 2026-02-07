@@ -91,16 +91,16 @@ Change 3.x
 
 | before|after| files |
 |----|----|----| 
-| destroyed|unmounted| components/DateTime.vue  components/config/ConfigTest.vue  ConfigBuilder.vue|
+| destroyed|unmounted| src/components/DateTime.vue<br>src/components/config/ConfigTest.vue<br>src/views/ConfigBuilder.vue|
 |v-slot:reference|#reference||
 |v-slot:option-label|#option-label||
 |v-slot:label|#label||
 |v-slot:embeddedItem|#embeddedItem||
 |v-slot="scope"|#default="scope"||
-|@click.native|@click||
-|@submit.native.prevent|@submit.prevent||
-|:visible.sync|v-model:visible||
-|@paste.native|@paste||
+|@select="handleSelect"<br>@click.native="handleClick"|@change="handleSelect"<br>@node-click="handleNodeClick"|src/components/NavTree.vue|
+|@submit.native.prevent|@submit.prevent|src/components/config/ConfigCondition.vue<br>src/components/config/ConfigKibanaDiscover.vue<br>src/components/config/ConfigQuery.vue<br>src/components/config/ConfigSettings.vue<br>src/components/config/alert/ConfigAlert.vue<br>src/components/config/alert/ConfigAlertAlerta.vue<br>src/components/config/alert/ConfigAlertCommand.vue<br>src/components/config/alert/ConfigAlertGoogleChat.vue<br>src/components/config/alert/ConfigAlertHttpPost.vue<br>src/components/config/alert/ConfigAlertHttpPost2.vue<br>src/components/config/alert/ConfigAlertMatrixHookshot.vue<br>src/components/config/alert/ConfigAlertMattermost.vue<br>src/components/config/alert/ConfigAlertMsPowerAutomate.vue<br>src/components/config/alert/ConfigAlertPagerDuty.vue<br>src/components/config/alert/ConfigAlertRocketChat.vue<br>src/components/config/alert/ConfigAlertSlack.vue<br>src/components/config/alert/ConfigAlertSubjectBody.vue<br>src/components/config/alert/ConfigAlertTencentSms.vue<br>src/components/config/alert/ConfigAlertTheHive.vue|
+|:visible.sync|v-model:visible|src/components/config/ConfigCondition.vue<br>src/views/RuleView.vue<br>src/views/TemplateView.vue<br>|
+|@paste.native="pastePlainText"|@paste="pastePlainText|src/components/config/alert/ConfigAlertSubjectBody.vue|
 |emits: ['input']|emits: ['update:modelValue'],||
 |this.$emit('input', |this.$emit('update:modelValue',||
 
@@ -108,34 +108,30 @@ Change 3.x
 
 | name|vue2| vue3 |memo|
 |----|----|----|----|
-|vue|2.7.14|3.x||
+|vue|2.7.16|3.x||
 |vue-router|3.x|4.x|Vue 3 Support|
 |vuex|3.x|4.x|Vue 3 Support|
-|vue-template-compiler|2.7.14|@vue/compiler-sfc|Vue 3 Support|
+|vue-template-compiler|2.7.16|@vue/compiler-sfc|Vue 3 Support|
 |vue-loader|15.x|16.x or 17.x|Vue 3 Support|
-|@vue/cli-service|5.0.8|5.0.8|4.5.0 or later|
-|@vue/cli-plugin-babel|5.0.8|5.0.8|4.5.0 or later|
-|@vue/cli-plugin-eslint|5.0.8|5.0.8|4.5.0 or later|
-|@vue/cli-plugin-unit-mocha|5.0.8|5.0.8|4.5.0 or later|
 |@vue/eslint-config-airbnb|6.x|9.x||
 |@vue/test-utils|1.x|2.0.0 or later|Vue 3 Support| 
-|eslint|8.x|8.x||
+|eslint|9.x|9.x||
 |webpack|5.x|5.x||
 |node-sass|9.x|node-sass 9.x or sass||
 |eslint-plugin-vue|9.x|9.x|7.0.0 or later|
 |element-ui|2.x|element-plus|Vue 3 Support|
-|vue-at|2.5.1|3.0.0-alpha.2|Vue 3 Support|
+|vue-at|2.5.1|3.0.0-alpha.3|Vue 3 Support|
 |vue-echarts|6.6.1|6.6.1|Vue 3 Support|
-|emoji-mart-vue-fast|15.0.0|15.0.0|Vue 3 Support|
+|emoji-mart-vue-fast|15.x|15.x|Vue 3 Support|
 |vue-json-pretty|1.x|2.0.0 or later|Vue 3 Support|
 |vue-prism-component|1.x|2.0.0 or later|Vue 3 Support|
 |@fortawesome/vue-fontawesome|2.x|3.0.0 or later|Vue 3 Support| 
-|vue-treeselect|0.4.0|@r2rka/vue3-treeselect|| 
+|vue-treeselect|0.4.0|×|| 
 |vue-query-builder|0.6.1|×|Not Vue3 Support  https://github.com/nsano-rururu/vue-query-builder/tree/v0.6.1vue3| 
 |vue-js-cron|1.0.5|latest|Vue3 Support|
 
 * [vue-router](https://www.npmjs.com/package/vue-router)  
-Change 4.0.0 or later  
+Change 4.x  
 **router.js**
 
 ```js
@@ -155,7 +151,7 @@ Change 4.0.0 or later
 ```
 
 * [vuex](https://www.npmjs.com/package/vuex)  
-Change 4.0.0 or later  
+Change 4.x  
 **store/index.js**
 
 ```js
