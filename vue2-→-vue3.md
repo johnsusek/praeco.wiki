@@ -139,19 +139,19 @@ Change 4.0.0 or later
 **router.js**
 
 ```js
+- import Vue from 'vue';
 - import Router from 'vue-router';
 + import { createRouter, createWebHistory } from 'vue-router';
+```
 
+```js
+- Vue.use(Router);
+- 
 - export default new Router({
--  mode: 'history',
--  base: process.env.BASE_URL,
-+ const router = createRouter({
+-   mode: 'history',
+-   base: process.env.BASE_URL,
++ export default createRouter({
 +   history: createWebHistory(process.env.BASE_URL),
-・
-・
-・
-});
-+ export default router;
 ```
 
 * [vuex](https://www.npmjs.com/package/vuex)  
