@@ -83,6 +83,11 @@ Support 1.2.0～
 |sns_aws_region|〇||
 
 ---
+**AWS SQS**
+
+Not Support
+
+---
 
 **Chatwork**
 
@@ -429,7 +434,7 @@ Support 1.8.20～
 
 **Microsoft Teams**
 
-Support 1.1.0～
+Support 1.1.0～1.8.22
 
 | name | UI | Remark |
 |:-----|:--:|--------|
@@ -626,7 +631,19 @@ Support 1.5.1～
 
 **SMSEagle**
 
-Not Support
+Support 1.8.23～
+
+| name | UI | Remark |
+|:-----|:--:|--------|
+|smseagle_url |〇||
+|smseagle_token |〇||
+|smseagle_message_type |〇||
+|smseagle_text |〇||
+|smseagle_to|〇||
+|smseagle_contacts |〇||
+|smseagle_groups |〇||
+|smseagle_duration |〇||
+|smseagle_voice_id|〇||
 
 ---
 
