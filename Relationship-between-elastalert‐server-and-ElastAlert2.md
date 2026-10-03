@@ -1,0 +1,44 @@
+|elastalert2 | Docker ImageI |
+|:-----|:--:|
+|2.31.0|praecoapp/praeco:20260922|
+|2.30.0|praecoapp/praeco:20260601|
+|2.29.0|praecoapp/praeco:20260324|
+|2.28.0|praecoapp/praeco:20260202|
+|2.27.0|praecoapp/praeco:20251124|
+|2.26.0|praecoapp/praeco:20251014|
+|2.25.0|praecoapp/praeco:20250812|
+|2.24.0|praecoapp/praeco:20250520|
+|2.23.0|praecoapp/praeco:20250505<br>elastic search 9 support|
+|2.23.0|praecoapp/praeco:2025024<br>elastic search 9 beta1 support|
+|2.23.0|praecoapp/praeco:20250220|
+|2.22.0|praecoapp/praeco:20241227|
+|2.20.0|praecoapp/praeco:20241008|
+|2.19.0|praecoapp/praeco:20240730|
+|2.15.0|praecoapp/praeco:20240104|
+|2.15.0|praecoapp/praeco:20231126|
+|2.14.0|praecoapp/praeco:20231017|
+|2.13.2|praecoapp/praeco:20230819|
+|2.13.0|praecoapp/praeco:20230811|
+|2.12.0|praecoapp/praeco:20230625|
+|2.11.0|praecoapp/praeco:20230430|
+|2.10.1|praecoapp/praeco:20230402|
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
