@@ -5,9 +5,9 @@ jertel/elastalert2 2.31.0
 elastic search 7/8/9 support
 bugfix express 5 support
 
-|praeco 1.8.26|praeco 1.8.27|
-|:-:|:-:|
-|○|○|
+|praeco 1.8.26|praeco 1.8.27|praeco 2.0.0|
+|:-:|:-:|:-:|
+|○|○|○|
 
 # praecoapp/elastalert-server:20260601
 jertel/elastalert2 2.30.0  
