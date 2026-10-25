@@ -85,7 +85,7 @@ Support 1.2.0～
 ---
 **AWS SQS**
 
-Not Support
+Support 2.0.0～
 
 ---
 
@@ -124,6 +124,8 @@ Support 1.8.6～
 |:-----|:--:|--------|
 |datadog_api_key|〇||
 |datadog_app_key|〇||
+|datadog_api_url|〇(2.0.0～)||
+
 
 ---
 
