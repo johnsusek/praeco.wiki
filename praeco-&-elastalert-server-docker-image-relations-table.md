@@ -1,13 +1,32 @@
 [praecoapp/elastalert-server ChangeLog](https://github.com/johnsusek/elastalert-server/blob/master/DockerImageLog.md)
 
+# praecoapp/elastalert-server:20261027
+jertel/elastalert2 2.31.0  
+elastic search 7/8/9 support  
+node 22 to 24
+
+|praeco 1.8.26|praeco 1.8.27|praeco 1.8.28|praeco 2.0.0|
+|:-:|:-:|:-:|:-:|
+|○|○|○|○|
+
 # praecoapp/elastalert-server:20260922
 jertel/elastalert2 2.31.0  
-elastic search 7/8/9 support
+elastic search 7/8/9 support  
 bugfix express 5 support
 
-|praeco 1.8.26|praeco 1.8.27|praeco 2.0.0|
-|:-:|:-:|:-:|
-|○|○|○|
+|praeco 1.8.26|praeco 1.8.27|praeco 1.8.28|praeco 2.0.0|
+|:-:|:-:|:-:|:-:|
+|○|○|○|○|
+
+
+# praecoapp/elastalert-server:20260922
+jertel/elastalert2 2.31.0  
+elastic search 7/8/9 support  
+bugfix express 5 support
+
+|praeco 1.8.26|praeco 1.8.27|praeco 1.8.28|praeco 2.0.0|
+|:-:|:-:|:-:|:-:|
+|○|○|○|○|
 
 # praecoapp/elastalert-server:20260601
 jertel/elastalert2 2.30.0  
@@ -56,7 +75,7 @@ elastic search 7/8/9 support
 # praecoapp/elastalert-server:20250812
 
 jertel/elastalert2 2.25.0  
-elastic search 7/8/9 support
+elastic search 7/8/9 support  
 express 4 to 5
 
 |praeco 1.8.21|praeco 1.8.22|praeco 1.8.23|praeco 1.8.24|praeco 1.8.25|
